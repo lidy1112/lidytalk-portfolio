@@ -1,0 +1,436 @@
+{
+  "@@locale": "en",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Login",
+  "signupTitle": "Sign Up",
+  "emailHint": "Email",
+  "passwordHint": "Password",
+  "nameHint": "Full Name",
+  "confirmPasswordHint": "Confirm Password",
+  "loginButton": "Login",
+  "signupButton": "Sign Up",
+  "forgotPassword": "Forgot Password?",
+  "noAccount": "Don't have an account?",
+  "hasAccount": "Already have an account?",
+  "verifyEmail": "Check Your Email",
+  "verifyPhone": "Verify Phone Number",
+  "enterDetails": "Enter Your Details",
+  "registrationComplete": "Registration Complete",
+  "rememberEmail": "Remember Email",
+  "enterEmailPrompt": "Please enter your email address to receive a verification link.",
+  "validEmailRequired": "Please enter a valid email",
+  "sendVerificationEmail": "Send Verification Email",
+  "emailVerificationSent": "A verification link has been sent to {email}. Please check your inbox (and spam folder) and click the link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Once you have clicked the link, press the button below.",
+  "emailVerified": "I Have Verified My Email",
+  "resendVerificationEmail": "Resend Verification Email",
+  "enterPhonePrompt": "Please enter your phone number to receive a verification code.",
+  "phoneNumber": "Phone Number",
+  "sendVerificationCode": "Send Verification Code",
+  "enterCodeSentToPhone": "Enter the code sent to your phone:",
+  "verificationCode": "Verification Code (OTP)",
+  "enter6DigitCode": "Please enter the 6-digit code",
+  "enterYourDetails": "Finally, please enter your details.",
+  "nameOptional": "Name (Optional)",
+  "nickname": "Nickname",
+  "nicknameRequired": "Please enter a nickname",
+  "passwordRequired": "Please enter a password",
+  "passwordRequirements": "Password does not meet all requirements",
+  "confirmPasswordRequired": "Please confirm your password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "register": "Register",
+  "atLeast8Chars": "At least 8 characters",
+  "containsLowercase": "Contains a lowercase letter",
+  "containsNumber": "Contains a number",
+  "registrationSuccessful": "Registration Successful!",
+  "goToLogin": "Go to Login",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "deleteConfirmation": "Are you sure you want to delete this item?",
+  "settingsTitle": "Settings",
+  "profileTitle": "Profile",
+  "friendsTitle": "Friends",
+  "chatsTitle": "Chats",
+  "notificationsTitle": "Notifications",
+  "themeTitle": "Theme",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "systemMode": "System Mode",
+  "language": "Language",
+  "logout": "Logout",
+  "send": "Send",
+  "typing": "typing...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Invite Friends",
+  "searchHint": "Search...",
+  "noMessages": "No messages yet",
+  "noFriends": "No friends yet",
+  "addFriend": "Add Friend",
+  "removeFriend": "Remove Friend",
+  "confirm": "Confirm",
+  "deleteAccount": "Delete Account",
+  "edit": "Edit",
+  "save": "Save",
+  "error": "Error",
+  "success": "Success",
+  "loading": "Loading...",
+  "retry": "Retry",
+  "ok": "OK",
+  "logoutConfirmation": "Are you sure you want to log out?",
+  "deleteAccountConfirmation": "Are you sure you want to permanently delete your account? This action cannot be undone.",
+  "done": "Done",
+  "selectFriends": "Select Friends",
+  "noFriendsToInvite": "No friends available to invite",
+  "currentParticipants": "Current Participants",
+  "favoritesHeader": "Favorites",
+  "friendsHeader": "Friends",
+  "videoCall": "Video Call",
+  "startChat": "Start Chat",
+  "favorite": "Favorite",
+  "block": "Block",
+  "unblock": "Unblock",
+  "deleteFriend": "Delete Friend",
+  "deleteFriendConfirmation": "Are you sure you want to delete {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Friend deleted successfully.",
+  "failedToDeleteFriend": "Failed to delete friend.",
+  "failedToUpdateFavorite": "Failed to update favorite status.",
+  "failedToUpdateBlock": "Failed to update block status.",
+  "addFriendImplementation": "Add friend functionality will be implemented here",
+  "noFriendsYet": "No friends yet. Add some!",
+  "noFriendsFoundForSearch": "No friends found for your search.",
+  "searchFriends": "Search friends...",
+  "contactsPermissionDenied": "Contacts permission denied.",
+  "failedToLoadFriends": "Failed to load friends: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+
+  "registrationFailed": "Registration failed. Please check details and try again.",
+  "loginFailed": "Login failed. Please check your email and password.",
+  "emailNotVerified": "Email not verified. Please check your inbox and verify your email.",
+  "invalidCredentials": "Invalid email or password.",
+  "weakPassword": "Password is too weak. Please use a stronger password.",
+  "emailAlreadyInUse": "The email address is already in use by another account.",
+  "userNotFound": "User not found. Please check your email or sign up.",
+  "networkError": "Network error. Please check your connection and try again.",
+  "authError": "An error occurred during authentication: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+
+  "inviteFriendsSuccess": "Friends invited successfully!",
+  "failedToInviteFriends": "Failed to invite friends.",
+
+  "passwordResetEmailSent": "Password reset email sent (if account exists).",
+  "passwordResetEmailFailed": "Failed to send password reset email.",
+  "accountDeletedLogoutFailed": "Account deleted, but logout failed: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Failed to delete account. Please try again.",
+  "errorDeletingAccount": "Error deleting account: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Auto-play Audio Messages",
+  "autoPlayAlways": "Always",
+  "autoPlayHeadphonesOnly": "Headphones/Bluetooth Only",
+  "autoPlayOff": "Off",
+  "termsOfService": "Terms of Service",
+  "couldNotLaunchUrl": "Could not launch {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "User ID not found. Cannot start chat.",
+  "failedToCreateChatroom": "Failed to create or get chatroom.",
+  "errorStartingChat": "Error starting chat: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Failed to open add from contacts: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Unknown",
+
+  "yesterday": "Yesterday",
+  "noChatsYet": "No chats yet.",
+  "noMessagesYet": "No messages yet",
+  "errorLoadingChats": "Error loading chats: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Failed to connect to chat service. Please try again.",
+  "couldNotEstablishConnection": "Could not establish chat connection.",
+  "emptyChat": "Empty Chat",
+  "groupChat": "Group Chat",
+  "chatUser": "Chat User",
+
+  "addFriendsFromContacts": "Add Friends from Contacts",
+  "selectAll": "Select All",
+  "deselectAll": "Deselect All",
+  "contactHasNoPhoneNumber": "Contact has no phone number.",
+  "permissionDeniedCannotLoadContacts": "Permission denied. Cannot load contacts.",
+  "failedToLoadContacts": "Failed to load contacts: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "No contacts found on your device.",
+  "loadingContacts": "Loading contacts...",
+  "noPhoneNumber": "No phone number",
+  "pleaseSelectContactsToAdd": "Please select contacts to add.",
+  "selectedContactsNoValidPhones": "Selected contacts have no valid phone numbers.",
+  "authErrorPleaseLoginAgain": "Authentication error. Please log in again.",
+  "failedToAddFriends": "Failed to add friends.",
+  "serverError": "Server error: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "No contacts loaded to add.",
+  "addAll": "Add All",
+  "addSelected": "Add Selected ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Contact access required.",
+  "allowContactAccessMessage": "Allowing contact access makes it easy to find and add your LidyTalk friends.",
+  "allowAccess": "Allow Access",
+  "contactsPermissionPermanentlyDenied": "Contacts permission permanently denied. Please allow access manually in settings.",
+  "settings": "Settings",
+  "friendsAddedSuccessfully": "{count} friends added successfully.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+
+  "leaveChatroom": "Leave Chatroom",
+  "leaveChatConfirmation": "Are you sure you want to leave this chatroom?",
+  "leaveChatWarning": "You will not be able to rejoin unless invited again.",
+  "leaveButton": "Leave",
+  "leavingChatroom": "Leaving chatroom...",
+  "leftChatroomSuccess": "Successfully left the chatroom.",
+  "failedToLeaveChatroom": "Failed to leave chatroom.",
+  "errorLeavingChatroom": "Error leaving chatroom: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Leave Chat",
+  "returningFromInviteScreen": "Returning from invite screen.",
+
+  "myProfile": "My Profile",
+  "profileImageUpdatedSuccess": "Profile image updated successfully.",
+  "failedToUploadProfileImage": "Failed to upload profile image.",
+  "errorUploadingImage": "Error uploading image: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Nickname cannot be empty.",
+  "nicknameUpdatedSuccess": "Nickname updated successfully.",
+  "failedToUpdateNickname": "Failed to update nickname.",
+  "errorUpdatingNickname": "Error updating nickname: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Status Message",
+  "statusMessageUpdatedSuccess": "Status message updated successfully.",
+  "failedToUpdateStatusMessage": "Failed to update status message.",
+  "errorUpdatingStatusMessage": "Error updating status message: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "No email",
+  "noStatusMessage": "No status message",
+
+  "addFriendByPhone": "Add Friend by Phone",
+  "enterPhoneNumberPrompt": "Please enter a phone number.",
+  "phoneUserNotFound": "User not found.",
+  "errorSearchingUser": "Error searching user: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} added successfully!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Failed to add friend. They might already be your friend.",
+  "errorAddingFriend": "Error adding friend: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Search",
+
+  "inviteWithCount": "Invite ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+
+  "noNotifications": "No notifications.",
+  "clearAllNotifications": "Clear All Notifications",
+  "clearAllNotificationsConfirmation": "Are you sure you want to delete all notifications? This action cannot be undone.",
+  "allNotificationsDeleted": "All notifications have been deleted.",
+  "errorDeletingNotifications": "Error deleting notifications: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chat Room",
+  "findFriendsFromContacts": "Find friends from your contacts",
+  "syncContactsDescription": "Sync your contacts to find friends who are already using Lidytalk.",
+  "accessContacts": "Access Contacts",
+  "userIdLabel": "User ID",
+  "phoneLabel": "Phone",
+  "contactsLabel": "Contacts",
+  "searchByUserIdHint": "Search by User ID",
+  "searchUserIdMinChars": "Type at least 2 characters to search",
+  "noUsersFoundWithUserId": "No users found with this User ID",
+  "noUsersFoundGeneric": "No users found",
+  "contactNotOnLidytalk": "{name} is not on Lidytalk or could not be added.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Search for friends by User ID",
+  "searchForFriendsByPhone": "Search for friends by Phone Number",
+  "videoCallDeclined": "The other party rejected the video call.",
+  "continueGoogle": "Continue with Google",
+  "continueApple": "Continue with Apple",
+  "linkGoogle": "Link Google account",
+  "linkApple": "Link Apple account",
+  "socialLinked": "Account linked.",
+  "socialExisting": "Sign in to your existing account first, then link this login method in Settings.",
+  "socialTaken": "This login method is already linked to an account.",
+  "socialProfileTaken": "Choose another nickname or user ID.",
+  "socialUnavailable": "This login method is currently unavailable.",
+  "replyAction": "Reply",
+  "copyOriginalAndTranslation": "Copy original and translation",
+  "exportTextOnly": "Text only (.txt)",
+  "exportWithMedia": "Include media and files (.html)",
+  "deleteForEveryone": "Delete for everyone"
+}

@@ -1,0 +1,426 @@
+{
+  "@@locale": "hu",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Bejelentkezés",
+  "signupTitle": "Regisztráció",
+  "emailHint": "E-mail",
+  "passwordHint": "Jelszó",
+  "nameHint": "Teljes név",
+  "confirmPasswordHint": "Jelszó megerősítése",
+  "loginButton": "Bejelentkezés",
+  "signupButton": "Regisztráció",
+  "forgotPassword": "Elfelejtette a jelszavát?",
+  "noAccount": "Még nincs fiókja?",
+  "hasAccount": "Már van fiókja?",
+  "verifyEmail": "Ellenőrizze az e-mailjét",
+  "verifyPhone": "Telefonszám ellenőrzése",
+  "enterDetails": "Adja meg az adatait",
+  "registrationComplete": "Regisztráció kész",
+  "rememberEmail": "E-mail megjegyzése",
+  "enterEmailPrompt": "Kérjük, adja meg e-mail-címét a megerősítő link fogadásához.",
+  "validEmailRequired": "Kérjük, adjon meg egy érvényes e-mail-címet",
+  "sendVerificationEmail": "Megerősítő e-mail küldése",
+  "emailVerificationSent": "Megerősítő linket küldtünk a(z) {email} címre. Kérjük, ellenőrizze a beérkező leveleit (és a spam mappát), majd kattintson a linkre.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Miután rákattintott a linkre, nyomja meg az alábbi gombot.",
+  "emailVerified": "Megerősítettem az e-mail-címem",
+  "resendVerificationEmail": "Megerősítő e-mail újraküldése",
+  "enterPhonePrompt": "Kérjük, adja meg a telefonszámát az ellenőrző kód fogadásához.",
+  "phoneNumber": "Telefonszám",
+  "sendVerificationCode": "Ellenőrző kód küldése",
+  "enterCodeSentToPhone": "Adja meg a telefonjára küldött kódot:",
+  "verificationCode": "Ellenőrző kód (OTP)",
+  "enter6DigitCode": "Kérjük, adja meg a 6 jegyű kódot",
+  "enterYourDetails": "Végül kérjük, adja meg az adatait.",
+  "nameOptional": "Név (nem kötelező)",
+  "nickname": "Becenév",
+  "nicknameRequired": "Kérjük, adjon meg egy becenevet",
+  "passwordRequired": "Kérjük, adjon meg egy jelszót",
+  "passwordRequirements": "A jelszó nem felel meg minden követelménynek",
+  "confirmPasswordRequired": "Kérjük, erősítse meg a jelszót",
+  "passwordsDoNotMatch": "A jelszavak nem egyeznek",
+  "register": "Regisztrálok",
+  "atLeast8Chars": "Legalább 8 karakter",
+  "containsLowercase": "Tartalmaz kisbetűt",
+  "containsNumber": "Tartalmaz számot",
+  "registrationSuccessful": "Sikeres regisztráció!",
+  "goToLogin": "Tovább a bejelentkezéshez",
+  "delete": "Törlés",
+  "cancel": "Mégse",
+  "deleteConfirmation": "Biztosan törli ezt az elemet?",
+  "settingsTitle": "Beállítások",
+  "profileTitle": "Profil",
+  "friendsTitle": "Ismerősök",
+  "chatsTitle": "Csevegések",
+  "notificationsTitle": "Értesítések",
+  "themeTitle": "Téma",
+  "darkMode": "Sötét mód",
+  "lightMode": "Világos mód",
+  "systemMode": "Rendszermód",
+  "language": "Nyelv",
+  "logout": "Kijelentkezés",
+  "send": "Küldés",
+  "typing": "gépel...",
+  "online": "Elérhető",
+  "offline": "Nem elérhető",
+  "inviteFriends": "Ismerősök meghívása",
+  "searchHint": "Keresés...",
+  "noMessages": "Még nincsenek üzenetek",
+  "noFriends": "Még nincsenek ismerősök",
+  "addFriend": "Ismerős hozzáadása",
+  "removeFriend": "Ismerős eltávolítása",
+  "confirm": "Megerősítés",
+  "deleteAccount": "Fiók törlése",
+  "edit": "Szerkesztés",
+  "save": "Mentés",
+  "error": "Hiba",
+  "success": "Siker",
+  "loading": "Betöltés...",
+  "retry": "Újra",
+  "ok": "OK",
+  "logoutConfirmation": "Biztosan ki szeretne jelentkezni?",
+  "deleteAccountConfirmation": "Biztosan véglegesen törli a fiókját? Ez a művelet nem vonható vissza.",
+  "done": "Kész",
+  "selectFriends": "Ismerősök kiválasztása",
+  "noFriendsToInvite": "Nincs meghívható ismerős",
+  "noFriendsFoundForSearch": "Nem található ismerős a keresésre.",
+  "currentParticipants": "Jelenlegi résztvevők",
+  "favoritesHeader": "Kedvencek",
+  "friendsHeader": "Ismerősök",
+  "videoCall": "Videohívás",
+  "startChat": "Csevegés indítása",
+  "favorite": "Kedvenc",
+  "block": "Letiltás",
+  "unblock": "Tiltás feloldása",
+  "deleteFriend": "Ismerős törlése",
+  "deleteFriendConfirmation": "Biztosan törli {name} ismerőst?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Ismerős sikeresen törölve.",
+  "failedToDeleteFriend": "Nem sikerült törölni az ismerőst.",
+  "failedToUpdateFavorite": "Nem sikerült frissíteni a kedvenc állapotot.",
+  "failedToUpdateBlock": "Nem sikerült frissíteni a tiltási állapotot.",
+  "addFriendImplementation": "Az ismerős hozzáadása funkció itt lesz megvalósítva",
+  "noFriendsYet": "Még nincsenek ismerősei. Adjon hozzá néhányat!",
+  "searchFriends": "Ismerősök keresése...",
+  "contactsPermissionDenied": "Névjegyekhez való hozzáférés megtagadva.",
+  "failedToLoadFriends": "Nem sikerült betölteni az ismerősöket: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "A regisztráció sikertelen. Ellenőrizze az adatokat, és próbálja újra.",
+  "loginFailed": "A bejelentkezés sikertelen. Ellenőrizze az e-mail-címet és a jelszót.",
+  "emailNotVerified": "Az e-mail-cím nincs megerősítve. Ellenőrizze a beérkező leveleit, és erősítse meg az e-mail-címét.",
+  "invalidCredentials": "Érvénytelen e-mail-cím vagy jelszó.",
+  "weakPassword": "A jelszó túl gyenge. Kérjük, használjon erősebb jelszót.",
+  "emailAlreadyInUse": "Ezt az e-mail-címet már egy másik fiók használja.",
+  "userNotFound": "A felhasználó nem található. Ellenőrizze az e-mail-címet, vagy regisztráljon.",
+  "networkError": "Hálózati hiba. Ellenőrizze a kapcsolatot, és próbálja újra.",
+  "authError": "Hiba történt a hitelesítés során: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Ismerősök sikeresen meghívva!",
+  "failedToInviteFriends": "Nem sikerült meghívni az ismerősöket.",
+  "passwordResetEmailSent": "Jelszó-visszaállító e-mail elküldve (ha létezik a fiók).",
+  "passwordResetEmailFailed": "Nem sikerült elküldeni a jelszó-visszaállító e-mailt.",
+  "accountDeletedLogoutFailed": "A fiók törölve, de a kijelentkezés sikertelen: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Nem sikerült törölni a fiókot. Kérjük, próbálja újra.",
+  "errorDeletingAccount": "Hiba a fiók törlésekor: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Hangüzenetek automatikus lejátszása",
+  "autoPlayAlways": "Mindig",
+  "autoPlayHeadphonesOnly": "Csak fejhallgatóval/Bluetooth-on",
+  "autoPlayOff": "Ki",
+  "termsOfService": "Felhasználási feltételek",
+  "couldNotLaunchUrl": "Nem sikerült megnyitni: {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "A felhasználói azonosító nem található. Nem indítható csevegés.",
+  "failedToCreateChatroom": "Nem sikerült létrehozni vagy lekérni a csevegőszobát.",
+  "errorStartingChat": "Hiba a csevegés indításakor: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Nem sikerült megnyitni a névjegyekből való hozzáadást: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Ismeretlen",
+  "yesterday": "Tegnap",
+  "noChatsYet": "Még nincsenek csevegések.",
+  "noMessagesYet": "Még nincsenek üzenetek",
+  "errorLoadingChats": "Hiba a csevegések betöltésekor: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Nem sikerült csatlakozni a csevegőszolgáltatáshoz. Kérjük, próbálja újra.",
+  "couldNotEstablishConnection": "Nem sikerült létrehozni a csevegési kapcsolatot.",
+  "emptyChat": "Üres csevegés",
+  "groupChat": "Csoportos csevegés",
+  "chatUser": "Csevegő felhasználó",
+  "addFriendsFromContacts": "Ismerősök hozzáadása a névjegyekből",
+  "selectAll": "Összes kijelölése",
+  "deselectAll": "Kijelölés megszüntetése",
+  "contactHasNoPhoneNumber": "A névjegyhez nem tartozik telefonszám.",
+  "permissionDeniedCannotLoadContacts": "Engedély megtagadva. A névjegyek nem tölthetők be.",
+  "failedToLoadContacts": "Nem sikerült betölteni a névjegyeket: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Nem találhatók névjegyek az eszközén.",
+  "loadingContacts": "Névjegyek betöltése...",
+  "noPhoneNumber": "Nincs telefonszám",
+  "pleaseSelectContactsToAdd": "Kérjük, válassza ki a hozzáadandó névjegyeket.",
+  "selectedContactsNoValidPhones": "A kiválasztott névjegyeknek nincs érvényes telefonszámuk.",
+  "authErrorPleaseLoginAgain": "Hitelesítési hiba. Kérjük, jelentkezzen be újra.",
+  "failedToAddFriends": "Nem sikerült hozzáadni az ismerősöket.",
+  "serverError": "Szerverhiba: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Nincsenek betöltött névjegyek a hozzáadáshoz.",
+  "addAll": "Összes hozzáadása",
+  "addSelected": "Kijelöltek hozzáadása ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Névjegy-hozzáférés szükséges.",
+  "allowContactAccessMessage": "A névjegyekhez való hozzáférés engedélyezése megkönnyíti LidyTalk ismerősei megtalálását és hozzáadását.",
+  "allowAccess": "Hozzáférés engedélyezése",
+  "contactsPermissionPermanentlyDenied": "A névjegyekhez való hozzáférés véglegesen megtagadva. Kérjük, engedélyezze manuálisan a beállításokban.",
+  "settings": "Beállítások",
+  "friendsAddedSuccessfully": "{count} ismerős sikeresen hozzáadva.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Csevegőszoba elhagyása",
+  "leaveChatConfirmation": "Biztosan elhagyja ezt a csevegőszobát?",
+  "leaveChatWarning": "Nem tud újra csatlakozni, hacsak nem hívják meg ismét.",
+  "leaveButton": "Kilépés",
+  "leavingChatroom": "Kilépés a csevegőszobából...",
+  "leftChatroomSuccess": "Sikeresen kilépett a csevegőszobából.",
+  "failedToLeaveChatroom": "Nem sikerült kilépni a csevegőszobából.",
+  "errorLeavingChatroom": "Hiba a csevegőszobából való kilépéskor: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Csevegés elhagyása",
+  "returningFromInviteScreen": "Visszatérés a meghívási képernyőről.",
+  "myProfile": "Profilom",
+  "profileImageUpdatedSuccess": "Profilkép sikeresen frissítve.",
+  "failedToUploadProfileImage": "Nem sikerült feltölteni a profilképet.",
+  "errorUploadingImage": "Hiba a kép feltöltésekor: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "A becenév nem lehet üres.",
+  "nicknameUpdatedSuccess": "Becenév sikeresen frissítve.",
+  "failedToUpdateNickname": "Nem sikerült frissíteni a becenevet.",
+  "errorUpdatingNickname": "Hiba a becenév frissítésekor: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Állapotüzenet",
+  "statusMessageUpdatedSuccess": "Állapotüzenet sikeresen frissítve.",
+  "failedToUpdateStatusMessage": "Nem sikerült frissíteni az állapotüzenetet.",
+  "errorUpdatingStatusMessage": "Hiba az állapotüzenet frissítésekor: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Nincs e-mail-cím",
+  "noStatusMessage": "Nincs állapotüzenet",
+  "addFriendByPhone": "Ismerős hozzáadása telefon alapján",
+  "enterPhoneNumberPrompt": "Kérjük, adjon meg egy telefonszámot.",
+  "phoneUserNotFound": "A felhasználó nem található.",
+  "errorSearchingUser": "Hiba a felhasználó keresésekor: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} sikeresen hozzáadva!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Nem sikerült hozzáadni az ismerőst. Lehet, hogy már ismerősök.",
+  "errorAddingFriend": "Hiba az ismerős hozzáadásakor: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Keresés",
+  "inviteWithCount": "Meghívás ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Nincsenek értesítések.",
+  "clearAllNotifications": "Összes értesítés törlése",
+  "clearAllNotificationsConfirmation": "Biztosan törli az összes értesítést? Ez a művelet nem vonható vissza.",
+  "allNotificationsDeleted": "Minden értesítés törölve lett.",
+  "errorDeletingNotifications": "Hiba az értesítések törlésekor: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Csevegőszoba",
+  "findFriendsFromContacts": "Ismerősök keresése a névjegyekből",
+  "syncContactsDescription": "Szinkronizálja névjegyeit, hogy megtalálja a már LidyTalk-ot használó ismerőseit.",
+  "accessContacts": "Névjegyek elérése",
+  "userIdLabel": "Felhasználói azonosító",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Névjegyek",
+  "searchByUserIdHint": "Keresés felhasználói azonosító alapján",
+  "searchUserIdMinChars": "Írjon be legalább 2 karaktert a kereséshez",
+  "noUsersFoundWithUserId": "Nem található felhasználó ezzel a felhasználói azonosítóval",
+  "noUsersFoundGeneric": "Nem találhatók felhasználók",
+  "contactNotOnLidytalk": "{name} nincs fent a LidyTalk-on, vagy nem sikerült hozzáadni.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Ismerősök keresése felhasználói azonosító alapján",
+  "searchForFriendsByPhone": "Ismerősök keresése telefonszám alapján",
+  "videoCallDeclined": "A másik fél elutasította a videohívást.",
+  "continueGoogle": "Folytatás Google-lal",
+  "continueApple": "Folytatás Apple-lel",
+  "linkGoogle": "Google-fiók összekapcsolása",
+  "linkApple": "Apple-fiók összekapcsolása",
+  "socialLinked": "Fiók összekapcsolva.",
+  "socialExisting": "Először jelentkezzen be meglévő fiókjába, majd kapcsolja össze ezt a bejelentkezési módot a Beállításokban.",
+  "socialTaken": "Ez a bejelentkezési mód már egy másik fiókhoz van kapcsolva.",
+  "socialProfileTaken": "Válasszon másik becenevet vagy felhasználói azonosítót.",
+  "socialUnavailable": "Ez a bejelentkezési mód jelenleg nem érhető el.",
+  "replyAction": "Válasz",
+  "copyOriginalAndTranslation": "Eredeti és fordítás másolása",
+  "exportTextOnly": "Csak szöveg (.txt)",
+  "exportWithMedia": "Média és fájlok hozzáadása (.html)",
+  "deleteForEveryone": "Törlés mindenkinek"
+}

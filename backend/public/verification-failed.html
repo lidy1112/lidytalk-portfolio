@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JPGSHQJWJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9JPGSHQJWJ');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Email Verification Failed | LidyTalk</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 12px; background-color: #f9f9f9; }
+        h1 { color: #f44336; }
+        .error-message { margin-top: 20px; color: #777; }
+        .language-selector { margin-bottom: 20px; }
+        .language-selector button { 
+            padding: 5px 10px; 
+            margin: 0 5px; 
+            cursor: pointer; 
+            background-color: #f0f0f0; 
+            border: 1px solid #ccc; 
+            border-radius: 8px; 
+        }
+        .language-selector button.active { 
+            background-color: #f44336; 
+            color: white; 
+            border-color: #f44336; 
+        }
+    </style>
+</head>
+<body>
+    <div id="lang-mount" class="language-selector"></div>
+    <div class="container">
+        <h1 id="title">❌ Email Verification Failed</h1>
+        <p id="message">Email verification failed.</p>
+        <div class="error-message" id="error-details">Loading error information...</div>
+        <p style="margin-top: 22px;">
+            <a href="lidytalk://open" style="display: inline-block; padding: 10px 22px; background: #334155; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600;">LidyTalk</a>
+        </p>
+    </div>
+
+    <script src="/js/support-i18n.js"></script>
+    <script>
+        const errorParam = new URLSearchParams(window.location.search).get('error');
+        window.LidySupportI18n.mountSelector(document.getElementById('lang-mount'), function (s) {
+            document.title = s.vfTitle.replace(/^❌\s*/, '') + ' | LidyTalk';
+            document.getElementById('title').textContent = s.vfTitle;
+            document.getElementById('message').textContent = s.vfMsg;
+            let detail = s.vfUnk;
+            if (errorParam === 'missing_token') detail = s.vfMiss;
+            else if (errorParam === 'invalid_or_expired_token') detail = s.vfInv;
+            else if (errorParam === 'email_already_verified') detail = s.vfAlready;
+            document.getElementById('error-details').textContent = `${s.vfErr}${detail}`;
+        });
+    </script>
+</body>
+</html>

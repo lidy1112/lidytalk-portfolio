@@ -1,0 +1,426 @@
+{
+  "@@locale": "ur",
+  "appTitle": "LidyTalk",
+  "loginTitle": "لاگ ان",
+  "signupTitle": "سائن اپ",
+  "emailHint": "ای میل",
+  "passwordHint": "پاس ورڈ",
+  "nameHint": "پورا نام",
+  "confirmPasswordHint": "پاس ورڈ کی تصدیق کریں",
+  "loginButton": "لاگ ان",
+  "signupButton": "سائن اپ",
+  "forgotPassword": "پاس ورڈ بھول گئے؟",
+  "noAccount": "اکاؤنٹ نہیں ہے؟",
+  "hasAccount": "پہلے سے اکاؤنٹ ہے؟",
+  "verifyEmail": "اپنا ای میل چیک کریں",
+  "verifyPhone": "فون نمبر کی تصدیق کریں",
+  "enterDetails": "اپنی تفصیلات درج کریں",
+  "registrationComplete": "رجسٹریشن مکمل ہو گئی",
+  "rememberEmail": "ای میل یاد رکھیں",
+  "enterEmailPrompt": "تصدیقی لنک حاصل کرنے کے لیے براہ کرم اپنا ای میل پتہ درج کریں۔",
+  "validEmailRequired": "براہ کرم ایک درست ای میل درج کریں",
+  "sendVerificationEmail": "تصدیقی ای میل بھیجیں",
+  "emailVerificationSent": "{email} پر ایک تصدیقی لنک بھیج دیا گیا ہے۔ براہ کرم اپنا ان باکس (اور اسپام فولڈر) چیک کریں اور لنک پر کلک کریں۔",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "لنک پر کلک کرنے کے بعد، نیچے دیے گئے بٹن کو دبائیں۔",
+  "emailVerified": "میں نے اپنا ای میل تصدیق کر دیا ہے",
+  "resendVerificationEmail": "تصدیقی ای میل دوبارہ بھیجیں",
+  "enterPhonePrompt": "تصدیقی کوڈ حاصل کرنے کے لیے براہ کرم اپنا فون نمبر درج کریں۔",
+  "phoneNumber": "فون نمبر",
+  "sendVerificationCode": "تصدیقی کوڈ بھیجیں",
+  "enterCodeSentToPhone": "اپنے فون پر بھیجا گیا کوڈ درج کریں:",
+  "verificationCode": "تصدیقی کوڈ (OTP)",
+  "enter6DigitCode": "براہ کرم 6 ہندسوں کا کوڈ درج کریں",
+  "enterYourDetails": "آخر میں، براہ کرم اپنی تفصیلات درج کریں۔",
+  "nameOptional": "نام (اختیاری)",
+  "nickname": "عرفی نام",
+  "nicknameRequired": "براہ کرم ایک عرفی نام درج کریں",
+  "passwordRequired": "براہ کرم پاس ورڈ درج کریں",
+  "passwordRequirements": "پاس ورڈ تمام تقاضوں پر پورا نہیں اترتا",
+  "confirmPasswordRequired": "براہ کرم اپنے پاس ورڈ کی تصدیق کریں",
+  "passwordsDoNotMatch": "پاس ورڈز مماثل نہیں ہیں",
+  "register": "رجسٹر کریں",
+  "atLeast8Chars": "کم از کم 8 حروف",
+  "containsLowercase": "اس میں ایک چھوٹا حرف شامل ہو",
+  "containsNumber": "اس میں ایک عدد شامل ہو",
+  "registrationSuccessful": "رجسٹریشن کامیاب رہی!",
+  "goToLogin": "لاگ ان پر جائیں",
+  "delete": "حذف کریں",
+  "cancel": "منسوخ کریں",
+  "deleteConfirmation": "کیا آپ واقعی اس آئٹم کو حذف کرنا چاہتے ہیں؟",
+  "settingsTitle": "ترتیبات",
+  "profileTitle": "پروفائل",
+  "friendsTitle": "دوست",
+  "chatsTitle": "چیٹس",
+  "notificationsTitle": "اطلاعات",
+  "themeTitle": "تھیم",
+  "darkMode": "ڈارک موڈ",
+  "lightMode": "لائٹ موڈ",
+  "systemMode": "سسٹم موڈ",
+  "language": "زبان",
+  "logout": "لاگ آؤٹ",
+  "send": "بھیجیں",
+  "typing": "لکھ رہے ہیں...",
+  "online": "آن لائن",
+  "offline": "آف لائن",
+  "inviteFriends": "دوستوں کو مدعو کریں",
+  "searchHint": "تلاش کریں...",
+  "noMessages": "ابھی تک کوئی پیغام نہیں ہے",
+  "noFriends": "ابھی تک کوئی دوست نہیں ہے",
+  "addFriend": "دوست شامل کریں",
+  "removeFriend": "دوست ہٹائیں",
+  "confirm": "تصدیق کریں",
+  "deleteAccount": "اکاؤنٹ حذف کریں",
+  "edit": "ترمیم کریں",
+  "save": "محفوظ کریں",
+  "error": "خرابی",
+  "success": "کامیابی",
+  "loading": "لوڈ ہو رہا ہے...",
+  "retry": "دوبارہ کوشش کریں",
+  "ok": "ٹھیک ہے",
+  "logoutConfirmation": "کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟",
+  "deleteAccountConfirmation": "کیا آپ واقعی اپنا اکاؤنٹ مستقل طور پر حذف کرنا چاہتے ہیں؟ یہ عمل واپس نہیں ہو سکتا۔",
+  "done": "مکمل",
+  "selectFriends": "دوست منتخب کریں",
+  "noFriendsToInvite": "مدعو کرنے کے لیے کوئی دوست دستیاب نہیں ہے",
+  "noFriendsFoundForSearch": "آپ کی تلاش کے لیے کوئی دوست نہیں ملا۔",
+  "currentParticipants": "موجودہ شرکاء",
+  "favoritesHeader": "پسندیدہ",
+  "friendsHeader": "دوست",
+  "videoCall": "ویڈیو کال",
+  "startChat": "چیٹ شروع کریں",
+  "favorite": "پسندیدہ",
+  "block": "بلاک کریں",
+  "unblock": "ان بلاک کریں",
+  "deleteFriend": "دوست حذف کریں",
+  "deleteFriendConfirmation": "کیا آپ واقعی {name} کو حذف کرنا چاہتے ہیں؟",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "دوست کامیابی سے حذف ہو گیا۔",
+  "failedToDeleteFriend": "دوست کو حذف کرنے میں ناکامی ہوئی۔",
+  "failedToUpdateFavorite": "پسندیدہ کی حیثیت اپ ڈیٹ کرنے میں ناکامی ہوئی۔",
+  "failedToUpdateBlock": "بلاک کی حیثیت اپ ڈیٹ کرنے میں ناکامی ہوئی۔",
+  "addFriendImplementation": "دوست شامل کرنے کی سہولت یہاں فراہم کی جائے گی",
+  "noFriendsYet": "ابھی تک کوئی دوست نہیں ہے۔ کچھ شامل کریں!",
+  "searchFriends": "دوست تلاش کریں...",
+  "contactsPermissionDenied": "رابطوں کی اجازت مسترد کر دی گئی۔",
+  "failedToLoadFriends": "دوستوں کو لوڈ کرنے میں ناکامی ہوئی: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "رجسٹریشن ناکام ہو گئی۔ براہ کرم تفصیلات چیک کریں اور دوبارہ کوشش کریں۔",
+  "loginFailed": "لاگ ان ناکام ہو گیا۔ براہ کرم اپنا ای میل اور پاس ورڈ چیک کریں۔",
+  "emailNotVerified": "ای میل کی تصدیق نہیں ہوئی۔ براہ کرم اپنا ان باکس چیک کریں اور اپنے ای میل کی تصدیق کریں۔",
+  "invalidCredentials": "غلط ای میل یا پاس ورڈ۔",
+  "weakPassword": "پاس ورڈ بہت کمزور ہے۔ براہ کرم زیادہ مضبوط پاس ورڈ استعمال کریں۔",
+  "emailAlreadyInUse": "یہ ای میل پتہ پہلے سے کسی دوسرے اکاؤنٹ میں استعمال ہو رہا ہے۔",
+  "userNotFound": "صارف نہیں ملا۔ براہ کرم اپنا ای میل چیک کریں یا سائن اپ کریں۔",
+  "networkError": "نیٹ ورک کی خرابی۔ براہ کرم اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
+  "authError": "توثیق کے دوران ایک خرابی پیش آئی: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "دوستوں کو کامیابی سے مدعو کر دیا گیا!",
+  "failedToInviteFriends": "دوستوں کو مدعو کرنے میں ناکامی ہوئی۔",
+  "passwordResetEmailSent": "پاس ورڈ ری سیٹ کرنے کا ای میل بھیج دیا گیا ہے (اگر اکاؤنٹ موجود ہو)۔",
+  "passwordResetEmailFailed": "پاس ورڈ ری سیٹ کرنے کا ای میل بھیجنے میں ناکامی ہوئی۔",
+  "accountDeletedLogoutFailed": "اکاؤنٹ حذف ہو گیا، لیکن لاگ آؤٹ ناکام رہا: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "اکاؤنٹ حذف کرنے میں ناکامی ہوئی۔ براہ کرم دوبارہ کوشش کریں۔",
+  "errorDeletingAccount": "اکاؤنٹ حذف کرنے میں خرابی: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "آڈیو پیغامات خودکار چلائیں",
+  "autoPlayAlways": "ہمیشہ",
+  "autoPlayHeadphonesOnly": "صرف ہیڈ فونز/بلوٹوتھ",
+  "autoPlayOff": "بند",
+  "termsOfService": "سروس کی شرائط",
+  "couldNotLaunchUrl": "{url} کھولا نہیں جا سکا",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "صارف کی ID نہیں ملی۔ چیٹ شروع نہیں کی جا سکتی۔",
+  "failedToCreateChatroom": "چیٹ روم بنانے یا حاصل کرنے میں ناکامی ہوئی۔",
+  "errorStartingChat": "چیٹ شروع کرنے میں خرابی: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "رابطوں سے شامل کریں کھولنے میں ناکامی ہوئی: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "نامعلوم",
+  "yesterday": "کل",
+  "noChatsYet": "ابھی تک کوئی چیٹ نہیں ہے۔",
+  "noMessagesYet": "ابھی تک کوئی پیغام نہیں ہے",
+  "errorLoadingChats": "چیٹس لوڈ کرنے میں خرابی: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "چیٹ سروس سے منسلک ہونے میں ناکامی ہوئی۔ براہ کرم دوبارہ کوشش کریں۔",
+  "couldNotEstablishConnection": "چیٹ کنکشن قائم نہیں ہو سکا۔",
+  "emptyChat": "خالی چیٹ",
+  "groupChat": "گروپ چیٹ",
+  "chatUser": "چیٹ صارف",
+  "addFriendsFromContacts": "رابطوں سے دوست شامل کریں",
+  "selectAll": "سب منتخب کریں",
+  "deselectAll": "سب کی انتخاب منسوخ کریں",
+  "contactHasNoPhoneNumber": "رابطے کا کوئی فون نمبر نہیں ہے۔",
+  "permissionDeniedCannotLoadContacts": "اجازت مسترد کر دی گئی۔ رابطے لوڈ نہیں ہو سکتے۔",
+  "failedToLoadContacts": "رابطے لوڈ کرنے میں ناکامی ہوئی: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "آپ کے آلے پر کوئی رابطہ نہیں ملا۔",
+  "loadingContacts": "رابطے لوڈ ہو رہے ہیں...",
+  "noPhoneNumber": "کوئی فون نمبر نہیں",
+  "pleaseSelectContactsToAdd": "براہ کرم شامل کرنے کے لیے رابطے منتخب کریں۔",
+  "selectedContactsNoValidPhones": "منتخب کردہ رابطوں میں کوئی درست فون نمبر نہیں ہے۔",
+  "authErrorPleaseLoginAgain": "توثیق کی خرابی۔ براہ کرم دوبارہ لاگ ان کریں۔",
+  "failedToAddFriends": "دوستوں کو شامل کرنے میں ناکامی ہوئی۔",
+  "serverError": "سرور کی خرابی: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "شامل کرنے کے لیے کوئی رابطہ لوڈ نہیں ہوا۔",
+  "addAll": "سب شامل کریں",
+  "addSelected": "منتخب کردہ شامل کریں ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "رابطوں تک رسائی درکار ہے۔",
+  "allowContactAccessMessage": "رابطوں تک رسائی کی اجازت دینے سے آپ کے LidyTalk دوستوں کو تلاش کرنا اور شامل کرنا آسان ہو جاتا ہے۔",
+  "allowAccess": "رسائی کی اجازت دیں",
+  "contactsPermissionPermanentlyDenied": "رابطوں کی اجازت مستقل طور پر مسترد کر دی گئی ہے۔ براہ کرم ترتیبات میں جا کر دستی طور پر رسائی کی اجازت دیں۔",
+  "settings": "ترتیبات",
+  "friendsAddedSuccessfully": "{count} دوست کامیابی سے شامل کر لیے گئے۔",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "چیٹ روم چھوڑیں",
+  "leaveChatConfirmation": "کیا آپ واقعی یہ چیٹ روم چھوڑنا چاہتے ہیں؟",
+  "leaveChatWarning": "دوبارہ مدعو کیے جانے کے بغیر آپ دوبارہ شامل نہیں ہو سکیں گے۔",
+  "leaveButton": "چھوڑیں",
+  "leavingChatroom": "چیٹ روم چھوڑا جا رہا ہے...",
+  "leftChatroomSuccess": "چیٹ روم کامیابی سے چھوڑ دیا گیا۔",
+  "failedToLeaveChatroom": "چیٹ روم چھوڑنے میں ناکامی ہوئی۔",
+  "errorLeavingChatroom": "چیٹ روم چھوڑنے میں خرابی: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "چیٹ چھوڑیں",
+  "returningFromInviteScreen": "دعوت نامہ اسکرین سے واپس آ رہے ہیں۔",
+  "myProfile": "میرا پروفائل",
+  "profileImageUpdatedSuccess": "پروفائل تصویر کامیابی سے اپ ڈیٹ ہو گئی۔",
+  "failedToUploadProfileImage": "پروفائل تصویر اپ لوڈ کرنے میں ناکامی ہوئی۔",
+  "errorUploadingImage": "تصویر اپ لوڈ کرنے میں خرابی: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "عرفی نام خالی نہیں ہو سکتا۔",
+  "nicknameUpdatedSuccess": "عرفی نام کامیابی سے اپ ڈیٹ ہو گیا۔",
+  "failedToUpdateNickname": "عرفی نام اپ ڈیٹ کرنے میں ناکامی ہوئی۔",
+  "errorUpdatingNickname": "عرفی نام اپ ڈیٹ کرنے میں خرابی: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "اسٹیٹس پیغام",
+  "statusMessageUpdatedSuccess": "اسٹیٹس پیغام کامیابی سے اپ ڈیٹ ہو گیا۔",
+  "failedToUpdateStatusMessage": "اسٹیٹس پیغام اپ ڈیٹ کرنے میں ناکامی ہوئی۔",
+  "errorUpdatingStatusMessage": "اسٹیٹس پیغام اپ ڈیٹ کرنے میں خرابی: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "کوئی ای میل نہیں",
+  "noStatusMessage": "کوئی اسٹیٹس پیغام نہیں",
+  "addFriendByPhone": "فون کے ذریعے دوست شامل کریں",
+  "enterPhoneNumberPrompt": "براہ کرم فون نمبر درج کریں۔",
+  "phoneUserNotFound": "صارف نہیں ملا۔",
+  "errorSearchingUser": "صارف تلاش کرنے میں خرابی: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} کامیابی سے شامل ہو گئے!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "دوست شامل کرنے میں ناکامی ہوئی۔ ہو سکتا ہے وہ پہلے سے آپ کے دوست ہوں۔",
+  "errorAddingFriend": "دوست شامل کرنے میں خرابی: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "تلاش کریں",
+  "inviteWithCount": "مدعو کریں ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "کوئی اطلاع نہیں ہے۔",
+  "clearAllNotifications": "تمام اطلاعات صاف کریں",
+  "clearAllNotificationsConfirmation": "کیا آپ واقعی تمام اطلاعات حذف کرنا چاہتے ہیں؟ یہ عمل واپس نہیں ہو سکتا۔",
+  "allNotificationsDeleted": "تمام اطلاعات حذف کر دی گئی ہیں۔",
+  "errorDeletingNotifications": "اطلاعات حذف کرنے میں خرابی: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "چیٹ روم",
+  "findFriendsFromContacts": "اپنے رابطوں میں سے دوست تلاش کریں",
+  "syncContactsDescription": "ایسے دوستوں کو تلاش کرنے کے لیے اپنے رابطے سنک کریں جو پہلے سے LidyTalk استعمال کر رہے ہیں۔",
+  "accessContacts": "رابطوں تک رسائی",
+  "userIdLabel": "صارف ID",
+  "phoneLabel": "فون",
+  "contactsLabel": "رابطے",
+  "searchByUserIdHint": "صارف ID سے تلاش کریں",
+  "searchUserIdMinChars": "تلاش کرنے کے لیے کم از کم 2 حروف ٹائپ کریں",
+  "noUsersFoundWithUserId": "اس صارف ID کے ساتھ کوئی صارف نہیں ملا",
+  "noUsersFoundGeneric": "کوئی صارف نہیں ملا",
+  "contactNotOnLidytalk": "{name} LidyTalk پر نہیں ہے یا اسے شامل نہیں کیا جا سکا۔",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "صارف ID کے ذریعے دوست تلاش کریں",
+  "searchForFriendsByPhone": "فون نمبر کے ذریعے دوست تلاش کریں",
+  "videoCallDeclined": "دوسرے فریق نے ویڈیو کال مسترد کر دی۔",
+  "continueGoogle": "Google کے ساتھ جاری رکھیں",
+  "continueApple": "Apple کے ساتھ جاری رکھیں",
+  "linkGoogle": "Google اکاؤنٹ منسلک کریں",
+  "linkApple": "Apple اکاؤنٹ منسلک کریں",
+  "socialLinked": "اکاؤنٹ منسلک ہو گیا۔",
+  "socialExisting": "پہلے اپنے موجودہ اکاؤنٹ میں سائن ان کریں، پھر ترتیبات میں جا کر لاگ ان کا یہ طریقہ منسلک کریں۔",
+  "socialTaken": "لاگ ان کا یہ طریقہ پہلے سے کسی اکاؤنٹ سے منسلک ہے۔",
+  "socialProfileTaken": "کوئی دوسرا عرفی نام یا صارف ID منتخب کریں۔",
+  "socialUnavailable": "لاگ ان کا یہ طریقہ فی الحال دستیاب نہیں ہے۔",
+  "replyAction": "جواب دیں",
+  "copyOriginalAndTranslation": "اصل اور ترجمہ کاپی کریں",
+  "exportTextOnly": "صرف متن (.txt)",
+  "exportWithMedia": "میڈیا اور فائلیں شامل کریں (.html)",
+  "deleteForEveryone": "سب کے لیے حذف کریں"
+}

@@ -1,0 +1,626 @@
+# LidyTalk API Endpoints Summary
+
+This document summarizes the available API endpoints, their methods, URLs, expected inputs, and outputs.
+
+---
+
+## App Controller (`/`)
+
+### 1. Get Hello Message
+- **Method:** GET
+- **URL:** `/`
+- **Description:** Returns a simple greeting message.
+- **Input:** None
+- **Output (Success):** `200 OK` with a plain text string (e.g., "Hello World!").
+- **Output (Error):** None specified.
+
+---
+
+## Auth Controller (`/auth`)
+
+### 1. Request Email Verification
+- **Method:** POST
+- **URL:** `/auth/request-verification`
+- **Description:** Sends a verification link to the user's email address.
+- **Input:** JSON Body
+  ```json
+  {
+    "email": "user@example.com"
+  }
+  ```
+- **Output (Success):** `204 No Content`
+- **Output (Error):**
+    - `409 Conflict`: Email already verified.
+    - `500 Internal Server Error`: Failed to send email.
+
+### 2. Verify Email Address
+- **Method:** GET
+- **URL:** `/auth/verify-email?token={verificationToken}`
+- **Description:** Verifies the email address using the token received via email.
+- **Input:** Query Parameter `token` (string).
+- **Output (Success):** `302 Found` - Redirects to a frontend success page (e.g., `/verification-success`).
+- **Output (Error):** `302 Found` - Redirects to a frontend failure page (e.g., `/verification-failed?error=...`) with possible errors:
+    - `missing_token`: Token was not provided.
+    - `invalid_or_expired_token`: Token is invalid or has expired (`400 Bad Request`).
+    - `email_already_verified`: Email was already verified (`409 Conflict`).
+    - `unknown_error`: Internal server error (`500 Internal Server Error`).
+
+### 3. Register New User
+- **Method:** POST
+- **URL:** `/auth/register`
+- **Description:** Registers a new user account after their email has been verified.
+- **Input:** JSON Body
+  ```json
+  {
+    "email": "user@example.com",
+    "password": "yourSecurePassword123",
+    "nickname": "unique_nickname",
+    "phone": "010-1234-5678", // Optional
+    "name": "Hong Gildong"     // Optional
+  }
+  ```
+- **Output (Success):** `200 OK` with user details (excluding password).
+  ```json
+  {
+    "id": "uuid-string",
+    "email": "user@example.com",
+    "phone": "010-1234-5678", // Optional
+    "name": "Hong Gildong",     // Optional
+    "nickname": "unique_nickname",
+    "isEmailVerified": true,
+    "emailVerificationToken": null,
+    "emailVerificationExpires": null,
+    "createdAt": "timestamp",
+    "updatedAt": "timestamp"
+  }
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Email not verified.
+    - `404 Not Found`: User record for email not found (verification likely didn't happen).
+    - `409 Conflict`: User already registered, or email/nickname is taken.
+    - `500 Internal Server Error`: Failed to register user.
+
+### 4. User Login
+- **Method:** POST
+- **URL:** `/auth/login`
+- **Description:** Authenticates a user and returns a JWT access token.
+- **Input:** JSON Body
+  ```json
+  {
+    "email": "user@example.com",
+    "password": "yourSecurePassword123"
+  }
+  ```
+- **Output (Success):** `200 OK` with JWT access token.
+  ```json
+  {
+    "access_token": "jwt.token.string"
+  }
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Invalid credentials.
+
+### 5. Check Email Verification Status
+- **Method:** GET
+- **URL:** `/auth/verification-status?email={userEmail}`
+- **Description:** Checks if a given email address has been verified.
+- **Input:** Query Parameter `email` (string, must be a valid email format).
+- **Output (Success):** `200 OK` with verification status.
+  ```json
+  {
+    "isVerified": true
+  }
+  ```
+  or
+  ```json
+  {
+    "isVerified": false
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid email format provided.
+
+### 6. User Logout
+- **Method:** POST
+- **URL:** `/auth/logout`
+- **Description:** Logs out the currently authenticated user. For stateless JWT, this endpoint primarily serves as a convention; the client must discard the token.
+- **Input:** None (Requires Bearer Token in Authorization header)
+- **Output (Success):** `204 No Content`
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required (Bearer token missing or invalid).
+
+---
+
+## Users Controller (`/users`)
+
+**Note:** All endpoints require authentication (Bearer Token).
+
+### 1. Update Nickname
+- **Method:** PATCH
+- **URL:** `/users/me/nickname`
+- **Description:** Updates the nickname for the currently authenticated user.
+- **Input:** JSON Body
+  ```json
+  {
+    "nickname": "new_nickname"
+  }
+  ```
+- **Output (Success):** `200 OK` with updated user profile (excluding password). Example:
+  ```json
+  {
+    "id": "uuid-string",
+    "email": "user@example.com",
+    "name": "Hong Gildong",
+    "nickname": "new_nickname",
+    "statusMessage": "Current status",
+    "profileImageUrl": "/uploads/profile-images/image.jpg"
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid input data (e.g., nickname too long).
+    - `401 Unauthorized`: Authentication required.
+    - `404 Not Found`: User not found.
+
+---
+
+## Friends Controller (`/friends`)
+
+**Note:** All endpoints require authentication (Bearer Token).
+
+### 1. Add Friend
+- **Method:** POST
+- **URL:** `/friends`
+- **Description:** Adds one or more new friends for the currently authenticated user.
+- **Input:** JSON Body (An object containing a 'friends' array)
+  ```json
+  {
+    "friends": [
+      {
+        "name": "Friend's Name 1",
+        "phones": ["010-1111-2222"] // Changed from phoneNumbers
+      },
+      {
+        "name": "Friend's Name 2",
+        "phones": ["010-3333-4444", "010-5555-6666"] // Changed from phoneNumbers
+      }
+    ]
+  }
+  ```
+- **Output (Success):** `201 Created` with an array of the newly created friend details.
+  ```json
+  [
+    {
+      "id": "uuid-string", // Corrected: Removed duplicate id
+      "userId": "uuid-string-of-owner",
+      "name": "Friend's Name",
+      "phones": ["010-1111-2222", "010-3333-4444"], // Changed from phoneNumbers
+      "linkedUserId": "uuid-string-of-linked-user", // Added (nullable)
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    },
+    ...
+  ]
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid input data in one or more objects in the array (e.g., missing name, invalid phone number format).
+    - `401 Unauthorized`: Authentication required.
+    - `409 Conflict`: Nickname is already taken (Note: This error might not be applicable here unless friend names need to be unique per user, which wasn't specified).
+
+### 2. Get Friends List
+- **Method:** GET
+- **URL:** `/friends`
+- **Description:** Retrieves the list of friends for the currently authenticated user.
+- **Input:** None
+- **Output (Success):** `200 OK` with an array of friend objects, including linked user profile if available.
+  ```json
+  [
+    {
+      "id": "uuid-string-1",
+      "userId": "uuid-string-of-owner",
+      "name": "Friend's Name 1", // Name from contact
+      "phones": ["010-1111-2222"],
+      "linkedUserId": "uuid-string-of-linked-user-1",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp",
+      "linkedUser": { // Linked user's profile info
+        "id": "uuid-string-of-linked-user-1",
+        "name": "Linked User Actual Name", // Name from User profile
+        "nickname": "LinkedUserNickname",
+        "statusMessage": "Linked user status",
+        "profileImageUrl": "/uploads/profile-images/linked1.jpg"
+      }
+    },
+    {
+      "id": "uuid-string-2",
+      "userId": "uuid-string-of-owner",
+      "name": "Friend's Name 2", // Name from contact
+      "phones": ["010-3333-4444", "010-5555-6666"],
+      "linkedUserId": null, // No linked user
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp",
+      "linkedUser": null // No linked user profile info
+    },
+    ...
+  ]
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required.
+
+### 3. Update Status Message
+- **Method:** PATCH
+- **URL:** `/users/me/status-message`
+- **Description:** Updates the status message for the currently authenticated user.
+- **Input:** JSON Body
+  ```json
+  {
+    "statusMessage": "New status message here"
+  }
+  ```
+  (Providing an empty string or `null` might clear the status message, depending on service logic - currently defaults to empty string if omitted).
+- **Output (Success):** `200 OK` with updated user profile (excluding password). Example:
+  ```json
+  {
+    "id": "uuid-string",
+    "email": "user@example.com",
+    "name": "Hong Gildong",
+    "nickname": "current_nickname",
+    "statusMessage": "New status message here",
+    "profileImageUrl": "/uploads/profile-images/image.jpg"
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid input data (e.g., message too long).
+    - `401 Unauthorized`: Authentication required.
+    - `404 Not Found`: User not found.
+
+### 4. Upload Profile Image
+- **Method:** POST
+- **URL:** `/users/me/profile-image`
+- **Description:** Uploads or replaces the profile image for the currently authenticated user.
+- **Input:** `multipart/form-data` with a field named `image` containing the image file (jpg, jpeg, png, gif).
+- **Output (Success):** `200 OK` with updated user profile (including the new `profileImageUrl`). Example:
+  ```json
+  {
+    "id": "uuid-string",
+    "email": "user@example.com",
+    "name": "Hong Gildong",
+    "nickname": "current_nickname",
+    "statusMessage": "Current status",
+    "profileImageUrl": "/uploads/profile-images/new-image.jpg"
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid file type or other upload error.
+    - `401 Unauthorized`: Authentication required.
+    - `404 Not Found`: User not found.
+
+### 5. Get Profile Info (Image URL)
+- **Method:** GET
+- **URL:** `/users/me/profile`
+- **Description:** Gets the profile information (currently just the image URL) for the authenticated user.
+- **Input:** None
+- **Output (Success):** `200 OK` with the user profile information.
+  ```json
+  {
+    "id": "uuid-string",
+    "email": "user@example.com",
+    "name": "Hong Gildong", // Added name
+    "nickname": "current_nickname",
+    "statusMessage": "Current status",
+    "profileImageUrl": "/uploads/profile-images/your-image-filename.jpg" // Value can be null
+  }
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required.
+    - `404 Not Found`: User not found.
+
+---
+
+## ChatRooms Controller (`/chatrooms`)
+
+**Note:** All endpoints require authentication (Bearer Token).
+
+### 1. Create Chat Room
+- **Method:** POST
+- **URL:** `/chatrooms`
+- **Description:** Creates a new chat room. If `participantUserIds` contains exactly one ID and `name` is not provided, it attempts to find or create a 1:1 chat room. Otherwise, it creates a group chat room.
+- **Input:** JSON Body (`CreateChatRoomDto`)
+  ```json
+  {
+    "participantUserIds": ["uuid-user-2"], // Required (at least one)
+    "name": "Optional Group Chat Name" // Optional, used for group chats
+  }
+  ```
+- **Output (Success):** `201 Created` with the chat room details including participants.
+  ```json
+  {
+    "id": "uuid-room",
+    "name": "Optional Group Chat Name", // null for 1:1 chats
+    "createdAt": "timestamp",
+    "updatedAt": "timestamp",
+    "participants": [
+      { "userId": "uuid-creator", "user": { /* user details */ } },
+      { "userId": "uuid-user-2", "user": { /* user details */ } }
+    ],
+    "latestMessage": null // Initially null
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Invalid input (e.g., non-existent user ID in `participantUserIds`).
+    - `401 Unauthorized`: Authentication required.
+    - `500 Internal Server Error`: Failed to create room.
+
+### 2. Get User's Chat Rooms
+- **Method:** GET
+- **URL:** `/chatrooms`
+- **Description:** Retrieves the list of chat rooms the current user is a participant in, ordered by last activity, including the latest message and participant details.
+- **Input:** None
+- **Output (Success):** `200 OK` with an array of chat room objects.
+  ```json
+  [
+    {
+      "id": "uuid-room-1",
+      "name": "Group Chat 1",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp",
+      "participants": [
+        { "userId": "uuid-user-1", "user": { /* safe user details */ } },
+        { "userId": "uuid-user-3", "user": { /* safe user details */ } }
+      ],
+      "latestMessage": { /* latest message details */ }
+    },
+    // ... other rooms
+  ]
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required.
+
+### 3. Send Text Message
+- **Method:** POST
+- **URL:** `/chatrooms/{roomId}/messages`
+- **Description:** Sends a text message to the specified chat room.
+- **Input:**
+    - Path Parameter: `roomId` (string, UUID)
+    - JSON Body:
+      ```json
+      {
+        "content": "Hello there!"
+      }
+      ```
+- **Output (Success):** `201 Created` with the created message details.
+  ```json
+  {
+    "id": "uuid-message",
+    "roomId": "uuid-room",
+    "senderId": "uuid-sender",
+    "messageType": "text",
+    "content": "Hello there!",
+    "filePath": null,
+    "fileName": null,
+    "fileSize": null,
+    "mimeType": null,
+    "createdAt": "timestamp",
+    "updatedAt": "timestamp"
+    // sender relation might not be loaded here by default
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: Empty message content.
+    - `401 Unauthorized`: Authentication required.
+    - `403 Forbidden`: User is not a member of the room.
+    - `500 Internal Server Error`: Failed to save or broadcast message.
+
+### 4. Upload File Message
+- **Method:** POST
+- **URL:** `/chatrooms/{roomId}/files`
+- **Description:** Uploads a file (image, video, audio, other) to the specified chat room. Audio files (.m4a, .aac, audio/* MIME) are transcribed.
+- **Input:**
+    - Path Parameter: `roomId` (string, UUID)
+    - `multipart/form-data`: Field named `file` containing the file.
+- **Output (Success):** `201 Created` with the created message details (including file info and transcription for audio).
+  ```json
+  // Example for an image file
+  {
+    "id": "uuid-message",
+    "roomId": "uuid-room",
+    "senderId": "uuid-sender",
+    "messageType": "image", // or 'video', 'audio', 'file'
+    "content": null, // Transcription text for 'audio' type
+    "filePath": "/uploads/chat-files/uuid-room/filename.jpg",
+    "fileName": "original_filename.jpg",
+    "fileSize": 123456,
+    "mimeType": "image/jpeg",
+    "createdAt": "timestamp",
+    "updatedAt": "timestamp"
+  }
+  ```
+- **Output (Error):**
+    - `400 Bad Request`: No file provided.
+    - `401 Unauthorized`: Authentication required.
+    - `403 Forbidden`: User is not a member of the room.
+    - `500 Internal Server Error`: File upload/processing/transcription error.
+
+### 5. Get Room Messages
+- **Method:** GET
+- **URL:** `/chatrooms/{roomId}/messages`
+- **Description:** Retrieves messages for a specific chat room with pagination.
+- **Input:**
+    - Path Parameter: `roomId` (string, UUID)
+    - Query Parameters:
+        - `limit` (number, optional, default 50, max 100): Max number of messages.
+        - `before` (string, optional, UUID): Message ID to fetch messages created before this one.
+- **Output (Success):** `200 OK` with an array of message objects, oldest first.
+  ```json
+  [
+    { /* message details including sender info */ },
+    { /* message details including sender info */ }
+  ]
+  ```
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required.
+    - `403 Forbidden`: User is not a member of the room.
+
+### 6. Invite Users to Room
+- **Method:** POST
+- **URL:** `/chatrooms/{roomId}/invite`
+- **Description:** Invites one or more users to join an existing chat room.
+- **Input:**
+    - Path Parameter: `roomId` (string, UUID)
+    - JSON Body (`InviteUsersDto`):
+      ```json
+      {
+        "userIds": ["uuid-user-to-invite-1", "uuid-user-to-invite-2"]
+      }
+      ```
+- **Output (Success):** `204 No Content`
+- **Output (Error):**
+    - `400 Bad Request`: Invalid input (e.g., non-existent user ID, user already in room, invalid UUID format).
+    - `401 Unauthorized`: Authentication required.
+    - `403 Forbidden`: Inviter is not a member of the room.
+    - `404 Not Found`: Chat room not found.
+    - `500 Internal Server Error`: Failed to add participants or send system message.
+
+### 7. Leave Chat Room
+- **Method:** DELETE
+- **URL:** `/chatrooms/{roomId}/participants/me`
+- **Description:** Allows the authenticated user to leave the specified chat room.
+- **Input:** Path Parameter: `roomId` (string, UUID)
+- **Output (Success):** `204 No Content`
+- **Output (Error):**
+    - `401 Unauthorized`: Authentication required.
+    - `404 Not Found`: User is not a participant in the room.
+    - `500 Internal Server Error`: Failed to remove participant or update room.
+
+
+---
+
+## New: Auth Controller — Check UserId Availability
+
+### Check if a userId is available
+- Method: GET
+- URL: `/auth/check-userid?userId={desiredId}`
+- Description: Validates format and checks whether the provided `userId` is already taken.
+- Input: Query Parameter `userId` (string)
+  - Rules: 3–30 characters; allowed: letters, numbers, dot (`.`), underscore (`_`), hyphen (`-`).
+- Output (Success): `200 OK`
+  ```json
+  {
+    "available": true
+  }
+  ```
+  or
+  ```json
+  {
+    "available": false
+  }
+  ```
+- Output (Error):
+  - `400 Bad Request`: Invalid or missing `userId`.
+
+- Examples:
+  - Available:
+    ```bash
+    curl "http://localhost:3000/auth/check-userid?userId=new_user123"
+    # { "available": true }
+    ```
+  - Taken:
+    ```bash
+    curl "http://localhost:3000/auth/check-userid?userId=existing.user"
+    # { "available": false }
+    ```
+
+
+## New: Friends — Search/Add by userId (case-insensitive)
+
+### Search users by userId
+- Method: GET
+- URL: `/friends/search-by-userid?query={text}&limit={n}`
+- Auth: Bearer token required
+- Description: Returns minimal public profiles that match the query.
+- Input:
+  - `query` (required): 2–30 chars; allowed: letters, numbers, `.`, `_`, `-`
+  - `limit` (optional): default 10, max 20
+- Output (Success): `200 OK`
+  ```json
+  [
+    { "id": "uuid", "userId": "gildong.hong", "nickname": "gildong", "profileImageUrl": null, "statusMessage": null }
+  ]
+  ```
+
+### Add friend by userId (idempotent)
+- Method: POST
+- URL: `/friends/add-by-userid`
+- Auth: Bearer token required
+- Description: Adds the user with the provided `userId` as a friend. If already friends, returns `200 OK` with the existing friend.
+- Input (JSON Body):
+```json
+{ "userId": "gildong.hong" }
+```
+- Output (Success): `200 OK` Friend object with `linkedUser` minimal profile
+- Output (Error):
+  - `400 Bad Request`: Trying to add yourself or invalid userId
+  - `404 Not Found`: userId not found
+
+- Examples:
+```bash
+# Search
+curl -H "Authorization: Bearer $ACCESS" "http://localhost:3000/friends/search-by-userid?query=gildong&limit=5"
+
+# Add by userId (idempotent)
+curl -X POST -H "Authorization: Bearer $ACCESS" -H "Content-Type: application/json" \
+  -d '{"userId":"gildong.hong"}' http://localhost:3000/friends/add-by-userid
+```
+
+
+
+---
+
+## Users — Profile shows userId and set userId (one-time)
+
+### Get my profile (includes userId)
+- Method: GET
+- URL: `/users/me/profile`
+- Auth: Bearer token required
+- Description: Returns the authenticated user’s profile including `userId` (nullable if not set).
+- Output (Success): `200 OK`
+  ```json
+  {
+    "id": "uuid",
+    "email": "user@example.com",
+    "userId": "gildong.hong", // or null if not set yet
+    "nickname": "gildong",
+    "name": "Hong Gildong",
+    "statusMessage": null,
+    "profileImageUrl": null
+  }
+  ```
+
+### Set my userId (only if currently empty)
+- Method: PATCH
+- URL: `/users/me/userid`
+- Auth: Bearer token required
+- Description: Sets your `userId` once. Fails if you already have one or if the desired `userId` is taken.
+- Input (JSON Body):
+  ```json
+  { "userId": "gildong.hong" }
+  ```
+- Validation rules:
+  - 3–30 characters
+  - Allowed: letters, numbers, `.`, `_`, `-`
+- Output (Success): `200 OK` with updated profile (including `userId`).
+- Output (Error):
+  - `400 Bad Request`: invalid format
+  - `401 Unauthorized`: not logged in
+  - `409 Conflict`: already set or desired `userId` taken
+
+- Examples:
+  ```bash
+  # Get my profile
+  curl -H "Authorization: Bearer $ACCESS" \
+    http://localhost:3000/users/me/profile
+
+  # Set userId (only once)
+  curl -X PATCH -H "Authorization: Bearer $ACCESS" -H "Content-Type: application/json" \
+    -d '{"userId":"gildong.hong"}' \
+    http://localhost:3000/users/me/userid
+  ```

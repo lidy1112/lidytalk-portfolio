@@ -1,0 +1,426 @@
+{
+  "@@locale": "sk",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Prihlásenie",
+  "signupTitle": "Registrácia",
+  "emailHint": "E-mail",
+  "passwordHint": "Heslo",
+  "nameHint": "Celé meno",
+  "confirmPasswordHint": "Potvrdiť heslo",
+  "loginButton": "Prihlásiť sa",
+  "signupButton": "Zaregistrovať sa",
+  "forgotPassword": "Zabudli ste heslo?",
+  "noAccount": "Nemáte účet?",
+  "hasAccount": "Už máte účet?",
+  "verifyEmail": "Skontrolujte svoj e-mail",
+  "verifyPhone": "Overiť telefónne číslo",
+  "enterDetails": "Zadajte svoje údaje",
+  "registrationComplete": "Registrácia dokončená",
+  "rememberEmail": "Zapamätať si e-mail",
+  "enterEmailPrompt": "Zadajte svoju e-mailovú adresu, na ktorú vám pošleme overovací odkaz.",
+  "validEmailRequired": "Zadajte platnú e-mailovú adresu",
+  "sendVerificationEmail": "Odoslať overovací e-mail",
+  "emailVerificationSent": "Na adresu {email} bol odoslaný overovací odkaz. Skontrolujte doručenú poštu (aj priečinok spam) a kliknite na odkaz.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Po kliknutí na odkaz stlačte tlačidlo nižšie.",
+  "emailVerified": "Overil/a som svoj e-mail",
+  "resendVerificationEmail": "Znova odoslať overovací e-mail",
+  "enterPhonePrompt": "Zadajte svoje telefónne číslo na prijatie overovacieho kódu.",
+  "phoneNumber": "Telefónne číslo",
+  "sendVerificationCode": "Odoslať overovací kód",
+  "enterCodeSentToPhone": "Zadajte kód odoslaný na váš telefón:",
+  "verificationCode": "Overovací kód (OTP)",
+  "enter6DigitCode": "Zadajte 6-miestny kód",
+  "enterYourDetails": "Nakoniec zadajte svoje údaje.",
+  "nameOptional": "Meno (voliteľné)",
+  "nickname": "Prezývka",
+  "nicknameRequired": "Zadajte prezývku",
+  "passwordRequired": "Zadajte heslo",
+  "passwordRequirements": "Heslo nespĺňa všetky požiadavky",
+  "confirmPasswordRequired": "Potvrďte svoje heslo",
+  "passwordsDoNotMatch": "Heslá sa nezhodujú",
+  "register": "Registrovať sa",
+  "atLeast8Chars": "Aspoň 8 znakov",
+  "containsLowercase": "Obsahuje malé písmeno",
+  "containsNumber": "Obsahuje číslicu",
+  "registrationSuccessful": "Registrácia úspešná!",
+  "goToLogin": "Prejsť na prihlásenie",
+  "delete": "Odstrániť",
+  "cancel": "Zrušiť",
+  "deleteConfirmation": "Naozaj chcete odstrániť túto položku?",
+  "settingsTitle": "Nastavenia",
+  "profileTitle": "Profil",
+  "friendsTitle": "Priatelia",
+  "chatsTitle": "Chaty",
+  "notificationsTitle": "Upozornenia",
+  "themeTitle": "Motív",
+  "darkMode": "Tmavý režim",
+  "lightMode": "Svetlý režim",
+  "systemMode": "Systémový režim",
+  "language": "Jazyk",
+  "logout": "Odhlásiť sa",
+  "send": "Odoslať",
+  "typing": "píše...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Pozvať priateľov",
+  "searchHint": "Hľadať...",
+  "noMessages": "Zatiaľ žiadne správy",
+  "noFriends": "Zatiaľ žiadni priatelia",
+  "addFriend": "Pridať priateľa",
+  "removeFriend": "Odstrániť priateľa",
+  "confirm": "Potvrdiť",
+  "deleteAccount": "Odstrániť účet",
+  "edit": "Upraviť",
+  "save": "Uložiť",
+  "error": "Chyba",
+  "success": "Úspech",
+  "loading": "Načítava sa...",
+  "retry": "Skúsiť znova",
+  "ok": "OK",
+  "logoutConfirmation": "Naozaj sa chcete odhlásiť?",
+  "deleteAccountConfirmation": "Naozaj chcete natrvalo odstrániť svoj účet? Túto akciu nie je možné vrátiť späť.",
+  "done": "Hotovo",
+  "selectFriends": "Vybrať priateľov",
+  "noFriendsToInvite": "Nie sú k dispozícii žiadni priatelia na pozvanie",
+  "noFriendsFoundForSearch": "Pre vaše vyhľadávanie sa nenašli žiadni priatelia.",
+  "currentParticipants": "Aktuálni účastníci",
+  "favoritesHeader": "Obľúbené",
+  "friendsHeader": "Priatelia",
+  "videoCall": "Videohovor",
+  "startChat": "Začať chat",
+  "favorite": "Obľúbené",
+  "block": "Blokovať",
+  "unblock": "Odblokovať",
+  "deleteFriend": "Odstrániť priateľa",
+  "deleteFriendConfirmation": "Naozaj chcete odstrániť priateľa {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Priateľ bol úspešne odstránený.",
+  "failedToDeleteFriend": "Odstránenie priateľa zlyhalo.",
+  "failedToUpdateFavorite": "Aktualizácia obľúbených zlyhala.",
+  "failedToUpdateBlock": "Aktualizácia stavu blokovania zlyhala.",
+  "addFriendImplementation": "Tu bude implementovaná funkcia pridania priateľa",
+  "noFriendsYet": "Zatiaľ žiadni priatelia. Pridajte si niekoho!",
+  "searchFriends": "Hľadať priateľov...",
+  "contactsPermissionDenied": "Povolenie pre kontakty bolo zamietnuté.",
+  "failedToLoadFriends": "Načítanie priateľov zlyhalo: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registrácia zlyhala. Skontrolujte údaje a skúste to znova.",
+  "loginFailed": "Prihlásenie zlyhalo. Skontrolujte svoj e-mail a heslo.",
+  "emailNotVerified": "E-mail nie je overený. Skontrolujte doručenú poštu a overte svoj e-mail.",
+  "invalidCredentials": "Neplatný e-mail alebo heslo.",
+  "weakPassword": "Heslo je príliš slabé. Použite silnejšie heslo.",
+  "emailAlreadyInUse": "Táto e-mailová adresa sa už používa pre iný účet.",
+  "userNotFound": "Používateľ sa nenašiel. Skontrolujte svoj e-mail alebo sa zaregistrujte.",
+  "networkError": "Chyba siete. Skontrolujte pripojenie a skúste to znova.",
+  "authError": "Počas overovania sa vyskytla chyba: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Priatelia boli úspešne pozvaní!",
+  "failedToInviteFriends": "Pozvanie priateľov zlyhalo.",
+  "passwordResetEmailSent": "E-mail na obnovenie hesla bol odoslaný (ak účet existuje).",
+  "passwordResetEmailFailed": "Odoslanie e-mailu na obnovenie hesla zlyhalo.",
+  "accountDeletedLogoutFailed": "Účet bol odstránený, ale odhlásenie zlyhalo: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Odstránenie účtu zlyhalo. Skúste to znova.",
+  "errorDeletingAccount": "Chyba pri odstraňovaní účtu: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Automatické prehrávanie zvukových správ",
+  "autoPlayAlways": "Vždy",
+  "autoPlayHeadphonesOnly": "Iba slúchadlá/Bluetooth",
+  "autoPlayOff": "Vypnuté",
+  "termsOfService": "Podmienky služby",
+  "couldNotLaunchUrl": "Nepodarilo sa otvoriť {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID používateľa sa nenašlo. Chat nie je možné spustiť.",
+  "failedToCreateChatroom": "Vytvorenie alebo načítanie chatovacej miestnosti zlyhalo.",
+  "errorStartingChat": "Chyba pri spúšťaní chatu: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Otvorenie pridávania z kontaktov zlyhalo: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Neznáme",
+  "yesterday": "Včera",
+  "noChatsYet": "Zatiaľ žiadne chaty.",
+  "noMessagesYet": "Zatiaľ žiadne správy",
+  "errorLoadingChats": "Chyba pri načítavaní chatov: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Pripojenie k chatovacej službe zlyhalo. Skúste to znova.",
+  "couldNotEstablishConnection": "Nepodarilo sa nadviazať spojenie pre chat.",
+  "emptyChat": "Prázdny chat",
+  "groupChat": "Skupinový chat",
+  "chatUser": "Používateľ chatu",
+  "addFriendsFromContacts": "Pridať priateľov z kontaktov",
+  "selectAll": "Vybrať všetko",
+  "deselectAll": "Zrušiť výber",
+  "contactHasNoPhoneNumber": "Kontakt nemá telefónne číslo.",
+  "permissionDeniedCannotLoadContacts": "Povolenie bolo zamietnuté. Kontakty sa nedajú načítať.",
+  "failedToLoadContacts": "Načítanie kontaktov zlyhalo: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Vo vašom zariadení sa nenašli žiadne kontakty.",
+  "loadingContacts": "Načítavajú sa kontakty...",
+  "noPhoneNumber": "Žiadne telefónne číslo",
+  "pleaseSelectContactsToAdd": "Vyberte kontakty, ktoré chcete pridať.",
+  "selectedContactsNoValidPhones": "Vybrané kontakty nemajú platné telefónne čísla.",
+  "authErrorPleaseLoginAgain": "Chyba overenia. Prihláste sa znova.",
+  "failedToAddFriends": "Pridanie priateľov zlyhalo.",
+  "serverError": "Chyba servera: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Na pridanie nie sú načítané žiadne kontakty.",
+  "addAll": "Pridať všetko",
+  "addSelected": "Pridať vybrané ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Vyžaduje sa prístup ku kontaktom.",
+  "allowContactAccessMessage": "Povolenie prístupu ku kontaktom uľahčuje vyhľadávanie a pridávanie vašich priateľov v LidyTalk.",
+  "allowAccess": "Povoliť prístup",
+  "contactsPermissionPermanentlyDenied": "Povolenie pre kontakty bolo natrvalo zamietnuté. Povoľte prístup manuálne v nastaveniach.",
+  "settings": "Nastavenia",
+  "friendsAddedSuccessfully": "Úspešne pridaných priateľov: {count}.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Opustiť chatovaciu miestnosť",
+  "leaveChatConfirmation": "Naozaj chcete opustiť túto chatovaciu miestnosť?",
+  "leaveChatWarning": "Nebudete sa môcť znova pripojiť, pokiaľ vás znova nepozvú.",
+  "leaveButton": "Opustiť",
+  "leavingChatroom": "Opúšťa sa chatovacia miestnosť...",
+  "leftChatroomSuccess": "Chatovaciu miestnosť ste úspešne opustili.",
+  "failedToLeaveChatroom": "Opustenie chatovacej miestnosti zlyhalo.",
+  "errorLeavingChatroom": "Chyba pri opúšťaní chatovacej miestnosti: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Opustiť chat",
+  "returningFromInviteScreen": "Návrat z obrazovky pozvánky.",
+  "myProfile": "Môj profil",
+  "profileImageUpdatedSuccess": "Profilový obrázok bol úspešne aktualizovaný.",
+  "failedToUploadProfileImage": "Nahranie profilového obrázka zlyhalo.",
+  "errorUploadingImage": "Chyba pri nahrávaní obrázka: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Prezývka nemôže byť prázdna.",
+  "nicknameUpdatedSuccess": "Prezývka bola úspešne aktualizovaná.",
+  "failedToUpdateNickname": "Aktualizácia prezývky zlyhala.",
+  "errorUpdatingNickname": "Chyba pri aktualizácii prezývky: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Stavová správa",
+  "statusMessageUpdatedSuccess": "Stavová správa bola úspešne aktualizovaná.",
+  "failedToUpdateStatusMessage": "Aktualizácia stavovej správy zlyhala.",
+  "errorUpdatingStatusMessage": "Chyba pri aktualizácii stavovej správy: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Žiadny e-mail",
+  "noStatusMessage": "Žiadna stavová správa",
+  "addFriendByPhone": "Pridať priateľa podľa telefónu",
+  "enterPhoneNumberPrompt": "Zadajte telefónne číslo.",
+  "phoneUserNotFound": "Používateľ sa nenašiel.",
+  "errorSearchingUser": "Chyba pri hľadaní používateľa: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Používateľ {nickname} bol úspešne pridaný!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Pridanie priateľa zlyhalo. Možno už ste priatelia.",
+  "errorAddingFriend": "Chyba pri pridávaní priateľa: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Hľadať",
+  "inviteWithCount": "Pozvať ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Žiadne upozornenia.",
+  "clearAllNotifications": "Vymazať všetky upozornenia",
+  "clearAllNotificationsConfirmation": "Naozaj chcete odstrániť všetky upozornenia? Túto akciu nie je možné vrátiť späť.",
+  "allNotificationsDeleted": "Všetky upozornenia boli odstránené.",
+  "errorDeletingNotifications": "Chyba pri odstraňovaní upozornení: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chatovacia miestnosť",
+  "findFriendsFromContacts": "Nájdite priateľov zo svojich kontaktov",
+  "syncContactsDescription": "Synchronizujte kontakty a nájdite priateľov, ktorí už používajú LidyTalk.",
+  "accessContacts": "Prístup ku kontaktom",
+  "userIdLabel": "ID používateľa",
+  "phoneLabel": "Telefón",
+  "contactsLabel": "Kontakty",
+  "searchByUserIdHint": "Hľadať podľa ID používateľa",
+  "searchUserIdMinChars": "Na vyhľadávanie zadajte aspoň 2 znaky",
+  "noUsersFoundWithUserId": "S týmto ID používateľa sa nenašli žiadni používatelia",
+  "noUsersFoundGeneric": "Nenašli sa žiadni používatelia",
+  "contactNotOnLidytalk": "{name} nepoužíva LidyTalk alebo sa ho nepodarilo pridať.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Hľadať priateľov podľa ID používateľa",
+  "searchForFriendsByPhone": "Hľadať priateľov podľa telefónneho čísla",
+  "videoCallDeclined": "Druhá strana odmietla videohovor.",
+  "continueGoogle": "Pokračovať cez Google",
+  "continueApple": "Pokračovať cez Apple",
+  "linkGoogle": "Prepojiť účet Google",
+  "linkApple": "Prepojiť účet Apple",
+  "socialLinked": "Účet bol prepojený.",
+  "socialExisting": "Najprv sa prihláste do svojho existujúceho účtu a potom tento spôsob prihlásenia prepojte v Nastaveniach.",
+  "socialTaken": "Tento spôsob prihlásenia je už prepojený s iným účtom.",
+  "socialProfileTaken": "Vyberte inú prezývku alebo ID používateľa.",
+  "socialUnavailable": "Tento spôsob prihlásenia momentálne nie je k dispozícii.",
+  "replyAction": "Odpovedať",
+  "copyOriginalAndTranslation": "Kopírovať originál aj preklad",
+  "exportTextOnly": "Iba text (.txt)",
+  "exportWithMedia": "Zahrnúť médiá a súbory (.html)",
+  "deleteForEveryone": "Odstrániť pre všetkých"
+}

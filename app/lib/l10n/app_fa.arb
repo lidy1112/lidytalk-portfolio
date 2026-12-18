@@ -1,0 +1,426 @@
+{
+  "@@locale": "fa",
+  "appTitle": "LidyTalk",
+  "loginTitle": "ورود",
+  "signupTitle": "ثبت‌نام",
+  "emailHint": "ایمیل",
+  "passwordHint": "رمز عبور",
+  "nameHint": "نام کامل",
+  "confirmPasswordHint": "تأیید رمز عبور",
+  "loginButton": "ورود",
+  "signupButton": "ثبت‌نام",
+  "forgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+  "noAccount": "حساب کاربری ندارید؟",
+  "hasAccount": "قبلاً حساب کاربری دارید؟",
+  "verifyEmail": "ایمیل خود را بررسی کنید",
+  "verifyPhone": "تأیید شماره تلفن",
+  "enterDetails": "مشخصات خود را وارد کنید",
+  "registrationComplete": "ثبت‌نام کامل شد",
+  "rememberEmail": "به خاطر سپردن ایمیل",
+  "enterEmailPrompt": "لطفاً آدرس ایمیل خود را وارد کنید تا لینک تأیید برای شما ارسال شود.",
+  "validEmailRequired": "لطفاً یک ایمیل معتبر وارد کنید",
+  "sendVerificationEmail": "ارسال ایمیل تأیید",
+  "emailVerificationSent": "لینک تأیید به {email} ارسال شد. لطفاً صندوق ورودی (و پوشه هرزنامه) خود را بررسی کرده و روی لینک کلیک کنید.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "پس از کلیک روی لینک، دکمه زیر را فشار دهید.",
+  "emailVerified": "ایمیلم را تأیید کردم",
+  "resendVerificationEmail": "ارسال مجدد ایمیل تأیید",
+  "enterPhonePrompt": "لطفاً شماره تلفن خود را وارد کنید تا کد تأیید دریافت کنید.",
+  "phoneNumber": "شماره تلفن",
+  "sendVerificationCode": "ارسال کد تأیید",
+  "enterCodeSentToPhone": "کد ارسال‌شده به تلفن خود را وارد کنید:",
+  "verificationCode": "کد تأیید (OTP)",
+  "enter6DigitCode": "لطفاً کد ۶ رقمی را وارد کنید",
+  "enterYourDetails": "در پایان، لطفاً مشخصات خود را وارد کنید.",
+  "nameOptional": "نام (اختیاری)",
+  "nickname": "نام مستعار",
+  "nicknameRequired": "لطفاً یک نام مستعار وارد کنید",
+  "passwordRequired": "لطفاً یک رمز عبور وارد کنید",
+  "passwordRequirements": "رمز عبور همه شرایط را برآورده نمی‌کند",
+  "confirmPasswordRequired": "لطفاً رمز عبور خود را تأیید کنید",
+  "passwordsDoNotMatch": "رمزهای عبور مطابقت ندارند",
+  "register": "ثبت‌نام",
+  "atLeast8Chars": "حداقل ۸ کاراکتر",
+  "containsLowercase": "شامل یک حرف کوچک",
+  "containsNumber": "شامل یک عدد",
+  "registrationSuccessful": "ثبت‌نام با موفقیت انجام شد!",
+  "goToLogin": "رفتن به صفحه ورود",
+  "delete": "حذف",
+  "cancel": "لغو",
+  "deleteConfirmation": "آیا مطمئن هستید که می‌خواهید این مورد را حذف کنید؟",
+  "settingsTitle": "تنظیمات",
+  "profileTitle": "پروفایل",
+  "friendsTitle": "دوستان",
+  "chatsTitle": "چت‌ها",
+  "notificationsTitle": "اعلان‌ها",
+  "themeTitle": "پوسته",
+  "darkMode": "حالت تیره",
+  "lightMode": "حالت روشن",
+  "systemMode": "حالت سیستم",
+  "language": "زبان",
+  "logout": "خروج",
+  "send": "ارسال",
+  "typing": "در حال نوشتن...",
+  "online": "آنلاین",
+  "offline": "آفلاین",
+  "inviteFriends": "دعوت از دوستان",
+  "searchHint": "جستجو...",
+  "noMessages": "هنوز پیامی نیست",
+  "noFriends": "هنوز دوستی نیست",
+  "addFriend": "افزودن دوست",
+  "removeFriend": "حذف دوست",
+  "confirm": "تأیید",
+  "deleteAccount": "حذف حساب کاربری",
+  "edit": "ویرایش",
+  "save": "ذخیره",
+  "error": "خطا",
+  "success": "موفقیت",
+  "loading": "در حال بارگذاری...",
+  "retry": "تلاش مجدد",
+  "ok": "باشه",
+  "logoutConfirmation": "آیا مطمئن هستید که می‌خواهید خارج شوید؟",
+  "deleteAccountConfirmation": "آیا مطمئن هستید که می‌خواهید حساب کاربری خود را برای همیشه حذف کنید؟ این عمل قابل بازگشت نیست.",
+  "done": "انجام شد",
+  "selectFriends": "انتخاب دوستان",
+  "noFriendsToInvite": "دوستی برای دعوت در دسترس نیست",
+  "noFriendsFoundForSearch": "دوستی مطابق با جستجوی شما یافت نشد.",
+  "currentParticipants": "شرکت‌کنندگان فعلی",
+  "favoritesHeader": "برگزیده‌ها",
+  "friendsHeader": "دوستان",
+  "videoCall": "تماس تصویری",
+  "startChat": "شروع چت",
+  "favorite": "برگزیده",
+  "block": "مسدود کردن",
+  "unblock": "رفع مسدودیت",
+  "deleteFriend": "حذف دوست",
+  "deleteFriendConfirmation": "آیا مطمئن هستید که می‌خواهید {name} را حذف کنید؟",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "دوست با موفقیت حذف شد.",
+  "failedToDeleteFriend": "حذف دوست ناموفق بود.",
+  "failedToUpdateFavorite": "به‌روزرسانی وضعیت برگزیده ناموفق بود.",
+  "failedToUpdateBlock": "به‌روزرسانی وضعیت مسدودیت ناموفق بود.",
+  "addFriendImplementation": "قابلیت افزودن دوست در اینجا پیاده‌سازی خواهد شد",
+  "noFriendsYet": "هنوز دوستی ندارید. چند نفر را اضافه کنید!",
+  "searchFriends": "جستجوی دوستان...",
+  "contactsPermissionDenied": "دسترسی به مخاطبین رد شد.",
+  "failedToLoadFriends": "بارگذاری دوستان ناموفق بود: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "ثبت‌نام ناموفق بود. لطفاً مشخصات را بررسی کرده و دوباره امتحان کنید.",
+  "loginFailed": "ورود ناموفق بود. لطفاً ایمیل و رمز عبور خود را بررسی کنید.",
+  "emailNotVerified": "ایمیل تأیید نشده است. لطفاً صندوق ورودی خود را بررسی و ایمیلتان را تأیید کنید.",
+  "invalidCredentials": "ایمیل یا رمز عبور نامعتبر است.",
+  "weakPassword": "رمز عبور بیش از حد ضعیف است. لطفاً از رمز عبور قوی‌تری استفاده کنید.",
+  "emailAlreadyInUse": "این آدرس ایمیل قبلاً توسط حساب دیگری استفاده شده است.",
+  "userNotFound": "کاربر یافت نشد. لطفاً ایمیل خود را بررسی کنید یا ثبت‌نام نمایید.",
+  "networkError": "خطای شبکه. لطفاً اتصال خود را بررسی کرده و دوباره امتحان کنید.",
+  "authError": "هنگام احراز هویت خطایی رخ داد: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "دوستان با موفقیت دعوت شدند!",
+  "failedToInviteFriends": "دعوت از دوستان ناموفق بود.",
+  "passwordResetEmailSent": "ایمیل بازنشانی رمز عبور ارسال شد (در صورت وجود حساب).",
+  "passwordResetEmailFailed": "ارسال ایمیل بازنشانی رمز عبور ناموفق بود.",
+  "accountDeletedLogoutFailed": "حساب حذف شد، اما خروج ناموفق بود: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "حذف حساب کاربری ناموفق بود. لطفاً دوباره امتحان کنید.",
+  "errorDeletingAccount": "خطا در حذف حساب کاربری: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "پخش خودکار پیام‌های صوتی",
+  "autoPlayAlways": "همیشه",
+  "autoPlayHeadphonesOnly": "فقط با هدفون/بلوتوث",
+  "autoPlayOff": "خاموش",
+  "termsOfService": "شرایط استفاده از خدمات",
+  "couldNotLaunchUrl": "باز کردن {url} امکان‌پذیر نبود",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "شناسه کاربری یافت نشد. شروع چت امکان‌پذیر نیست.",
+  "failedToCreateChatroom": "ایجاد یا دریافت اتاق چت ناموفق بود.",
+  "errorStartingChat": "خطا در شروع چت: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "باز کردن افزودن از مخاطبین ناموفق بود: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "ناشناس",
+  "yesterday": "دیروز",
+  "noChatsYet": "هنوز چتی وجود ندارد.",
+  "noMessagesYet": "هنوز پیامی نیست",
+  "errorLoadingChats": "خطا در بارگذاری چت‌ها: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "اتصال به سرویس چت ناموفق بود. لطفاً دوباره امتحان کنید.",
+  "couldNotEstablishConnection": "برقراری اتصال چت امکان‌پذیر نبود.",
+  "emptyChat": "چت خالی",
+  "groupChat": "چت گروهی",
+  "chatUser": "کاربر چت",
+  "addFriendsFromContacts": "افزودن دوستان از مخاطبین",
+  "selectAll": "انتخاب همه",
+  "deselectAll": "لغو انتخاب همه",
+  "contactHasNoPhoneNumber": "مخاطب شماره تلفن ندارد.",
+  "permissionDeniedCannotLoadContacts": "دسترسی رد شد. بارگذاری مخاطبین امکان‌پذیر نیست.",
+  "failedToLoadContacts": "بارگذاری مخاطبین ناموفق بود: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "هیچ مخاطبی در دستگاه شما یافت نشد.",
+  "loadingContacts": "در حال بارگذاری مخاطبین...",
+  "noPhoneNumber": "بدون شماره تلفن",
+  "pleaseSelectContactsToAdd": "لطفاً مخاطبین مورد نظر برای افزودن را انتخاب کنید.",
+  "selectedContactsNoValidPhones": "مخاطبین انتخاب‌شده شماره تلفن معتبری ندارند.",
+  "authErrorPleaseLoginAgain": "خطای احراز هویت. لطفاً دوباره وارد شوید.",
+  "failedToAddFriends": "افزودن دوستان ناموفق بود.",
+  "serverError": "خطای سرور: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "مخاطبی برای افزودن بارگذاری نشده است.",
+  "addAll": "افزودن همه",
+  "addSelected": "افزودن موارد انتخابی ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "دسترسی به مخاطبین لازم است.",
+  "allowContactAccessMessage": "اجازه دسترسی به مخاطبین، پیدا کردن و افزودن دوستانتان در LidyTalk را آسان می‌کند.",
+  "allowAccess": "اجازه دسترسی",
+  "contactsPermissionPermanentlyDenied": "دسترسی به مخاطبین برای همیشه رد شده است. لطفاً دسترسی را به‌صورت دستی در تنظیمات فعال کنید.",
+  "settings": "تنظیمات",
+  "friendsAddedSuccessfully": "{count} دوست با موفقیت اضافه شدند.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "ترک اتاق چت",
+  "leaveChatConfirmation": "آیا مطمئن هستید که می‌خواهید این اتاق چت را ترک کنید؟",
+  "leaveChatWarning": "تا زمانی که دوباره دعوت نشوید، نمی‌توانید مجدداً بپیوندید.",
+  "leaveButton": "خروج",
+  "leavingChatroom": "در حال ترک اتاق چت...",
+  "leftChatroomSuccess": "با موفقیت اتاق چت را ترک کردید.",
+  "failedToLeaveChatroom": "ترک اتاق چت ناموفق بود.",
+  "errorLeavingChatroom": "خطا در ترک اتاق چت: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "ترک چت",
+  "returningFromInviteScreen": "در حال بازگشت از صفحه دعوت.",
+  "myProfile": "پروفایل من",
+  "profileImageUpdatedSuccess": "تصویر پروفایل با موفقیت به‌روزرسانی شد.",
+  "failedToUploadProfileImage": "بارگذاری تصویر پروفایل ناموفق بود.",
+  "errorUploadingImage": "خطا در بارگذاری تصویر: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "نام مستعار نمی‌تواند خالی باشد.",
+  "nicknameUpdatedSuccess": "نام مستعار با موفقیت به‌روزرسانی شد.",
+  "failedToUpdateNickname": "به‌روزرسانی نام مستعار ناموفق بود.",
+  "errorUpdatingNickname": "خطا در به‌روزرسانی نام مستعار: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "پیام وضعیت",
+  "statusMessageUpdatedSuccess": "پیام وضعیت با موفقیت به‌روزرسانی شد.",
+  "failedToUpdateStatusMessage": "به‌روزرسانی پیام وضعیت ناموفق بود.",
+  "errorUpdatingStatusMessage": "خطا در به‌روزرسانی پیام وضعیت: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "بدون ایمیل",
+  "noStatusMessage": "بدون پیام وضعیت",
+  "addFriendByPhone": "افزودن دوست با شماره تلفن",
+  "enterPhoneNumberPrompt": "لطفاً یک شماره تلفن وارد کنید.",
+  "phoneUserNotFound": "کاربر یافت نشد.",
+  "errorSearchingUser": "خطا در جستجوی کاربر: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} با موفقیت اضافه شد!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "افزودن دوست ناموفق بود. ممکن است از قبل دوست باشید.",
+  "errorAddingFriend": "خطا در افزودن دوست: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "جستجو",
+  "inviteWithCount": "دعوت ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "؟",
+  "noNotifications": "اعلانی وجود ندارد.",
+  "clearAllNotifications": "پاک کردن همه اعلان‌ها",
+  "clearAllNotificationsConfirmation": "آیا مطمئن هستید که می‌خواهید همه اعلان‌ها را حذف کنید؟ این عمل قابل بازگشت نیست.",
+  "allNotificationsDeleted": "همه اعلان‌ها حذف شدند.",
+  "errorDeletingNotifications": "خطا در حذف اعلان‌ها: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "اتاق چت",
+  "findFriendsFromContacts": "دوستان خود را از مخاطبین پیدا کنید",
+  "syncContactsDescription": "مخاطبین خود را همگام‌سازی کنید تا دوستانی که همین حالا از LidyTalk استفاده می‌کنند را پیدا کنید.",
+  "accessContacts": "دسترسی به مخاطبین",
+  "userIdLabel": "شناسه کاربری",
+  "phoneLabel": "تلفن",
+  "contactsLabel": "مخاطبین",
+  "searchByUserIdHint": "جستجو با شناسه کاربری",
+  "searchUserIdMinChars": "برای جستجو حداقل ۲ کاراکتر تایپ کنید",
+  "noUsersFoundWithUserId": "کاربری با این شناسه کاربری یافت نشد",
+  "noUsersFoundGeneric": "کاربری یافت نشد",
+  "contactNotOnLidytalk": "{name} در LidyTalk نیست یا اضافه کردن او امکان‌پذیر نبود.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "جستجوی دوستان با شناسه کاربری",
+  "searchForFriendsByPhone": "جستجوی دوستان با شماره تلفن",
+  "videoCallDeclined": "طرف مقابل تماس تصویری را رد کرد.",
+  "continueGoogle": "ادامه با Google",
+  "continueApple": "ادامه با Apple",
+  "linkGoogle": "اتصال حساب Google",
+  "linkApple": "اتصال حساب Apple",
+  "socialLinked": "حساب متصل شد.",
+  "socialExisting": "ابتدا به حساب فعلی خود وارد شوید، سپس این روش ورود را در تنظیمات متصل کنید.",
+  "socialTaken": "این روش ورود قبلاً به یک حساب متصل شده است.",
+  "socialProfileTaken": "نام مستعار یا شناسه کاربری دیگری انتخاب کنید.",
+  "socialUnavailable": "این روش ورود در حال حاضر در دسترس نیست.",
+  "replyAction": "پاسخ",
+  "copyOriginalAndTranslation": "کپی متن اصلی و ترجمه",
+  "exportTextOnly": "فقط متن (.txt)",
+  "exportWithMedia": "شامل رسانه و فایل‌ها (.html)",
+  "deleteForEveryone": "حذف برای همه"
+}

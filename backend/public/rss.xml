@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>리디톡 (LidyTalk) - 36개국어 다국어 번역 채팅·음성·영상 통화</title>
+    <link>https://lidytalk.com/</link>
+    <atom:link href="https://lidytalk.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>언어 장벽 없이 대화하세요. 리디톡(LidyTalk)은 36개국어 원탭 채팅 번역(Pro 자동 번역 지원), HD 음성·영상 통화, 통화 녹음 재생을 지원하는 AI 번역 메신저입니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Sat, 12 Dec 2026 12:30:00 +0000</lastBuildDate>
+    <item>
+      <title>리디톡 (LidyTalk) 공식 한국어 안내 - 36개국어 번역 메신저</title>
+      <link>https://lidytalk.com/?lang=ko</link>
+      <guid isPermaLink="true">https://lidytalk.com/?lang=ko</guid>
+      <pubDate>Sat, 12 Dec 2026 12:30:00 +0000</pubDate>
+      <description>한국어·영어·일본어·중국어·인도네시아어·베트남어 등 36개국어 원탭 번역(Pro 자동 번역 지원) 채팅 및 HD 음성·영상 통화 앱 리디톡(LidyTalk)입니다.</description>
+    </item>
+    <item>
+      <title>LidyTalk - Multilingual Translated Chat, Voice &amp; Video Calling App</title>
+      <link>https://lidytalk.com/</link>
+      <guid isPermaLink="true">https://lidytalk.com/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:30:00 +0000</pubDate>
+      <description>Chat and call across 36 languages with one-tap chat translation (plus Pro auto-translate) and HD voice &amp; video calls on iOS and Android.</description>
+    </item>
+    <item>
+      <title>리디톡 친구 초대하기 · 다국어 번역 대화 시작</title>
+      <link>https://lidytalk.com/invite?lang=ko</link>
+      <guid isPermaLink="true">https://lidytalk.com/invite?lang=ko</guid>
+      <pubDate>Sat, 12 Dec 2026 12:30:00 +0000</pubDate>
+      <description>초대 링크 또는 @아이디로 친구를 추가하고 36개 언어 원탭 번역 채팅과 HD 통화를 시작해 보세요.</description>
+    </item>
+    <item>
+      <title>리디톡 개인정보처리방침 (Privacy Policy)</title>
+      <link>https://lidytalk.com/privacy-policy-ko.html</link>
+      <guid isPermaLink="true">https://lidytalk.com/privacy-policy-ko.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>리디톡(LidyTalk) 서비스의 개인정보 처리방침 안내 페이지입니다.</description>
+    </item>
+  </channel>
+</rss>

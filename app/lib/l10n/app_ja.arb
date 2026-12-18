@@ -1,0 +1,501 @@
+{
+  "@@locale": "ja",
+  "appTitle": "LidyTalk",
+  "loginTitle": "ログイン",
+  "signupTitle": "新規登録",
+  "emailHint": "メールアドレス",
+  "passwordHint": "パスワード",
+  "nameHint": "氏名",
+  "confirmPasswordHint": "パスワード確認",
+  "loginButton": "ログイン",
+  "signupButton": "登録",
+  "forgotPassword": "パスワードをお忘れですか?",
+  "noAccount": "アカウントをお持ちではありませんか?",
+  "hasAccount": "すでにアカウントをお持ちですか?",
+  "verifyEmail": "メール確認",
+  "verifyPhone": "電話番号認証",
+  "enterDetails": "詳細を入力",
+  "registrationComplete": "登録完了",
+  "rememberEmail": "メールを記憶する",
+  "enterEmailPrompt": "確認リンクを受け取るメールアドレスを入力してください。",
+  "validEmailRequired": "有効なメールアドレスを入力してください",
+  "sendVerificationEmail": "確認メールを送信",
+  "emailVerificationSent": "{email} に確認リンクを送信しました。受信トレイ（および迷惑メール）を確認し、リンクをクリックしてください。",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "リンクをクリックしたら、下のボタンを押してください。",
+  "emailVerified": "メールを確認しました",
+  "resendVerificationEmail": "確認メールを再送",
+  "enterPhonePrompt": "認証コードを受け取る電話番号を入力してください。",
+  "phoneNumber": "電話番号",
+  "sendVerificationCode": "認証コードを送信",
+  "enterCodeSentToPhone": "電話に送信されたコードを入力してください:",
+  "verificationCode": "認証コード (OTP)",
+  "enter6DigitCode": "6桁のコードを入力してください",
+  "enterYourDetails": "最後に、詳細を入力してください。",
+  "nameOptional": "名前（任意）",
+  "nickname": "ニックネーム",
+  "nicknameRequired": "ニックネームを入力してください",
+  "passwordRequired": "パスワードを入力してください",
+  "passwordRequirements": "パスワードが要件を満たしていません",
+  "confirmPasswordRequired": "パスワードを確認してください",
+  "passwordsDoNotMatch": "パスワードが一致しません",
+  "register": "登録",
+  "atLeast8Chars": "8文字以上",
+  "containsLowercase": "小文字を含む",
+  "containsNumber": "数字を含む",
+  "registrationSuccessful": "登録に成功しました!",
+  "goToLogin": "ログインへ",
+  "delete": "削除",
+  "cancel": "キャンセル",
+  "deleteConfirmation": "この項目を削除してもよろしいですか?",
+  "settingsTitle": "設定",
+  "profileTitle": "プロフィール",
+  "friendsTitle": "友だち",
+  "chatsTitle": "チャット",
+  "notificationsTitle": "通知",
+  "themeTitle": "テーマ",
+  "darkMode": "ダークモード",
+  "lightMode": "ライトモード",
+  "systemMode": "システム設定",
+  "language": "言語",
+  "logout": "ログアウト",
+  "send": "送信",
+  "typing": "入力中...",
+  "online": "オンライン",
+  "offline": "オフライン",
+  "inviteFriends": "友だちを招待",
+  "searchHint": "検索...",
+  "noMessages": "メッセージはまだありません",
+  "noFriends": "まだ友だちがいません",
+  "addFriend": "友だち追加",
+  "removeFriend": "友だち削除",
+  "confirm": "確認",
+  "deleteAccount": "アカウント削除",
+  "edit": "編集",
+  "save": "保存",
+  "error": "エラー",
+  "success": "成功",
+  "loading": "読み込み中...",
+  "retry": "再試行",
+  "ok": "OK",
+  "logoutConfirmation": "ログアウトしますか?",
+  "deleteAccountConfirmation": "アカウントを完全に削除してもよろしいですか？この操作は取り消せません。",
+  "done": "完了",
+  "selectFriends": "友だちを選択",
+  "noFriendsToInvite": "招待できる友だちはいません",
+  "noFriendsFoundForSearch": "検索に一致する友だちは見つかりません",
+  "currentParticipants": "現在の参加者",
+  "favoritesHeader": "お気に入り",
+  "friendsHeader": "友だち",
+  "startChat": "チャットを開始",
+  "favorite": "お気に入り",
+  "block": "ブロック",
+  "unblock": "ブロック解除",
+  "deleteFriend": "友だちを削除",
+  "deleteFriendConfirmation": "{name} を削除してもよろしいですか?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "友だちを削除しました。",
+  "failedToDeleteFriend": "友だちの削除に失敗しました。",
+  "failedToUpdateBlock": "ブロック状態の更新に失敗しました。",
+  "inviteFriendsSuccess": "友だちを招待しました。",
+  "failedToInviteFriends": "友だちの招待に失敗しました。",
+  "message": "メッセージ",
+  "photo": "写真",
+  "video": "動画",
+  "file": "ファイル",
+  "camera": "カメラ",
+  "gallery": "ギャラリー",
+  "audio": "音声",
+  "recordAudio": "音声を録音",
+  "stopRecording": "録音を停止",
+  "play": "再生",
+  "pause": "一時停止",
+  "resume": "再開",
+  "stop": "停止",
+  "recording": "録音中",
+  "recordingSaved": "録音を保存しました",
+  "recordingFailed": "録音に失敗しました",
+  "microphonePermissionDenied": "マイクの権限が拒否されました",
+  "microphonePermissionPermanentlyDenied": "マイクの権限が完全に拒否されました。設定で許可してください。",
+  "imagePermissionDenied": "写真の権限が拒否されました",
+  "imagePermissionPermanentlyDenied": "写真の権限が完全に拒否されました。設定で許可してください。",
+  "filePermissionDenied": "ファイルの権限が拒否されました",
+  "filePermissionPermanentlyDenied": "ファイルの権限が完全に拒否されました。設定で許可してください。",
+  "download": "ダウンロード",
+  "downloadStarted": "ダウンロードを開始しました",
+  "downloadCompleted": "ダウンロードが完了しました",
+  "downloadFailed": "ダウンロードに失敗しました",
+  "copiedToClipboard": "クリップボードにコピーしました",
+  "translating": "翻訳中...",
+  "translatedFrom": "{language} から翻訳",
+  "@translatedFrom": {
+    "placeholders": {
+      "language": {"type": "String", "example": "English"}
+    }
+  },
+  "original": "原文",
+  "translate": "翻訳",
+  "reply": "返信",
+  "deleteMessage": "メッセージを削除",
+  "deleteMessageConfirmation": "このメッセージを削除してもよろしいですか?",
+  "newMessage": "新しいメッセージ",
+  "typeAMessage": "メッセージを入力...",
+  "today": "今日",
+  "yesterday": "昨日",
+  "justNow": "たった今",
+  "minutesAgo": "{minutes} 分前",
+  "@minutesAgo": {"placeholders": {"minutes": {"type": "int", "example": 5}}},
+  "failedToLoadFriends": "友だちの読み込みに失敗しました: {error}",
+  "@failedToLoadFriends": {"placeholders": {"error": {"type": "String", "example": "Network error"}}},
+  "startTypingToSearch": "検索するには入力を開始してください",
+  "searchFriends": "友だちを検索",
+  "search": "検索",
+  "languageSettings": "言語設定",
+  "systemDefault": "システムのデフォルト",
+  "english": "英語",
+  "korean": "韓国語",
+  "japanese": "日本語",
+  "chinese": "中国語",
+  "apply": "適用",
+  "copied": "コピーしました",
+  "share": "共有",
+  "viewProfile": "プロフィールを見る",
+  "call": "通話",
+  "voiceCall": "音声通話",
+  "videoCall": "ビデオ通話",
+  "muteNotifications": "通知をミュート",
+  "unmuteNotifications": "通知のミュートを解除",
+  "notificationsMuted": "通知をミュートしました",
+  "notificationsUnmuted": "通知のミュートを解除しました",
+  "newChat": "新しいチャット",
+  "createGroup": "グループ作成",
+  "groupName": "グループ名",
+  "create": "作成",
+  "created": "作成しました",
+  "failToCreate": "作成に失敗しました",
+  "add": "追加",
+  "remove": "削除",
+  "copy": "コピー",
+  "forward": "転送",
+  "searchMessages": "メッセージを検索",
+  "noResults": "結果がありません",
+  "pin": "固定",
+  "unpin": "固定解除",
+  "pinned": "固定済み",
+  "unpinned": "固定解除しました",
+  "markAsRead": "既読にする",
+  "markAsUnread": "未読にする",
+  "clearChat": "チャットをクリア",
+  "clearChatConfirmation": "このチャットをクリアしてもよろしいですか?",
+  "leaveGroup": "グループを退出",
+  "leaveGroupConfirmation": "グループを退出してもよろしいですか?",
+  "you": "あなた",
+  "new": "新規",
+  "failedToSend": "送信に失敗しました",
+  "resend": "再送",
+  "permissionDenied": "権限が拒否されました",
+  "openSettings": "設定を開く",
+  "cameraPermissionDenied": "カメラの権限が拒否されました",
+  "cameraPermissionPermanentlyDenied": "カメラの権限が完全に拒否されました。設定で許可してください。",
+  "notificationPermissionDenied": "通知の権限が拒否されました",
+  "notificationPermissionPermanentlyDenied": "通知の権限が完全に拒否されました。設定で許可してください。",
+  "friendRequestSent": "友だち申請を送りました",
+  "friendRequestAccepted": "友だち申請が承認されました",
+  "friendRequestDeclined": "友だち申請が拒否されました",
+  "accept": "承認",
+  "decline": "拒否",
+  "pullToRefresh": "下に引いて更新",
+  "refreshing": "更新中...",
+  "updated": "更新しました",
+  "newVersionAvailable": "新しいバージョンが利用可能です",
+  "updateNow": "今すぐ更新",
+  "later": "後で",
+  "rateUs": "評価する",
+  "feedback": "フィードバック",
+  "submit": "送信",
+  "close": "閉じる",
+  "unknownError": "不明なエラーが発生しました",
+  "registrationFailed": "登録に失敗しました。情報を確認して再度お試しください。",
+  "loginFailed": "ログインに失敗しました。メールアドレスとパスワードをご確認ください。",
+  "emailNotVerified": "メールが確認されていません。受信トレイを確認してメールを認証してください。",
+  "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。",
+  "weakPassword": "パスワードが弱すぎます。より強力なパスワードを使用してください。",
+  "emailAlreadyInUse": "このメールアドレスはすでに使用されています。",
+  "userNotFound": "ユーザーが見つかりません。メールを確認するか、新規登録してください。",
+  "networkError": "ネットワークエラーが発生しました。接続を確認して再試行してください。",
+  "authError": "認証中にエラーが発生しました: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {"type": "String", "example": "Invalid password"}
+    }
+  },
+  "passwordResetEmailSent": "パスワード再設定メールを送信しました。受信トレイを確認してください。",
+  "passwordResetEmailFailed": "パスワード再設定メールの送信に失敗しました。メールアドレスを確認して再試行してください。",
+  "accountDeletedLogoutFailed": "アカウントは削除されましたが、ログアウトに失敗しました: {error}",
+  "@accountDeletedLogoutFailed": {"placeholders": {"error": {"type": "String"}}},
+  "failedToUpdateFavorite": "お気に入りの更新に失敗しました。",
+  "addFriendImplementation": "友だち追加機能はここに実装されます",
+  "noFriendsYet": "まだ友だちがいません。追加してみましょう！",
+  "contactsPermissionDenied": "連絡先へのアクセス権限が拒否されました。",
+  "failedToDeleteAccount": "アカウントの削除に失敗しました。もう一度お試しください。",
+  "errorDeletingAccount": "アカウント削除エラー: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "音声メッセージを自動再生",
+  "autoPlayAlways": "常に",
+  "autoPlayHeadphonesOnly": "ヘッドフォン/Bluetooth接続時のみ",
+  "autoPlayOff": "オフ",
+  "termsOfService": "利用規約",
+  "couldNotLaunchUrl": "{url} を開けませんでした",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "englishLanguage": "英語",
+  "koreanLanguage": "韓国語",
+  "userIdNotFound": "ユーザーIDが見つかりません。チャットを開始できません。",
+  "failedToCreateChatroom": "チャットルームの作成または取得に失敗しました。",
+  "errorStartingChat": "チャット開始エラー: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToOpenContacts": "連絡先からの追加を開けませんでした: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unknown": "不明",
+  "noChatsYet": "チャットはまだありません。",
+  "noMessagesYet": "メッセージはまだありません",
+  "errorLoadingChats": "チャット読み込みエラー: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToConnectChat": "チャットサービスへの接続に失敗しました。もう一度お試しください。",
+  "couldNotEstablishConnection": "チャット接続を確立できませんでした。",
+  "emptyChat": "空のチャット",
+  "groupChat": "グループチャット",
+  "chatUser": "チャットユーザー",
+  "addFriendsFromContacts": "連絡先から友だちを追加",
+  "selectAll": "すべて選択",
+  "deselectAll": "選択解除",
+  "contactHasNoPhoneNumber": "連絡先に電話番号がありません。",
+  "permissionDeniedCannotLoadContacts": "権限が拒否されました。連絡先を読み込めません。",
+  "failedToLoadContacts": "連絡先の読み込みに失敗しました: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "noContactsFound": "デバイスに連絡先が見つかりませんでした。",
+  "loadingContacts": "連絡先を読み込み中...",
+  "noPhoneNumber": "電話番号なし",
+  "pleaseSelectContactsToAdd": "追加する連絡先を選択してください。",
+  "selectedContactsNoValidPhones": "選択された連絡先に有効な電話番号がありません。",
+  "authErrorPleaseLoginAgain": "認証エラー。もう一度ログインしてください。",
+  "failedToAddFriends": "友だちの追加に失敗しました。",
+  "serverError": "サーバーエラー: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "noContactsToAdd": "追加する連絡先が読み込まれていません。",
+  "addAll": "すべて追加",
+  "addSelected": "{count} 件を追加",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contactAccessRequired": "連絡先へのアクセスが必要です。",
+  "allowContactAccessMessage": "連絡先へのアクセスを許可すると、LidyTalkの友だちを簡単に見つけて追加できます。",
+  "allowAccess": "アクセスを許可",
+  "contactsPermissionPermanentlyDenied": "連絡先へのアクセス権限が恒久的に拒否されました。設定から手動で許可してください。",
+  "settings": "設定",
+  "friendsAddedSuccessfully": "{count} 人の友だちを追加しました。",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "leaveChatroom": "チャットルームを退出",
+  "leaveChatConfirmation": "このチャットルームを退出してもよろしいですか？",
+  "leaveChatWarning": "再度招待されない限り、再参加することはできません。",
+  "leaveButton": "退出",
+  "leavingChatroom": "チャットルームを退出中...",
+  "leftChatroomSuccess": "チャットルームを退出しました。",
+  "failedToLeaveChatroom": "チャットルームの退出に失敗しました。",
+  "errorLeavingChatroom": "チャットルーム退出エラー: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "leaveChat": "チャットを退出",
+  "returningFromInviteScreen": "招待画面から戻ります。",
+  "myProfile": "マイプロフィール",
+  "profileImageUpdatedSuccess": "プロフィール画像を更新しました。",
+  "failedToUploadProfileImage": "プロフィール画像のアップロードに失敗しました。",
+  "errorUploadingImage": "画像アップロードエラー: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "ニックネームを入力してください。",
+  "nicknameUpdatedSuccess": "ニックネームを更新しました。",
+  "failedToUpdateNickname": "ニックネームの更新に失敗しました。",
+  "errorUpdatingNickname": "ニックネーム更新エラー: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "statusMessage": "ステータスメッセージ",
+  "statusMessageUpdatedSuccess": "ステータスメッセージを更新しました。",
+  "failedToUpdateStatusMessage": "ステータスメッセージの更新に失敗しました。",
+  "errorUpdatingStatusMessage": "ステータスメッセージ更新エラー: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "noEmail": "メールアドレスなし",
+  "noStatusMessage": "ステータスメッセージなし",
+  "addFriendByPhone": "電話番号で友だち追加",
+  "enterPhoneNumberPrompt": "電話番号を入力してください。",
+  "phoneUserNotFound": "ユーザーが見つかりません。",
+  "errorSearchingUser": "ユーザー検索エラー: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} を追加しました！",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "友だちの追加に失敗しました。既に友だちである可能性があります。",
+  "errorAddingFriend": "友だち追加エラー: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "inviteWithCount": "招待 ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "通知はありません。",
+  "clearAllNotifications": "すべての通知を消去",
+  "clearAllNotificationsConfirmation": "すべての通知を削除してもよろしいですか？この操作は取り消せません。",
+  "allNotificationsDeleted": "すべての通知を削除しました。",
+  "errorDeletingNotifications": "通知削除エラー: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "chatRoom": "チャットルーム",
+  "findFriendsFromContacts": "連絡先から友達を探す",
+  "syncContactsDescription": "連絡先を同期して、すでにLidytalkを使用している友達を見つけましょう。",
+  "accessContacts": "連絡先にアクセス",
+  "userIdLabel": "ユーザーID",
+  "phoneLabel": "電話番号",
+  "contactsLabel": "連絡先",
+  "searchByUserIdHint": "ユーザーIDで検索",
+  "searchUserIdMinChars": "検索するには2文字以上入力してください",
+  "noUsersFoundWithUserId": "このユーザーIDのユーザーは見つかりません",
+  "noUsersFoundGeneric": "ユーザーが見つかりません",
+  "contactNotOnLidytalk": "{name}さんはLidytalkを利用していないか、追加できませんでした。",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "山田太郎"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "ユーザーIDで友達を検索",
+  "searchForFriendsByPhone": "電話番号で友達を検索",
+  "continueGoogle": "Googleで続ける",
+  "continueApple": "Appleで続ける",
+  "linkGoogle": "Googleアカウントを連携",
+  "linkApple": "Appleアカウントを連携",
+  "socialLinked": "アカウントを連携しました。",
+  "socialExisting": "既存のアカウントにログインしてから、設定でこのログイン方法を連携してください。",
+  "socialTaken": "このログイン方法はすでにアカウントに連携されています。",
+  "socialProfileTaken": "別のニックネームまたはユーザーIDを選んでください。",
+  "socialUnavailable": "現在、このログイン方法は利用できません。",
+  "videoCallDeclined": "相手がビデオ通話を辞退しました。",
+  "replyAction": "返信",
+  "copyOriginalAndTranslation": "原文と翻訳をまとめてコピー",
+  "exportTextOnly": "テキストのみ (.txt)",
+  "exportWithMedia": "メディアと添付ファイルを含む (.html)",
+  "deleteForEveryone": "全員の画面から削除"
+}

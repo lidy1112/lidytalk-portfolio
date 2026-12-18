@@ -1,0 +1,426 @@
+{
+  "@@locale": "no",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Logg inn",
+  "signupTitle": "Registrer deg",
+  "emailHint": "E-post",
+  "passwordHint": "Passord",
+  "nameHint": "Fullt navn",
+  "confirmPasswordHint": "Bekreft passord",
+  "loginButton": "Logg inn",
+  "signupButton": "Registrer deg",
+  "forgotPassword": "Glemt passord?",
+  "noAccount": "Har du ikke en konto?",
+  "hasAccount": "Har du allerede en konto?",
+  "verifyEmail": "Sjekk e-posten din",
+  "verifyPhone": "Bekreft telefonnummer",
+  "enterDetails": "Skriv inn opplysningene dine",
+  "registrationComplete": "Registrering fullført",
+  "rememberEmail": "Husk e-post",
+  "enterEmailPrompt": "Skriv inn e-postadressen din for å motta en bekreftelseslenke.",
+  "validEmailRequired": "Skriv inn en gyldig e-postadresse",
+  "sendVerificationEmail": "Send bekreftelses-e-post",
+  "emailVerificationSent": "En bekreftelseslenke er sendt til {email}. Sjekk innboksen (og søppelpostmappen) og klikk på lenken.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Når du har klikket på lenken, trykker du på knappen nedenfor.",
+  "emailVerified": "Jeg har bekreftet e-posten min",
+  "resendVerificationEmail": "Send bekreftelses-e-post på nytt",
+  "enterPhonePrompt": "Skriv inn telefonnummeret ditt for å motta en bekreftelseskode.",
+  "phoneNumber": "Telefonnummer",
+  "sendVerificationCode": "Send bekreftelseskode",
+  "enterCodeSentToPhone": "Skriv inn koden som ble sendt til telefonen din:",
+  "verificationCode": "Bekreftelseskode (OTP)",
+  "enter6DigitCode": "Skriv inn den 6-sifrede koden",
+  "enterYourDetails": "Til slutt skriver du inn opplysningene dine.",
+  "nameOptional": "Navn (valgfritt)",
+  "nickname": "Kallenavn",
+  "nicknameRequired": "Skriv inn et kallenavn",
+  "passwordRequired": "Skriv inn et passord",
+  "passwordRequirements": "Passordet oppfyller ikke alle kravene",
+  "confirmPasswordRequired": "Bekreft passordet ditt",
+  "passwordsDoNotMatch": "Passordene samsvarer ikke",
+  "register": "Registrer",
+  "atLeast8Chars": "Minst 8 tegn",
+  "containsLowercase": "Inneholder en liten bokstav",
+  "containsNumber": "Inneholder et tall",
+  "registrationSuccessful": "Registrering vellykket!",
+  "goToLogin": "Gå til innlogging",
+  "delete": "Slett",
+  "cancel": "Avbryt",
+  "deleteConfirmation": "Er du sikker på at du vil slette dette elementet?",
+  "settingsTitle": "Innstillinger",
+  "profileTitle": "Profil",
+  "friendsTitle": "Venner",
+  "chatsTitle": "Chatter",
+  "notificationsTitle": "Varsler",
+  "themeTitle": "Tema",
+  "darkMode": "Mørk modus",
+  "lightMode": "Lys modus",
+  "systemMode": "Systemmodus",
+  "language": "Språk",
+  "logout": "Logg ut",
+  "send": "Send",
+  "typing": "skriver...",
+  "online": "Pålogget",
+  "offline": "Frakoblet",
+  "inviteFriends": "Inviter venner",
+  "searchHint": "Søk...",
+  "noMessages": "Ingen meldinger ennå",
+  "noFriends": "Ingen venner ennå",
+  "addFriend": "Legg til venn",
+  "removeFriend": "Fjern venn",
+  "confirm": "Bekreft",
+  "deleteAccount": "Slett konto",
+  "edit": "Rediger",
+  "save": "Lagre",
+  "error": "Feil",
+  "success": "Fullført",
+  "loading": "Laster...",
+  "retry": "Prøv igjen",
+  "ok": "OK",
+  "logoutConfirmation": "Er du sikker på at du vil logge ut?",
+  "deleteAccountConfirmation": "Er du sikker på at du vil slette kontoen din permanent? Denne handlingen kan ikke angres.",
+  "done": "Ferdig",
+  "selectFriends": "Velg venner",
+  "noFriendsToInvite": "Ingen tilgjengelige venner å invitere",
+  "noFriendsFoundForSearch": "Fant ingen venner for søket ditt.",
+  "currentParticipants": "Nåværende deltakere",
+  "favoritesHeader": "Favoritter",
+  "friendsHeader": "Venner",
+  "videoCall": "Videosamtale",
+  "startChat": "Start chat",
+  "favorite": "Favoritt",
+  "block": "Blokker",
+  "unblock": "Opphev blokkering",
+  "deleteFriend": "Slett venn",
+  "deleteFriendConfirmation": "Er du sikker på at du vil slette {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Vennen ble slettet.",
+  "failedToDeleteFriend": "Kunne ikke slette vennen.",
+  "failedToUpdateFavorite": "Kunne ikke oppdatere favorittstatus.",
+  "failedToUpdateBlock": "Kunne ikke oppdatere blokkeringsstatus.",
+  "addFriendImplementation": "Funksjon for å legge til venner implementeres her",
+  "noFriendsYet": "Ingen venner ennå. Legg til noen!",
+  "searchFriends": "Søk etter venner...",
+  "contactsPermissionDenied": "Tilgang til kontakter ble avslått.",
+  "failedToLoadFriends": "Kunne ikke laste venner: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registreringen mislyktes. Kontroller opplysningene og prøv igjen.",
+  "loginFailed": "Innloggingen mislyktes. Kontroller e-postadressen og passordet ditt.",
+  "emailNotVerified": "E-posten er ikke bekreftet. Sjekk innboksen og bekreft e-posten din.",
+  "invalidCredentials": "Ugyldig e-post eller passord.",
+  "weakPassword": "Passordet er for svakt. Bruk et sterkere passord.",
+  "emailAlreadyInUse": "E-postadressen brukes allerede av en annen konto.",
+  "userNotFound": "Bruker ikke funnet. Sjekk e-posten din eller registrer deg.",
+  "networkError": "Nettverksfeil. Sjekk tilkoblingen og prøv igjen.",
+  "authError": "Det oppsto en feil under autentisering: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Venner ble invitert!",
+  "failedToInviteFriends": "Kunne ikke invitere venner.",
+  "passwordResetEmailSent": "E-post for tilbakestilling av passord er sendt (hvis kontoen finnes).",
+  "passwordResetEmailFailed": "Kunne ikke sende e-post for tilbakestilling av passord.",
+  "accountDeletedLogoutFailed": "Kontoen ble slettet, men utlogging mislyktes: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Kunne ikke slette kontoen. Prøv igjen.",
+  "errorDeletingAccount": "Feil ved sletting av konto: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Spill av lydmeldinger automatisk",
+  "autoPlayAlways": "Alltid",
+  "autoPlayHeadphonesOnly": "Kun hodetelefoner/Bluetooth",
+  "autoPlayOff": "Av",
+  "termsOfService": "Vilkår for bruk",
+  "couldNotLaunchUrl": "Kunne ikke åpne {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Bruker-ID ikke funnet. Kan ikke starte chat.",
+  "failedToCreateChatroom": "Kunne ikke opprette eller hente chatterom.",
+  "errorStartingChat": "Feil ved start av chat: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Kunne ikke åpne legg til fra kontakter: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Ukjent",
+  "yesterday": "I går",
+  "noChatsYet": "Ingen chatter ennå.",
+  "noMessagesYet": "Ingen meldinger ennå",
+  "errorLoadingChats": "Feil ved lasting av chatter: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Kunne ikke koble til chattjenesten. Prøv igjen.",
+  "couldNotEstablishConnection": "Kunne ikke opprette chatforbindelse.",
+  "emptyChat": "Tom chat",
+  "groupChat": "Gruppechat",
+  "chatUser": "Chatbruker",
+  "addFriendsFromContacts": "Legg til venner fra kontakter",
+  "selectAll": "Velg alle",
+  "deselectAll": "Fjern alle valg",
+  "contactHasNoPhoneNumber": "Kontakten har ikke noe telefonnummer.",
+  "permissionDeniedCannotLoadContacts": "Tillatelse avslått. Kan ikke laste inn kontakter.",
+  "failedToLoadContacts": "Kunne ikke laste inn kontakter: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Fant ingen kontakter på enheten din.",
+  "loadingContacts": "Laster kontakter...",
+  "noPhoneNumber": "Ikke noe telefonnummer",
+  "pleaseSelectContactsToAdd": "Velg kontakter å legge til.",
+  "selectedContactsNoValidPhones": "Valgte kontakter har ingen gyldige telefonnumre.",
+  "authErrorPleaseLoginAgain": "Autentiseringsfeil. Logg inn på nytt.",
+  "failedToAddFriends": "Kunne ikke legge til venner.",
+  "serverError": "Serverfeil: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Ingen kontakter lastet inn for å legge til.",
+  "addAll": "Legg til alle",
+  "addSelected": "Legg til valgte ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Kontakttilgang kreves.",
+  "allowContactAccessMessage": "Når du tillater kontakttilgang, er det enkelt å finne og legge til dine LidyTalk-venner.",
+  "allowAccess": "Tillat tilgang",
+  "contactsPermissionPermanentlyDenied": "Kontakttilgang er permanent avslått. Tillat tilgang manuelt i innstillingene.",
+  "settings": "Innstillinger",
+  "friendsAddedSuccessfully": "{count} venner ble lagt til.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Forlat chatterom",
+  "leaveChatConfirmation": "Er du sikker på at du vil forlate dette chatterommet?",
+  "leaveChatWarning": "Du vil ikke kunne bli med igjen med mindre du blir invitert på nytt.",
+  "leaveButton": "Forlat",
+  "leavingChatroom": "Forlater chatterom...",
+  "leftChatroomSuccess": "Forlot chatterommet.",
+  "failedToLeaveChatroom": "Kunne ikke forlate chatterommet.",
+  "errorLeavingChatroom": "Feil ved å forlate chatterom: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Forlat chat",
+  "returningFromInviteScreen": "Går tilbake fra invitasjonsskjermen.",
+  "myProfile": "Min profil",
+  "profileImageUpdatedSuccess": "Profilbildet ble oppdatert.",
+  "failedToUploadProfileImage": "Kunne ikke laste opp profilbildet.",
+  "errorUploadingImage": "Feil ved opplasting av bilde: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Kallenavn kan ikke være tomt.",
+  "nicknameUpdatedSuccess": "Kallenavnet ble oppdatert.",
+  "failedToUpdateNickname": "Kunne ikke oppdatere kallenavn.",
+  "errorUpdatingNickname": "Feil ved oppdatering av kallenavn: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Statusmelding",
+  "statusMessageUpdatedSuccess": "Statusmeldingen ble oppdatert.",
+  "failedToUpdateStatusMessage": "Kunne ikke oppdatere statusmeldingen.",
+  "errorUpdatingStatusMessage": "Feil ved oppdatering av statusmelding: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Ingen e-post",
+  "noStatusMessage": "Ingen statusmelding",
+  "addFriendByPhone": "Legg til venn med telefon",
+  "enterPhoneNumberPrompt": "Skriv inn et telefonnummer.",
+  "phoneUserNotFound": "Bruker ikke funnet.",
+  "errorSearchingUser": "Feil ved søk etter bruker: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} ble lagt til!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Kunne ikke legge til venn. Personen er kanskje allerede vennen din.",
+  "errorAddingFriend": "Feil ved å legge til venn: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Søk",
+  "inviteWithCount": "Inviter ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Ingen varsler.",
+  "clearAllNotifications": "Fjern alle varsler",
+  "clearAllNotificationsConfirmation": "Er du sikker på at du vil slette alle varsler? Denne handlingen kan ikke angres.",
+  "allNotificationsDeleted": "Alle varsler er slettet.",
+  "errorDeletingNotifications": "Feil ved sletting av varsler: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chatterom",
+  "findFriendsFromContacts": "Finn venner fra kontaktene dine",
+  "syncContactsDescription": "Synkroniser kontaktene dine for å finne venner som allerede bruker LidyTalk.",
+  "accessContacts": "Få tilgang til kontakter",
+  "userIdLabel": "Bruker-ID",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kontakter",
+  "searchByUserIdHint": "Søk med bruker-ID",
+  "searchUserIdMinChars": "Skriv minst 2 tegn for å søke",
+  "noUsersFoundWithUserId": "Fant ingen brukere med denne bruker-ID-en",
+  "noUsersFoundGeneric": "Fant ingen brukere",
+  "contactNotOnLidytalk": "{name} er ikke på LidyTalk eller kunne ikke legges til.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Søk etter venner med bruker-ID",
+  "searchForFriendsByPhone": "Søk etter venner med telefonnummer",
+  "videoCallDeclined": "Motparten avslo videosamtalen.",
+  "continueGoogle": "Fortsett med Google",
+  "continueApple": "Fortsett med Apple",
+  "linkGoogle": "Koble til Google-konto",
+  "linkApple": "Koble til Apple-konto",
+  "socialLinked": "Konto tilkoblet.",
+  "socialExisting": "Logg inn på din eksisterende konto først, og koble deretter til denne innloggingsmetoden i Innstillinger.",
+  "socialTaken": "Denne innloggingsmetoden er allerede koblet til en konto.",
+  "socialProfileTaken": "Velg et annet kallenavn eller en annen bruker-ID.",
+  "socialUnavailable": "Denne innloggingsmetoden er ikke tilgjengelig for øyeblikket.",
+  "replyAction": "Svar",
+  "copyOriginalAndTranslation": "Kopier original og oversettelse",
+  "exportTextOnly": "Kun tekst (.txt)",
+  "exportWithMedia": "Inkluder medier og filer (.html)",
+  "deleteForEveryone": "Slett for alle"
+}

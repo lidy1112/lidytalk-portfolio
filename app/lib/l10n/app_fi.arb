@@ -1,0 +1,426 @@
+{
+  "@@locale": "fi",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Kirjaudu sisään",
+  "signupTitle": "Rekisteröidy",
+  "emailHint": "Sähköposti",
+  "passwordHint": "Salasana",
+  "nameHint": "Koko nimi",
+  "confirmPasswordHint": "Vahvista salasana",
+  "loginButton": "Kirjaudu sisään",
+  "signupButton": "Rekisteröidy",
+  "forgotPassword": "Unohditko salasanan?",
+  "noAccount": "Eikö sinulla ole tiliä?",
+  "hasAccount": "Onko sinulla jo tili?",
+  "verifyEmail": "Tarkista sähköpostisi",
+  "verifyPhone": "Vahvista puhelinnumero",
+  "enterDetails": "Anna tietosi",
+  "registrationComplete": "Rekisteröinti valmis",
+  "rememberEmail": "Muista sähköposti",
+  "enterEmailPrompt": "Syötä sähköpostiosoitteesi saadaksesi vahvistuslinkin.",
+  "validEmailRequired": "Syötä kelvollinen sähköpostiosoite",
+  "sendVerificationEmail": "Lähetä vahvistussähköposti",
+  "emailVerificationSent": "Vahvistuslinkki on lähetetty osoitteeseen {email}. Tarkista saapuneet-kansiosi (ja roskapostikansio) ja napsauta linkkiä.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Kun olet napsauttanut linkkiä, paina alla olevaa painiketta.",
+  "emailVerified": "Olen vahvistanut sähköpostini",
+  "resendVerificationEmail": "Lähetä vahvistussähköposti uudelleen",
+  "enterPhonePrompt": "Syötä puhelinnumerosi saadaksesi vahvistuskoodin.",
+  "phoneNumber": "Puhelinnumero",
+  "sendVerificationCode": "Lähetä vahvistuskoodi",
+  "enterCodeSentToPhone": "Syötä puhelimeesi lähetetty koodi:",
+  "verificationCode": "Vahvistuskoodi (OTP)",
+  "enter6DigitCode": "Syötä 6-numeroinen koodi",
+  "enterYourDetails": "Syötä lopuksi tietosi.",
+  "nameOptional": "Nimi (valinnainen)",
+  "nickname": "Lempinimi",
+  "nicknameRequired": "Syötä lempinimi",
+  "passwordRequired": "Syötä salasana",
+  "passwordRequirements": "Salasana ei täytä kaikkia vaatimuksia",
+  "confirmPasswordRequired": "Vahvista salasanasi",
+  "passwordsDoNotMatch": "Salasanat eivät täsmää",
+  "register": "Rekisteröidy",
+  "atLeast8Chars": "Vähintään 8 merkkiä",
+  "containsLowercase": "Sisältää pienen kirjaimen",
+  "containsNumber": "Sisältää numeron",
+  "registrationSuccessful": "Rekisteröinti onnistui!",
+  "goToLogin": "Siirry kirjautumiseen",
+  "delete": "Poista",
+  "cancel": "Peruuta",
+  "deleteConfirmation": "Haluatko varmasti poistaa tämän kohteen?",
+  "settingsTitle": "Asetukset",
+  "profileTitle": "Profiili",
+  "friendsTitle": "Ystävät",
+  "chatsTitle": "Keskustelut",
+  "notificationsTitle": "Ilmoitukset",
+  "themeTitle": "Teema",
+  "darkMode": "Tumma tila",
+  "lightMode": "Vaalea tila",
+  "systemMode": "Järjestelmätila",
+  "language": "Kieli",
+  "logout": "Kirjaudu ulos",
+  "send": "Lähetä",
+  "typing": "kirjoittaa...",
+  "online": "Paikalla",
+  "offline": "Poissa",
+  "inviteFriends": "Kutsu ystäviä",
+  "searchHint": "Hae...",
+  "noMessages": "Ei vielä viestejä",
+  "noFriends": "Ei vielä ystäviä",
+  "addFriend": "Lisää ystävä",
+  "removeFriend": "Poista ystävä",
+  "confirm": "Vahvista",
+  "deleteAccount": "Poista tili",
+  "edit": "Muokkaa",
+  "save": "Tallenna",
+  "error": "Virhe",
+  "success": "Onnistui",
+  "loading": "Ladataan...",
+  "retry": "Yritä uudelleen",
+  "ok": "OK",
+  "logoutConfirmation": "Haluatko varmasti kirjautua ulos?",
+  "deleteAccountConfirmation": "Haluatko varmasti poistaa tilisi pysyvästi? Tätä toimintoa ei voi peruuttaa.",
+  "done": "Valmis",
+  "selectFriends": "Valitse ystävät",
+  "noFriendsToInvite": "Ei kutsuttavia ystäviä",
+  "noFriendsFoundForSearch": "Haullasi ei löytynyt ystäviä.",
+  "currentParticipants": "Nykyiset osallistujat",
+  "favoritesHeader": "Suosikit",
+  "friendsHeader": "Ystävät",
+  "videoCall": "Videopuhelu",
+  "startChat": "Aloita keskustelu",
+  "favorite": "Suosikki",
+  "block": "Estä",
+  "unblock": "Poista esto",
+  "deleteFriend": "Poista ystävä",
+  "deleteFriendConfirmation": "Haluatko varmasti poistaa käyttäjän {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Ystävä poistettu.",
+  "failedToDeleteFriend": "Ystävän poistaminen epäonnistui.",
+  "failedToUpdateFavorite": "Suosikkitilan päivittäminen epäonnistui.",
+  "failedToUpdateBlock": "Estotilan päivittäminen epäonnistui.",
+  "addFriendImplementation": "Ystävän lisäämistoiminto toteutetaan tähän",
+  "noFriendsYet": "Ei vielä ystäviä. Lisää ystäviä!",
+  "searchFriends": "Hae ystäviä...",
+  "contactsPermissionDenied": "Yhteystietojen käyttöoikeus evätty.",
+  "failedToLoadFriends": "Ystävien lataaminen epäonnistui: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Rekisteröinti epäonnistui. Tarkista tiedot ja yritä uudelleen.",
+  "loginFailed": "Kirjautuminen epäonnistui. Tarkista sähköpostiosoitteesi ja salasanasi.",
+  "emailNotVerified": "Sähköpostia ei ole vahvistettu. Tarkista saapuneet-kansiosi ja vahvista sähköpostisi.",
+  "invalidCredentials": "Virheellinen sähköposti tai salasana.",
+  "weakPassword": "Salasana on liian heikko. Käytä vahvempaa salasanaa.",
+  "emailAlreadyInUse": "Sähköpostiosoite on jo toisen tilin käytössä.",
+  "userNotFound": "Käyttäjää ei löytynyt. Tarkista sähköpostisi tai rekisteröidy.",
+  "networkError": "Verkkovirhe. Tarkista yhteytesi ja yritä uudelleen.",
+  "authError": "Todennuksessa tapahtui virhe: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Ystävät kutsuttu!",
+  "failedToInviteFriends": "Ystävien kutsuminen epäonnistui.",
+  "passwordResetEmailSent": "Salasanan palautussähköposti lähetetty (jos tili on olemassa).",
+  "passwordResetEmailFailed": "Salasanan palautussähköpostin lähettäminen epäonnistui.",
+  "accountDeletedLogoutFailed": "Tili poistettu, mutta uloskirjautuminen epäonnistui: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Tilin poistaminen epäonnistui. Yritä uudelleen.",
+  "errorDeletingAccount": "Virhe tiliä poistettaessa: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Toista ääniviestit automaattisesti",
+  "autoPlayAlways": "Aina",
+  "autoPlayHeadphonesOnly": "Vain kuulokkeet/Bluetooth",
+  "autoPlayOff": "Pois",
+  "termsOfService": "Käyttöehdot",
+  "couldNotLaunchUrl": "Osoitetta {url} ei voitu avata",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Käyttäjätunnusta ei löytynyt. Keskustelua ei voida aloittaa.",
+  "failedToCreateChatroom": "Keskusteluhuoneen luominen tai hakeminen epäonnistui.",
+  "errorStartingChat": "Virhe keskustelua aloitettaessa: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Ystävien lisääminen yhteystiedoista epäonnistui: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Tuntematon",
+  "yesterday": "Eilen",
+  "noChatsYet": "Ei vielä keskusteluja.",
+  "noMessagesYet": "Ei vielä viestejä",
+  "errorLoadingChats": "Virhe keskusteluja ladattaessa: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Yhteyden muodostaminen keskustelupalveluun epäonnistui. Yritä uudelleen.",
+  "couldNotEstablishConnection": "Keskusteluyhteyttä ei voitu muodostaa.",
+  "emptyChat": "Tyhjä keskustelu",
+  "groupChat": "Ryhmäkeskustelu",
+  "chatUser": "Keskustelukäyttäjä",
+  "addFriendsFromContacts": "Lisää ystäviä yhteystiedoista",
+  "selectAll": "Valitse kaikki",
+  "deselectAll": "Poista valinnat",
+  "contactHasNoPhoneNumber": "Yhteystiedolla ei ole puhelinnumeroa.",
+  "permissionDeniedCannotLoadContacts": "Käyttöoikeus evätty. Yhteystietoja ei voida ladata.",
+  "failedToLoadContacts": "Yhteystietojen lataaminen epäonnistui: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Laitteeltasi ei löytynyt yhteystietoja.",
+  "loadingContacts": "Ladataan yhteystietoja...",
+  "noPhoneNumber": "Ei puhelinnumeroa",
+  "pleaseSelectContactsToAdd": "Valitse lisättävät yhteystiedot.",
+  "selectedContactsNoValidPhones": "Valituilla yhteystiedoilla ei ole kelvollisia puhelinnumeroita.",
+  "authErrorPleaseLoginAgain": "Todennusvirhe. Kirjaudu sisään uudelleen.",
+  "failedToAddFriends": "Ystävien lisääminen epäonnistui.",
+  "serverError": "Palvelinvirhe: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Ei ladattuja yhteystietoja lisättäväksi.",
+  "addAll": "Lisää kaikki",
+  "addSelected": "Lisää valitut ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Yhteystietojen käyttöoikeus vaaditaan.",
+  "allowContactAccessMessage": "Sallimalla yhteystietojen käytön löydät ja lisäät LidyTalk-ystäväsi helposti.",
+  "allowAccess": "Salli pääsy",
+  "contactsPermissionPermanentlyDenied": "Yhteystietojen käyttöoikeus on evätty pysyvästi. Salli käyttö manuaalisesti asetuksista.",
+  "settings": "Asetukset",
+  "friendsAddedSuccessfully": "{count} ystävää lisätty.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Poistu keskusteluhuoneesta",
+  "leaveChatConfirmation": "Haluatko varmasti poistua tästä keskusteluhuoneesta?",
+  "leaveChatWarning": "Et voi liittyä takaisin, ellei sinua kutsuta uudelleen.",
+  "leaveButton": "Poistu",
+  "leavingChatroom": "Poistutaan keskusteluhuoneesta...",
+  "leftChatroomSuccess": "Poistuit keskusteluhuoneesta.",
+  "failedToLeaveChatroom": "Keskusteluhuoneesta poistuminen epäonnistui.",
+  "errorLeavingChatroom": "Virhe keskusteluhuoneesta poistuttaessa: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Poistu keskustelusta",
+  "returningFromInviteScreen": "Palataan kutsunäkymästä.",
+  "myProfile": "Oma profiili",
+  "profileImageUpdatedSuccess": "Profiilikuva päivitetty.",
+  "failedToUploadProfileImage": "Profiilikuvan lataaminen epäonnistui.",
+  "errorUploadingImage": "Virhe kuvaa ladattaessa: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Lempinimi ei voi olla tyhjä.",
+  "nicknameUpdatedSuccess": "Lempinimi päivitetty.",
+  "failedToUpdateNickname": "Lempinimen päivittäminen epäonnistui.",
+  "errorUpdatingNickname": "Virhe lempinimeä päivitettäessä: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Tilaviesti",
+  "statusMessageUpdatedSuccess": "Tilaviesti päivitetty.",
+  "failedToUpdateStatusMessage": "Tilaviestin päivittäminen epäonnistui.",
+  "errorUpdatingStatusMessage": "Virhe tilaviestiä päivitettäessä: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Ei sähköpostia",
+  "noStatusMessage": "Ei tilaviestiä",
+  "addFriendByPhone": "Lisää ystävä puhelinnumerolla",
+  "enterPhoneNumberPrompt": "Syötä puhelinnumero.",
+  "phoneUserNotFound": "Käyttäjää ei löytynyt.",
+  "errorSearchingUser": "Virhe käyttäjää haettaessa: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} lisätty!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Ystävän lisääminen epäonnistui. Hän saattaa jo olla ystäväsi.",
+  "errorAddingFriend": "Virhe ystävää lisättäessä: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Hae",
+  "inviteWithCount": "Kutsu ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Ei ilmoituksia.",
+  "clearAllNotifications": "Tyhjennä kaikki ilmoitukset",
+  "clearAllNotificationsConfirmation": "Haluatko varmasti poistaa kaikki ilmoitukset? Tätä toimintoa ei voi peruuttaa.",
+  "allNotificationsDeleted": "Kaikki ilmoitukset on poistettu.",
+  "errorDeletingNotifications": "Virhe ilmoituksia poistettaessa: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Keskusteluhuone",
+  "findFriendsFromContacts": "Etsi ystäviä yhteystiedoistasi",
+  "syncContactsDescription": "Synkronoi yhteystietosi löytääksesi ystävät, jotka käyttävät jo LidyTalkia.",
+  "accessContacts": "Käytä yhteystietoja",
+  "userIdLabel": "Käyttäjätunnus",
+  "phoneLabel": "Puhelin",
+  "contactsLabel": "Yhteystiedot",
+  "searchByUserIdHint": "Hae käyttäjätunnuksella",
+  "searchUserIdMinChars": "Kirjoita vähintään 2 merkkiä hakeaksesi",
+  "noUsersFoundWithUserId": "Tällä käyttäjätunnuksella ei löytynyt käyttäjiä",
+  "noUsersFoundGeneric": "Käyttäjiä ei löytynyt",
+  "contactNotOnLidytalk": "{name} ei ole LidyTalkissa tai häntä ei voitu lisätä.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Hae ystäviä käyttäjätunnuksella",
+  "searchForFriendsByPhone": "Hae ystäviä puhelinnumerolla",
+  "videoCallDeclined": "Vastapuoli hylkäsi videopuhelun.",
+  "continueGoogle": "Jatka Google-tilillä",
+  "continueApple": "Jatka Apple-tilillä",
+  "linkGoogle": "Liitä Google-tili",
+  "linkApple": "Liitä Apple-tili",
+  "socialLinked": "Tili liitetty.",
+  "socialExisting": "Kirjaudu ensin olemassa olevalle tilillesi ja liitä sitten tämä kirjautumistapa Asetuksissa.",
+  "socialTaken": "Tämä kirjautumistapa on jo liitetty toiseen tiliin.",
+  "socialProfileTaken": "Valitse toinen lempinimi tai käyttäjätunnus.",
+  "socialUnavailable": "Tämä kirjautumistapa ei ole tällä hetkellä käytettävissä.",
+  "replyAction": "Vastaa",
+  "copyOriginalAndTranslation": "Kopioi alkuperäinen ja käännös",
+  "exportTextOnly": "Vain teksti (.txt)",
+  "exportWithMedia": "Sisällytä media ja tiedostot (.html)",
+  "deleteForEveryone": "Poista kaikilta"
+}

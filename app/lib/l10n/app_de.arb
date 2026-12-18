@@ -1,0 +1,426 @@
+{
+  "@@locale": "de",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Anmelden",
+  "signupTitle": "Registrieren",
+  "emailHint": "E-Mail",
+  "passwordHint": "Passwort",
+  "nameHint": "Vollständiger Name",
+  "confirmPasswordHint": "Passwort bestätigen",
+  "loginButton": "Anmelden",
+  "signupButton": "Registrieren",
+  "forgotPassword": "Passwort vergessen?",
+  "noAccount": "Noch kein Konto?",
+  "hasAccount": "Bereits ein Konto?",
+  "verifyEmail": "E-Mails prüfen",
+  "verifyPhone": "Telefonnummer bestätigen",
+  "enterDetails": "Angaben eingeben",
+  "registrationComplete": "Registrierung abgeschlossen",
+  "rememberEmail": "E-Mail merken",
+  "enterEmailPrompt": "Gib deine E-Mail-Adresse ein, um einen Bestätigungslink zu erhalten.",
+  "validEmailRequired": "Gültige E-Mail-Adresse eingeben",
+  "sendVerificationEmail": "Bestätigungs-E-Mail senden",
+  "emailVerificationSent": "Ein Bestätigungslink wurde an {email} gesendet. Prüfe deinen Posteingang und Spamordner und öffne den Link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Tippe nach dem Öffnen des Links auf die Schaltfläche unten.",
+  "emailVerified": "E-Mail bestätigt",
+  "resendVerificationEmail": "Bestätigungs-E-Mail erneut senden",
+  "enterPhonePrompt": "Gib deine Telefonnummer ein, um einen Bestätigungscode zu erhalten.",
+  "phoneNumber": "Telefonnummer",
+  "sendVerificationCode": "Bestätigungscode senden",
+  "enterCodeSentToPhone": "Gib den an dein Telefon gesendeten Code ein:",
+  "verificationCode": "Bestätigungscode (OTP)",
+  "enter6DigitCode": "6-stelligen Code eingeben",
+  "enterYourDetails": "Gib zum Abschluss deine Angaben ein.",
+  "nameOptional": "Name (optional)",
+  "nickname": "Anzeigename",
+  "nicknameRequired": "Anzeigenamen eingeben",
+  "passwordRequired": "Passwort eingeben",
+  "passwordRequirements": "Das Passwort erfüllt nicht alle Anforderungen",
+  "confirmPasswordRequired": "Passwort bestätigen",
+  "passwordsDoNotMatch": "Die Passwörter stimmen nicht überein",
+  "register": "Registrieren",
+  "atLeast8Chars": "Mindestens 8 Zeichen",
+  "containsLowercase": "Enthält einen Kleinbuchstaben",
+  "containsNumber": "Enthält eine Zahl",
+  "registrationSuccessful": "Registrierung erfolgreich!",
+  "goToLogin": "Zur Anmeldung",
+  "delete": "Löschen",
+  "cancel": "Abbrechen",
+  "deleteConfirmation": "Möchtest du diesen Eintrag löschen?",
+  "settingsTitle": "Einstellungen",
+  "profileTitle": "Profil",
+  "friendsTitle": "Freunde",
+  "chatsTitle": "Chats",
+  "notificationsTitle": "Benachrichtigungen",
+  "themeTitle": "Design",
+  "darkMode": "Dunkel",
+  "lightMode": "Hell",
+  "systemMode": "Systemeinstellung",
+  "language": "Sprache",
+  "logout": "Abmelden",
+  "send": "Senden",
+  "typing": "schreibt…",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Freunde einladen",
+  "searchHint": "Suchen…",
+  "noMessages": "Noch keine Nachrichten",
+  "noFriends": "Noch keine Freunde",
+  "addFriend": "Freund hinzufügen",
+  "removeFriend": "Freund entfernen",
+  "confirm": "Bestätigen",
+  "deleteAccount": "Konto löschen",
+  "edit": "Bearbeiten",
+  "save": "Speichern",
+  "error": "Fehler",
+  "success": "Erfolgreich",
+  "loading": "Wird geladen…",
+  "retry": "Erneut versuchen",
+  "ok": "OK",
+  "logoutConfirmation": "Möchtest du dich abmelden?",
+  "deleteAccountConfirmation": "Möchtest du dein Konto dauerhaft löschen? Dies kann nicht rückgängig gemacht werden.",
+  "done": "Fertig",
+  "selectFriends": "Freunde auswählen",
+  "noFriendsToInvite": "Keine Freunde zum Einladen verfügbar",
+  "noFriendsFoundForSearch": "Keine Freunde für diese Suche gefunden.",
+  "currentParticipants": "Aktuelle Mitglieder",
+  "favoritesHeader": "Favoriten",
+  "friendsHeader": "Freunde",
+  "videoCall": "Videoanruf",
+  "startChat": "Chat starten",
+  "favorite": "Favorit",
+  "block": "Blockieren",
+  "unblock": "Entsperren",
+  "deleteFriend": "Freund löschen",
+  "deleteFriendConfirmation": "Möchtest du {name} löschen?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Freund gelöscht.",
+  "failedToDeleteFriend": "Freund konnte nicht gelöscht werden.",
+  "failedToUpdateFavorite": "Favoritenstatus konnte nicht geändert werden.",
+  "failedToUpdateBlock": "Blockierungsstatus konnte nicht geändert werden.",
+  "addFriendImplementation": "Hier wird die Funktion zum Hinzufügen von Freunden verfügbar sein",
+  "noFriendsYet": "Noch keine Freunde. Füge welche hinzu!",
+  "searchFriends": "Freunde suchen…",
+  "contactsPermissionDenied": "Zugriff auf Kontakte verweigert.",
+  "failedToLoadFriends": "Freunde konnten nicht geladen werden: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registrierung fehlgeschlagen. Prüfe deine Angaben und versuche es erneut.",
+  "loginFailed": "Anmeldung fehlgeschlagen. Prüfe E-Mail und Passwort.",
+  "emailNotVerified": "E-Mail nicht bestätigt. Prüfe deinen Posteingang und bestätige deine E-Mail.",
+  "invalidCredentials": "E-Mail oder Passwort ungültig.",
+  "weakPassword": "Das Passwort ist zu schwach. Verwende ein stärkeres Passwort.",
+  "emailAlreadyInUse": "Diese E-Mail-Adresse wird bereits von einem anderen Konto verwendet.",
+  "userNotFound": "Benutzer nicht gefunden. Prüfe deine E-Mail oder registriere dich.",
+  "networkError": "Netzwerkfehler. Prüfe deine Verbindung und versuche es erneut.",
+  "authError": "Fehler bei der Authentifizierung: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Freunde eingeladen!",
+  "failedToInviteFriends": "Freunde konnten nicht eingeladen werden.",
+  "passwordResetEmailSent": "Falls das Konto existiert, wurde eine E-Mail zum Zurücksetzen des Passworts gesendet.",
+  "passwordResetEmailFailed": "E-Mail zum Zurücksetzen des Passworts konnte nicht gesendet werden.",
+  "accountDeletedLogoutFailed": "Konto gelöscht, aber Abmeldung fehlgeschlagen: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Konto konnte nicht gelöscht werden. Versuche es erneut.",
+  "errorDeletingAccount": "Fehler beim Löschen des Kontos: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Sprachnachrichten automatisch abspielen",
+  "autoPlayAlways": "Immer",
+  "autoPlayHeadphonesOnly": "Nur Kopfhörer oder Bluetooth",
+  "autoPlayOff": "Aus",
+  "termsOfService": "Nutzungsbedingungen",
+  "couldNotLaunchUrl": "{url} konnte nicht geöffnet werden",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Benutzer-ID nicht gefunden. Chat kann nicht gestartet werden.",
+  "failedToCreateChatroom": "Chat konnte nicht erstellt oder geöffnet werden.",
+  "errorStartingChat": "Fehler beim Starten des Chats: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Hinzufügen aus Kontakten konnte nicht geöffnet werden: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Unbekannt",
+  "yesterday": "Gestern",
+  "noChatsYet": "Noch keine Chats.",
+  "noMessagesYet": "Noch keine Nachrichten",
+  "errorLoadingChats": "Fehler beim Laden der Chats: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Verbindung zum Chatdienst fehlgeschlagen. Versuche es erneut.",
+  "couldNotEstablishConnection": "Chatverbindung konnte nicht hergestellt werden.",
+  "emptyChat": "Leerer Chat",
+  "groupChat": "Gruppenchat",
+  "chatUser": "Chatbenutzer",
+  "addFriendsFromContacts": "Freunde aus Kontakten hinzufügen",
+  "selectAll": "Alle auswählen",
+  "deselectAll": "Auswahl aufheben",
+  "contactHasNoPhoneNumber": "Dieser Kontakt hat keine Telefonnummer.",
+  "permissionDeniedCannotLoadContacts": "Zugriff verweigert. Kontakte können nicht geladen werden.",
+  "failedToLoadContacts": "Kontakte konnten nicht geladen werden: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Keine Kontakte auf deinem Gerät gefunden.",
+  "loadingContacts": "Kontakte werden geladen…",
+  "noPhoneNumber": "Keine Telefonnummer",
+  "pleaseSelectContactsToAdd": "Wähle Kontakte zum Hinzufügen aus.",
+  "selectedContactsNoValidPhones": "Die ausgewählten Kontakte haben keine gültigen Telefonnummern.",
+  "authErrorPleaseLoginAgain": "Authentifizierungsfehler. Melde dich erneut an.",
+  "failedToAddFriends": "Freunde konnten nicht hinzugefügt werden.",
+  "serverError": "Serverfehler: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Keine geladenen Kontakte zum Hinzufügen.",
+  "addAll": "Alle hinzufügen",
+  "addSelected": "Ausgewählte hinzufügen ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Zugriff auf Kontakte erforderlich.",
+  "allowContactAccessMessage": "Erlaube den Zugriff auf Kontakte, um deine Freunde auf LidyTalk einfach zu finden und hinzuzufügen.",
+  "allowAccess": "Zugriff erlauben",
+  "contactsPermissionPermanentlyDenied": "Der Zugriff auf Kontakte ist gesperrt. Erlaube ihn in den Einstellungen.",
+  "settings": "Einstellungen",
+  "friendsAddedSuccessfully": "{count} Freunde hinzugefügt.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Chat verlassen",
+  "leaveChatConfirmation": "Möchtest du diesen Chat verlassen?",
+  "leaveChatWarning": "Du kannst nur mit einer erneuten Einladung zurückkehren.",
+  "leaveButton": "Verlassen",
+  "leavingChatroom": "Chat wird verlassen…",
+  "leftChatroomSuccess": "Chat verlassen.",
+  "failedToLeaveChatroom": "Chat konnte nicht verlassen werden.",
+  "errorLeavingChatroom": "Fehler beim Verlassen des Chats: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Chat verlassen",
+  "returningFromInviteScreen": "Rückkehr vom Einladungsbildschirm.",
+  "myProfile": "Mein Profil",
+  "profileImageUpdatedSuccess": "Profilbild aktualisiert.",
+  "failedToUploadProfileImage": "Profilbild konnte nicht hochgeladen werden.",
+  "errorUploadingImage": "Fehler beim Hochladen des Bildes: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Der Anzeigename darf nicht leer sein.",
+  "nicknameUpdatedSuccess": "Anzeigename aktualisiert.",
+  "failedToUpdateNickname": "Anzeigename konnte nicht geändert werden.",
+  "errorUpdatingNickname": "Fehler beim Ändern des Anzeigenamens: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Statusmeldung",
+  "statusMessageUpdatedSuccess": "Statusmeldung aktualisiert.",
+  "failedToUpdateStatusMessage": "Statusmeldung konnte nicht geändert werden.",
+  "errorUpdatingStatusMessage": "Fehler beim Ändern der Statusmeldung: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Keine E-Mail",
+  "noStatusMessage": "Keine Statusmeldung",
+  "addFriendByPhone": "Freund per Telefonnummer hinzufügen",
+  "enterPhoneNumberPrompt": "Gib eine Telefonnummer ein.",
+  "phoneUserNotFound": "Benutzer nicht gefunden.",
+  "errorSearchingUser": "Fehler bei der Benutzersuche: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} hinzugefügt!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Freund konnte nicht hinzugefügt werden. Möglicherweise seid ihr bereits befreundet.",
+  "errorAddingFriend": "Fehler beim Hinzufügen des Freundes: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Suchen",
+  "inviteWithCount": "Einladen ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Keine Benachrichtigungen.",
+  "clearAllNotifications": "Alle Benachrichtigungen löschen",
+  "clearAllNotificationsConfirmation": "Möchtest du alle Benachrichtigungen löschen? Dies kann nicht rückgängig gemacht werden.",
+  "allNotificationsDeleted": "Alle Benachrichtigungen wurden gelöscht.",
+  "errorDeletingNotifications": "Fehler beim Löschen der Benachrichtigungen: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chatraum",
+  "findFriendsFromContacts": "Freunde in deinen Kontakten finden",
+  "syncContactsDescription": "Synchronisiere deine Kontakte, um Freunde zu finden, die LidyTalk bereits nutzen.",
+  "accessContacts": "Auf Kontakte zugreifen",
+  "userIdLabel": "Benutzer-ID",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kontakte",
+  "searchByUserIdHint": "Nach Benutzer-ID suchen",
+  "searchUserIdMinChars": "Mindestens 2 Zeichen zum Suchen eingeben",
+  "noUsersFoundWithUserId": "Kein Benutzer mit dieser ID gefunden",
+  "noUsersFoundGeneric": "Keine Benutzer gefunden",
+  "contactNotOnLidytalk": "{name} ist nicht auf LidyTalk oder konnte nicht hinzugefügt werden.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Freunde nach Benutzer-ID suchen",
+  "searchForFriendsByPhone": "Freunde nach Telefonnummer suchen",
+  "videoCallDeclined": "Die andere Person hat den Videoanruf abgelehnt.",
+  "continueGoogle": "Mit Google fortfahren",
+  "continueApple": "Mit Apple fortfahren",
+  "linkGoogle": "Google-Konto verknüpfen",
+  "linkApple": "Apple-Konto verknüpfen",
+  "socialLinked": "Konto verknüpft.",
+  "socialExisting": "Melde dich zuerst bei deinem bestehenden Konto an und verknüpfe diese Anmeldemethode in den Einstellungen.",
+  "socialTaken": "Diese Anmeldemethode ist bereits mit einem Konto verknüpft.",
+  "socialProfileTaken": "Wähle einen anderen Spitznamen oder eine andere Benutzer-ID.",
+  "socialUnavailable": "Diese Anmeldemethode ist derzeit nicht verfügbar.",
+  "replyAction": "Antworten",
+  "copyOriginalAndTranslation": "Original und Übersetzung kopieren",
+  "exportTextOnly": "Nur Text (.txt)",
+  "exportWithMedia": "Mit Medien und Dateien (.html)",
+  "deleteForEveryone": "Für alle löschen"
+}

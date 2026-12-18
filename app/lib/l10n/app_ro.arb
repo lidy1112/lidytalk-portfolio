@@ -1,0 +1,426 @@
+{
+  "@@locale": "ro",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Autentificare",
+  "signupTitle": "Înregistrare",
+  "emailHint": "E-mail",
+  "passwordHint": "Parolă",
+  "nameHint": "Nume complet",
+  "confirmPasswordHint": "Confirmă parola",
+  "loginButton": "Autentificare",
+  "signupButton": "Înregistrare",
+  "forgotPassword": "Ai uitat parola?",
+  "noAccount": "Nu ai un cont?",
+  "hasAccount": "Ai deja un cont?",
+  "verifyEmail": "Verifică e-mailul",
+  "verifyPhone": "Verifică numărul de telefon",
+  "enterDetails": "Introdu datele tale",
+  "registrationComplete": "Înregistrare finalizată",
+  "rememberEmail": "Ține minte e-mailul",
+  "enterEmailPrompt": "Te rugăm să introduci adresa de e-mail pentru a primi un link de verificare.",
+  "validEmailRequired": "Te rugăm să introduci un e-mail valid",
+  "sendVerificationEmail": "Trimite e-mailul de verificare",
+  "emailVerificationSent": "Un link de verificare a fost trimis la {email}. Te rugăm să verifici inboxul (și folderul spam) și să dai clic pe link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "După ce ai dat clic pe link, apasă butonul de mai jos.",
+  "emailVerified": "Mi-am verificat e-mailul",
+  "resendVerificationEmail": "Retrimite e-mailul de verificare",
+  "enterPhonePrompt": "Te rugăm să introduci numărul de telefon pentru a primi un cod de verificare.",
+  "phoneNumber": "Număr de telefon",
+  "sendVerificationCode": "Trimite codul de verificare",
+  "enterCodeSentToPhone": "Introdu codul trimis pe telefonul tău:",
+  "verificationCode": "Cod de verificare (OTP)",
+  "enter6DigitCode": "Te rugăm să introduci codul din 6 cifre",
+  "enterYourDetails": "În final, te rugăm să introduci datele tale.",
+  "nameOptional": "Nume (Opțional)",
+  "nickname": "Poreclă",
+  "nicknameRequired": "Te rugăm să introduci o poreclă",
+  "passwordRequired": "Te rugăm să introduci o parolă",
+  "passwordRequirements": "Parola nu îndeplinește toate cerințele",
+  "confirmPasswordRequired": "Te rugăm să confirmi parola",
+  "passwordsDoNotMatch": "Parolele nu se potrivesc",
+  "register": "Înregistrează-te",
+  "atLeast8Chars": "Cel puțin 8 caractere",
+  "containsLowercase": "Conține o literă mică",
+  "containsNumber": "Conține o cifră",
+  "registrationSuccessful": "Înregistrare reușită!",
+  "goToLogin": "Mergi la autentificare",
+  "delete": "Șterge",
+  "cancel": "Anulează",
+  "deleteConfirmation": "Sigur vrei să ștergi acest element?",
+  "settingsTitle": "Setări",
+  "profileTitle": "Profil",
+  "friendsTitle": "Prieteni",
+  "chatsTitle": "Conversații",
+  "notificationsTitle": "Notificări",
+  "themeTitle": "Temă",
+  "darkMode": "Mod întunecat",
+  "lightMode": "Mod luminos",
+  "systemMode": "Mod sistem",
+  "language": "Limbă",
+  "logout": "Deconectare",
+  "send": "Trimite",
+  "typing": "scrie...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Invită prieteni",
+  "searchHint": "Caută...",
+  "noMessages": "Încă nu există mesaje",
+  "noFriends": "Încă nu ai prieteni",
+  "addFriend": "Adaugă prieten",
+  "removeFriend": "Elimină prieten",
+  "confirm": "Confirmă",
+  "deleteAccount": "Șterge contul",
+  "edit": "Editează",
+  "save": "Salvează",
+  "error": "Eroare",
+  "success": "Succes",
+  "loading": "Se încarcă...",
+  "retry": "Reîncearcă",
+  "ok": "OK",
+  "logoutConfirmation": "Sigur vrei să te deconectezi?",
+  "deleteAccountConfirmation": "Sigur vrei să îți ștergi definitiv contul? Această acțiune este ireversibilă.",
+  "done": "Gata",
+  "selectFriends": "Selectează prieteni",
+  "noFriendsToInvite": "Nu există prieteni disponibili pentru invitație",
+  "noFriendsFoundForSearch": "Nu s-au găsit prieteni pentru căutarea ta.",
+  "currentParticipants": "Participanți actuali",
+  "favoritesHeader": "Favorite",
+  "friendsHeader": "Prieteni",
+  "videoCall": "Apel video",
+  "startChat": "Începe conversația",
+  "favorite": "Favorit",
+  "block": "Blochează",
+  "unblock": "Deblochează",
+  "deleteFriend": "Șterge prieten",
+  "deleteFriendConfirmation": "Sigur vrei să îl ștergi pe {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Prietenul a fost șters cu succes.",
+  "failedToDeleteFriend": "Nu s-a putut șterge prietenul.",
+  "failedToUpdateFavorite": "Nu s-a putut actualiza starea de favorit.",
+  "failedToUpdateBlock": "Nu s-a putut actualiza starea de blocare.",
+  "addFriendImplementation": "Funcționalitatea de adăugare a prietenilor va fi implementată aici",
+  "noFriendsYet": "Încă nu ai prieteni. Adaugă câțiva!",
+  "searchFriends": "Caută prieteni...",
+  "contactsPermissionDenied": "Permisiunea pentru contacte a fost refuzată.",
+  "failedToLoadFriends": "Nu s-au putut încărca prietenii: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Înregistrarea a eșuat. Verifică datele și încearcă din nou.",
+  "loginFailed": "Autentificarea a eșuat. Verifică e-mailul și parola.",
+  "emailNotVerified": "E-mailul nu este verificat. Verifică inboxul și confirmă-ți adresa de e-mail.",
+  "invalidCredentials": "E-mail sau parolă incorectă.",
+  "weakPassword": "Parola este prea slabă. Te rugăm să folosești o parolă mai puternică.",
+  "emailAlreadyInUse": "Această adresă de e-mail este deja folosită de un alt cont.",
+  "userNotFound": "Utilizatorul nu a fost găsit. Verifică e-mailul sau înregistrează-te.",
+  "networkError": "Eroare de rețea. Verifică conexiunea și încearcă din nou.",
+  "authError": "A apărut o eroare la autentificare: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Prietenii au fost invitați cu succes!",
+  "failedToInviteFriends": "Nu s-au putut invita prietenii.",
+  "passwordResetEmailSent": "E-mailul de resetare a parolei a fost trimis (dacă contul există).",
+  "passwordResetEmailFailed": "Nu s-a putut trimite e-mailul de resetare a parolei.",
+  "accountDeletedLogoutFailed": "Contul a fost șters, dar deconectarea a eșuat: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Nu s-a putut șterge contul. Te rugăm să încerci din nou.",
+  "errorDeletingAccount": "Eroare la ștergerea contului: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Redare automată a mesajelor audio",
+  "autoPlayAlways": "Întotdeauna",
+  "autoPlayHeadphonesOnly": "Doar cu căști/Bluetooth",
+  "autoPlayOff": "Dezactivat",
+  "termsOfService": "Termeni și condiții",
+  "couldNotLaunchUrl": "Nu s-a putut deschide {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID-ul utilizatorului nu a fost găsit. Nu se poate începe conversația.",
+  "failedToCreateChatroom": "Nu s-a putut crea sau obține camera de chat.",
+  "errorStartingChat": "Eroare la începerea conversației: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Nu s-a putut deschide adăugarea din contacte: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Necunoscut",
+  "yesterday": "Ieri",
+  "noChatsYet": "Încă nu există conversații.",
+  "noMessagesYet": "Încă nu există mesaje",
+  "errorLoadingChats": "Eroare la încărcarea conversațiilor: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Conectarea la serviciul de chat a eșuat. Te rugăm să încerci din nou.",
+  "couldNotEstablishConnection": "Nu s-a putut stabili conexiunea la chat.",
+  "emptyChat": "Conversație goală",
+  "groupChat": "Chat de grup",
+  "chatUser": "Utilizator chat",
+  "addFriendsFromContacts": "Adaugă prieteni din contacte",
+  "selectAll": "Selectează tot",
+  "deselectAll": "Deselectează tot",
+  "contactHasNoPhoneNumber": "Contactul nu are număr de telefon.",
+  "permissionDeniedCannotLoadContacts": "Permisiune refuzată. Nu se pot încărca contactele.",
+  "failedToLoadContacts": "Nu s-au putut încărca contactele: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Nu s-au găsit contacte pe dispozitivul tău.",
+  "loadingContacts": "Se încarcă contactele...",
+  "noPhoneNumber": "Fără număr de telefon",
+  "pleaseSelectContactsToAdd": "Te rugăm să selectezi contactele de adăugat.",
+  "selectedContactsNoValidPhones": "Contactele selectate nu au numere de telefon valide.",
+  "authErrorPleaseLoginAgain": "Eroare de autentificare. Te rugăm să te autentifici din nou.",
+  "failedToAddFriends": "Nu s-au putut adăuga prietenii.",
+  "serverError": "Eroare de server: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Nu există contacte încărcate pentru adăugare.",
+  "addAll": "Adaugă tot",
+  "addSelected": "Adaugă selectate ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Este necesar accesul la contacte.",
+  "allowContactAccessMessage": "Permiterea accesului la contacte te ajută să găsești și să adaugi ușor prietenii de pe LidyTalk.",
+  "allowAccess": "Permite accesul",
+  "contactsPermissionPermanentlyDenied": "Permisiunea pentru contacte a fost refuzată permanent. Te rugăm să permiți accesul manual din setări.",
+  "settings": "Setări",
+  "friendsAddedSuccessfully": "{count} prieteni adăugați cu succes.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Părăsește camera de chat",
+  "leaveChatConfirmation": "Sigur vrei să părăsești această cameră de chat?",
+  "leaveChatWarning": "Nu vei putea reintra decât dacă ești invitat din nou.",
+  "leaveButton": "Părăsește",
+  "leavingChatroom": "Se părăsește camera de chat...",
+  "leftChatroomSuccess": "Ai părăsit camera de chat cu succes.",
+  "failedToLeaveChatroom": "Nu s-a putut părăsi camera de chat.",
+  "errorLeavingChatroom": "Eroare la părăsirea camerei de chat: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Părăsește conversația",
+  "returningFromInviteScreen": "Revenire de pe ecranul de invitație.",
+  "myProfile": "Profilul meu",
+  "profileImageUpdatedSuccess": "Imaginea de profil a fost actualizată cu succes.",
+  "failedToUploadProfileImage": "Nu s-a putut încărca imaginea de profil.",
+  "errorUploadingImage": "Eroare la încărcarea imaginii: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Porecla nu poate fi goală.",
+  "nicknameUpdatedSuccess": "Porecla a fost actualizată cu succes.",
+  "failedToUpdateNickname": "Nu s-a putut actualiza porecla.",
+  "errorUpdatingNickname": "Eroare la actualizarea poreclei: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Mesaj de stare",
+  "statusMessageUpdatedSuccess": "Mesajul de stare a fost actualizat cu succes.",
+  "failedToUpdateStatusMessage": "Nu s-a putut actualiza mesajul de stare.",
+  "errorUpdatingStatusMessage": "Eroare la actualizarea mesajului de stare: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Fără e-mail",
+  "noStatusMessage": "Fără mesaj de stare",
+  "addFriendByPhone": "Adaugă prieten după telefon",
+  "enterPhoneNumberPrompt": "Te rugăm să introduci un număr de telefon.",
+  "phoneUserNotFound": "Utilizatorul nu a fost găsit.",
+  "errorSearchingUser": "Eroare la căutarea utilizatorului: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} a fost adăugat cu succes!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Nu s-a putut adăuga prietenul. Este posibil să fiți deja prieteni.",
+  "errorAddingFriend": "Eroare la adăugarea prietenului: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Caută",
+  "inviteWithCount": "Invită ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Nu există notificări.",
+  "clearAllNotifications": "Șterge toate notificările",
+  "clearAllNotificationsConfirmation": "Sigur vrei să ștergi toate notificările? Această acțiune este ireversibilă.",
+  "allNotificationsDeleted": "Toate notificările au fost șterse.",
+  "errorDeletingNotifications": "Eroare la ștergerea notificărilor: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Cameră de chat",
+  "findFriendsFromContacts": "Găsește prieteni din contacte",
+  "syncContactsDescription": "Sincronizează contactele pentru a găsi prieteni care folosesc deja LidyTalk.",
+  "accessContacts": "Accesează contactele",
+  "userIdLabel": "ID utilizator",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Contacte",
+  "searchByUserIdHint": "Caută după ID utilizator",
+  "searchUserIdMinChars": "Tastează cel puțin 2 caractere pentru a căuta",
+  "noUsersFoundWithUserId": "Nu s-au găsit utilizatori cu acest ID utilizator",
+  "noUsersFoundGeneric": "Nu s-au găsit utilizatori",
+  "contactNotOnLidytalk": "{name} nu este pe LidyTalk sau nu a putut fi adăugat.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Caută prieteni după ID utilizator",
+  "searchForFriendsByPhone": "Caută prieteni după numărul de telefon",
+  "videoCallDeclined": "Cealaltă persoană a respins apelul video.",
+  "continueGoogle": "Continuă cu Google",
+  "continueApple": "Continuă cu Apple",
+  "linkGoogle": "Asociază contul Google",
+  "linkApple": "Asociază contul Apple",
+  "socialLinked": "Cont asociat.",
+  "socialExisting": "Autentifică-te mai întâi în contul existent, apoi asociază această metodă de conectare din Setări.",
+  "socialTaken": "Această metodă de autentificare este deja asociată unui cont.",
+  "socialProfileTaken": "Alege o altă poreclă sau un alt ID utilizator.",
+  "socialUnavailable": "Această metodă de autentificare nu este disponibilă momentan.",
+  "replyAction": "Răspunde",
+  "copyOriginalAndTranslation": "Copiază originalul și traducerea",
+  "exportTextOnly": "Doar text (.txt)",
+  "exportWithMedia": "Include media și fișiere (.html)",
+  "deleteForEveryone": "Șterge pentru toată lumea"
+}

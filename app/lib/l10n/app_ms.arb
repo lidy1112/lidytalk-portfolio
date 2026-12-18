@@ -1,0 +1,426 @@
+{
+  "@@locale": "ms",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Log Masuk",
+  "signupTitle": "Daftar",
+  "emailHint": "E-mel",
+  "passwordHint": "Kata Laluan",
+  "nameHint": "Nama Penuh",
+  "confirmPasswordHint": "Sahkan Kata Laluan",
+  "loginButton": "Log Masuk",
+  "signupButton": "Daftar",
+  "forgotPassword": "Lupa Kata Laluan?",
+  "noAccount": "Belum mempunyai akaun?",
+  "hasAccount": "Sudah mempunyai akaun?",
+  "verifyEmail": "Semak E-mel Anda",
+  "verifyPhone": "Sahkan Nombor Telefon",
+  "enterDetails": "Masukkan Butiran Anda",
+  "registrationComplete": "Pendaftaran Selesai",
+  "rememberEmail": "Ingat E-mel",
+  "enterEmailPrompt": "Sila masukkan alamat e-mel anda untuk menerima pautan pengesahan.",
+  "validEmailRequired": "Sila masukkan e-mel yang sah",
+  "sendVerificationEmail": "Hantar E-mel Pengesahan",
+  "emailVerificationSent": "Pautan pengesahan telah dihantar ke {email}. Sila semak peti masuk (dan folder spam) anda serta klik pautan tersebut.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Setelah anda mengklik pautan tersebut, tekan butang di bawah.",
+  "emailVerified": "Saya Telah Mengesahkan E-mel Saya",
+  "resendVerificationEmail": "Hantar Semula E-mel Pengesahan",
+  "enterPhonePrompt": "Sila masukkan nombor telefon anda untuk menerima kod pengesahan.",
+  "phoneNumber": "Nombor Telefon",
+  "sendVerificationCode": "Hantar Kod Pengesahan",
+  "enterCodeSentToPhone": "Masukkan kod yang dihantar ke telefon anda:",
+  "verificationCode": "Kod Pengesahan (OTP)",
+  "enter6DigitCode": "Sila masukkan kod 6 digit",
+  "enterYourDetails": "Akhir sekali, sila masukkan butiran anda.",
+  "nameOptional": "Nama (Pilihan)",
+  "nickname": "Nama Samaran",
+  "nicknameRequired": "Sila masukkan nama samaran",
+  "passwordRequired": "Sila masukkan kata laluan",
+  "passwordRequirements": "Kata laluan tidak memenuhi semua keperluan",
+  "confirmPasswordRequired": "Sila sahkan kata laluan anda",
+  "passwordsDoNotMatch": "Kata laluan tidak sepadan",
+  "register": "Daftar",
+  "atLeast8Chars": "Sekurang-kurangnya 8 aksara",
+  "containsLowercase": "Mengandungi huruf kecil",
+  "containsNumber": "Mengandungi nombor",
+  "registrationSuccessful": "Pendaftaran Berjaya!",
+  "goToLogin": "Pergi ke Log Masuk",
+  "delete": "Padam",
+  "cancel": "Batal",
+  "deleteConfirmation": "Adakah anda pasti mahu memadam item ini?",
+  "settingsTitle": "Tetapan",
+  "profileTitle": "Profil",
+  "friendsTitle": "Rakan",
+  "chatsTitle": "Sembang",
+  "notificationsTitle": "Pemberitahuan",
+  "themeTitle": "Tema",
+  "darkMode": "Mod Gelap",
+  "lightMode": "Mod Cerah",
+  "systemMode": "Mod Sistem",
+  "language": "Bahasa",
+  "logout": "Log Keluar",
+  "send": "Hantar",
+  "typing": "sedang menaip...",
+  "online": "Dalam Talian",
+  "offline": "Luar Talian",
+  "inviteFriends": "Jemput Rakan",
+  "searchHint": "Cari...",
+  "noMessages": "Belum ada mesej",
+  "noFriends": "Belum ada rakan",
+  "addFriend": "Tambah Rakan",
+  "removeFriend": "Buang Rakan",
+  "confirm": "Sahkan",
+  "deleteAccount": "Padam Akaun",
+  "edit": "Sunting",
+  "save": "Simpan",
+  "error": "Ralat",
+  "success": "Berjaya",
+  "loading": "Memuatkan...",
+  "retry": "Cuba Lagi",
+  "ok": "OK",
+  "logoutConfirmation": "Adakah anda pasti mahu log keluar?",
+  "deleteAccountConfirmation": "Adakah anda pasti mahu memadam akaun anda secara kekal? Tindakan ini tidak boleh dibuat asal.",
+  "done": "Selesai",
+  "selectFriends": "Pilih Rakan",
+  "noFriendsToInvite": "Tiada rakan tersedia untuk dijemput",
+  "noFriendsFoundForSearch": "Tiada rakan ditemui untuk carian anda.",
+  "currentParticipants": "Peserta Semasa",
+  "favoritesHeader": "Kegemaran",
+  "friendsHeader": "Rakan",
+  "videoCall": "Panggilan Video",
+  "startChat": "Mulakan Sembang",
+  "favorite": "Kegemaran",
+  "block": "Sekat",
+  "unblock": "Nyahsekat",
+  "deleteFriend": "Padam Rakan",
+  "deleteFriendConfirmation": "Adakah anda pasti mahu memadam {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Rakan berjaya dipadam.",
+  "failedToDeleteFriend": "Gagal memadam rakan.",
+  "failedToUpdateFavorite": "Gagal mengemas kini status kegemaran.",
+  "failedToUpdateBlock": "Gagal mengemas kini status sekatan.",
+  "addFriendImplementation": "Fungsi tambah rakan akan dilaksanakan di sini",
+  "noFriendsYet": "Belum ada rakan. Tambah rakan sekarang!",
+  "searchFriends": "Cari rakan...",
+  "contactsPermissionDenied": "Kebenaran kenalan ditolak.",
+  "failedToLoadFriends": "Gagal memuatkan rakan: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Pendaftaran gagal. Sila semak butiran dan cuba lagi.",
+  "loginFailed": "Log masuk gagal. Sila semak e-mel dan kata laluan anda.",
+  "emailNotVerified": "E-mel belum disahkan. Sila semak peti masuk anda dan sahkan e-mel anda.",
+  "invalidCredentials": "E-mel atau kata laluan tidak sah.",
+  "weakPassword": "Kata laluan terlalu lemah. Sila gunakan kata laluan yang lebih kukuh.",
+  "emailAlreadyInUse": "Alamat e-mel ini sudah digunakan oleh akaun lain.",
+  "userNotFound": "Pengguna tidak ditemui. Sila semak e-mel anda atau daftar.",
+  "networkError": "Ralat rangkaian. Sila semak sambungan anda dan cuba lagi.",
+  "authError": "Ralat berlaku semasa pengesahan: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Rakan berjaya dijemput!",
+  "failedToInviteFriends": "Gagal menjemput rakan.",
+  "passwordResetEmailSent": "E-mel tetapan semula kata laluan telah dihantar (jika akaun wujud).",
+  "passwordResetEmailFailed": "Gagal menghantar e-mel tetapan semula kata laluan.",
+  "accountDeletedLogoutFailed": "Akaun dipadam, tetapi log keluar gagal: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Gagal memadam akaun. Sila cuba lagi.",
+  "errorDeletingAccount": "Ralat memadam akaun: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Main Auto Mesej Audio",
+  "autoPlayAlways": "Sentiasa",
+  "autoPlayHeadphonesOnly": "Fon Kepala/Bluetooth Sahaja",
+  "autoPlayOff": "Mati",
+  "termsOfService": "Terma Perkhidmatan",
+  "couldNotLaunchUrl": "Tidak dapat membuka {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID Pengguna tidak ditemui. Tidak dapat memulakan sembang.",
+  "failedToCreateChatroom": "Gagal mencipta atau mendapatkan bilik sembang.",
+  "errorStartingChat": "Ralat memulakan sembang: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Gagal membuka tambah daripada kenalan: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Tidak Diketahui",
+  "yesterday": "Semalam",
+  "noChatsYet": "Belum ada sembang.",
+  "noMessagesYet": "Belum ada mesej",
+  "errorLoadingChats": "Ralat memuatkan sembang: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Gagal menyambung ke perkhidmatan sembang. Sila cuba lagi.",
+  "couldNotEstablishConnection": "Tidak dapat mewujudkan sambungan sembang.",
+  "emptyChat": "Sembang Kosong",
+  "groupChat": "Sembang Kumpulan",
+  "chatUser": "Pengguna Sembang",
+  "addFriendsFromContacts": "Tambah Rakan daripada Kenalan",
+  "selectAll": "Pilih Semua",
+  "deselectAll": "Nyahpilih Semua",
+  "contactHasNoPhoneNumber": "Kenalan tidak mempunyai nombor telefon.",
+  "permissionDeniedCannotLoadContacts": "Kebenaran ditolak. Tidak dapat memuatkan kenalan.",
+  "failedToLoadContacts": "Gagal memuatkan kenalan: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Tiada kenalan ditemui pada peranti anda.",
+  "loadingContacts": "Memuatkan kenalan...",
+  "noPhoneNumber": "Tiada nombor telefon",
+  "pleaseSelectContactsToAdd": "Sila pilih kenalan untuk ditambah.",
+  "selectedContactsNoValidPhones": "Kenalan yang dipilih tidak mempunyai nombor telefon yang sah.",
+  "authErrorPleaseLoginAgain": "Ralat pengesahan. Sila log masuk semula.",
+  "failedToAddFriends": "Gagal menambah rakan.",
+  "serverError": "Ralat pelayan: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Tiada kenalan dimuatkan untuk ditambah.",
+  "addAll": "Tambah Semua",
+  "addSelected": "Tambah Dipilih ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Akses kenalan diperlukan.",
+  "allowContactAccessMessage": "Membenarkan akses kenalan memudahkan anda mencari dan menambah rakan LidyTalk anda.",
+  "allowAccess": "Benarkan Akses",
+  "contactsPermissionPermanentlyDenied": "Kebenaran kenalan ditolak secara kekal. Sila benarkan akses secara manual dalam tetapan.",
+  "settings": "Tetapan",
+  "friendsAddedSuccessfully": "{count} rakan berjaya ditambah.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Keluar dari Bilik Sembang",
+  "leaveChatConfirmation": "Adakah anda pasti mahu keluar dari bilik sembang ini?",
+  "leaveChatWarning": "Anda tidak akan dapat menyertai semula melainkan dijemput lagi.",
+  "leaveButton": "Keluar",
+  "leavingChatroom": "Sedang keluar dari bilik sembang...",
+  "leftChatroomSuccess": "Berjaya keluar dari bilik sembang.",
+  "failedToLeaveChatroom": "Gagal keluar dari bilik sembang.",
+  "errorLeavingChatroom": "Ralat keluar dari bilik sembang: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Keluar Sembang",
+  "returningFromInviteScreen": "Kembali dari skrin jemputan.",
+  "myProfile": "Profil Saya",
+  "profileImageUpdatedSuccess": "Gambar profil berjaya dikemas kini.",
+  "failedToUploadProfileImage": "Gagal memuat naik gambar profil.",
+  "errorUploadingImage": "Ralat memuat naik gambar: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Nama samaran tidak boleh kosong.",
+  "nicknameUpdatedSuccess": "Nama samaran berjaya dikemas kini.",
+  "failedToUpdateNickname": "Gagal mengemas kini nama samaran.",
+  "errorUpdatingNickname": "Ralat mengemas kini nama samaran: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Mesej Status",
+  "statusMessageUpdatedSuccess": "Mesej status berjaya dikemas kini.",
+  "failedToUpdateStatusMessage": "Gagal mengemas kini mesej status.",
+  "errorUpdatingStatusMessage": "Ralat mengemas kini mesej status: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Tiada e-mel",
+  "noStatusMessage": "Tiada mesej status",
+  "addFriendByPhone": "Tambah Rakan melalui Telefon",
+  "enterPhoneNumberPrompt": "Sila masukkan nombor telefon.",
+  "phoneUserNotFound": "Pengguna tidak ditemui.",
+  "errorSearchingUser": "Ralat mencari pengguna: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} berjaya ditambah!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Gagal menambah rakan. Mereka mungkin sudah menjadi rakan anda.",
+  "errorAddingFriend": "Ralat menambah rakan: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Cari",
+  "inviteWithCount": "Jemput ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Tiada pemberitahuan.",
+  "clearAllNotifications": "Kosongkan Semua Pemberitahuan",
+  "clearAllNotificationsConfirmation": "Adakah anda pasti mahu memadam semua pemberitahuan? Tindakan ini tidak boleh dibuat asal.",
+  "allNotificationsDeleted": "Semua pemberitahuan telah dipadam.",
+  "errorDeletingNotifications": "Ralat memadam pemberitahuan: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Bilik Sembang",
+  "findFriendsFromContacts": "Cari rakan daripada kenalan anda",
+  "syncContactsDescription": "Segerakkan kenalan anda untuk mencari rakan yang sudah menggunakan LidyTalk.",
+  "accessContacts": "Akses Kenalan",
+  "userIdLabel": "ID Pengguna",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kenalan",
+  "searchByUserIdHint": "Cari mengikut ID Pengguna",
+  "searchUserIdMinChars": "Taip sekurang-kurangnya 2 aksara untuk mencari",
+  "noUsersFoundWithUserId": "Tiada pengguna ditemui dengan ID Pengguna ini",
+  "noUsersFoundGeneric": "Tiada pengguna ditemui",
+  "contactNotOnLidytalk": "{name} tiada di LidyTalk atau tidak dapat ditambah.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Cari rakan mengikut ID Pengguna",
+  "searchForFriendsByPhone": "Cari rakan mengikut Nombor Telefon",
+  "videoCallDeclined": "Pihak sebelah sana menolak panggilan video.",
+  "continueGoogle": "Teruskan dengan Google",
+  "continueApple": "Teruskan dengan Apple",
+  "linkGoogle": "Pautkan akaun Google",
+  "linkApple": "Pautkan akaun Apple",
+  "socialLinked": "Akaun dipautkan.",
+  "socialExisting": "Log masuk ke akaun sedia ada anda dahulu, kemudian pautkan kaedah log masuk ini dalam Tetapan.",
+  "socialTaken": "Kaedah log masuk ini sudah dipautkan ke akaun lain.",
+  "socialProfileTaken": "Pilih nama samaran atau ID pengguna lain.",
+  "socialUnavailable": "Kaedah log masuk ini tidak tersedia buat masa ini.",
+  "replyAction": "Balas",
+  "copyOriginalAndTranslation": "Salin teks asal dan terjemahan",
+  "exportTextOnly": "Teks sahaja (.txt)",
+  "exportWithMedia": "Sertakan media dan fail (.html)",
+  "deleteForEveryone": "Padam untuk semua orang"
+}

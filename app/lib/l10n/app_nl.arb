@@ -1,0 +1,426 @@
+{
+  "@@locale": "nl",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Inloggen",
+  "signupTitle": "Registreren",
+  "emailHint": "E-mailadres",
+  "passwordHint": "Wachtwoord",
+  "nameHint": "Volledige naam",
+  "confirmPasswordHint": "Wachtwoord bevestigen",
+  "loginButton": "Inloggen",
+  "signupButton": "Registreren",
+  "forgotPassword": "Wachtwoord vergeten?",
+  "noAccount": "Heb je nog geen account?",
+  "hasAccount": "Heb je al een account?",
+  "verifyEmail": "Controleer je e-mail",
+  "verifyPhone": "Telefoonnummer verifiëren",
+  "enterDetails": "Vul je gegevens in",
+  "registrationComplete": "Registratie voltooid",
+  "rememberEmail": "E-mailadres onthouden",
+  "enterEmailPrompt": "Voer je e-mailadres in om een verificatielink te ontvangen.",
+  "validEmailRequired": "Voer een geldig e-mailadres in",
+  "sendVerificationEmail": "Verificatie-e-mail verzenden",
+  "emailVerificationSent": "Er is een verificatielink verzonden naar {email}. Controleer je inbox (en spammap) en klik op de link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Druk op de onderstaande knop nadat je op de link hebt geklikt.",
+  "emailVerified": "Ik heb mijn e-mail geverifieerd",
+  "resendVerificationEmail": "Verificatie-e-mail opnieuw verzenden",
+  "enterPhonePrompt": "Voer je telefoonnummer in om een verificatiecode te ontvangen.",
+  "phoneNumber": "Telefoonnummer",
+  "sendVerificationCode": "Verificatiecode verzenden",
+  "enterCodeSentToPhone": "Voer de code in die naar je telefoon is verzonden:",
+  "verificationCode": "Verificatiecode (OTP)",
+  "enter6DigitCode": "Voer de 6-cijferige code in",
+  "enterYourDetails": "Vul ten slotte je gegevens in.",
+  "nameOptional": "Naam (optioneel)",
+  "nickname": "Bijnaam",
+  "nicknameRequired": "Voer een bijnaam in",
+  "passwordRequired": "Voer een wachtwoord in",
+  "passwordRequirements": "Wachtwoord voldoet niet aan alle vereisten",
+  "confirmPasswordRequired": "Bevestig je wachtwoord",
+  "passwordsDoNotMatch": "Wachtwoorden komen niet overeen",
+  "register": "Registreren",
+  "atLeast8Chars": "Minimaal 8 tekens",
+  "containsLowercase": "Bevat een kleine letter",
+  "containsNumber": "Bevat een cijfer",
+  "registrationSuccessful": "Registratie geslaagd!",
+  "goToLogin": "Ga naar inloggen",
+  "delete": "Verwijderen",
+  "cancel": "Annuleren",
+  "deleteConfirmation": "Weet je zeker dat je dit item wilt verwijderen?",
+  "settingsTitle": "Instellingen",
+  "profileTitle": "Profiel",
+  "friendsTitle": "Vrienden",
+  "chatsTitle": "Chats",
+  "notificationsTitle": "Meldingen",
+  "themeTitle": "Thema",
+  "darkMode": "Donkere modus",
+  "lightMode": "Lichte modus",
+  "systemMode": "Systeemstandaard",
+  "language": "Taal",
+  "logout": "Uitloggen",
+  "send": "Verzenden",
+  "typing": "aan het typen...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Vrienden uitnodigen",
+  "searchHint": "Zoeken...",
+  "noMessages": "Nog geen berichten",
+  "noFriends": "Nog geen vrienden",
+  "addFriend": "Vriend toevoegen",
+  "removeFriend": "Vriend verwijderen",
+  "confirm": "Bevestigen",
+  "deleteAccount": "Account verwijderen",
+  "edit": "Bewerken",
+  "save": "Opslaan",
+  "error": "Fout",
+  "success": "Gelukt",
+  "loading": "Laden...",
+  "retry": "Opnieuw proberen",
+  "ok": "OK",
+  "logoutConfirmation": "Weet je zeker dat je wilt uitloggen?",
+  "deleteAccountConfirmation": "Weet je zeker dat je je account permanent wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
+  "done": "Klaar",
+  "selectFriends": "Vrienden selecteren",
+  "noFriendsToInvite": "Geen vrienden beschikbaar om uit te nodigen",
+  "noFriendsFoundForSearch": "Geen vrienden gevonden voor je zoekopdracht.",
+  "currentParticipants": "Huidige deelnemers",
+  "favoritesHeader": "Favorieten",
+  "friendsHeader": "Vrienden",
+  "videoCall": "Videogesprek",
+  "startChat": "Chat starten",
+  "favorite": "Favoriet",
+  "block": "Blokkeren",
+  "unblock": "Deblokkeren",
+  "deleteFriend": "Vriend verwijderen",
+  "deleteFriendConfirmation": "Weet je zeker dat je {name} wilt verwijderen?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Vriend succesvol verwijderd.",
+  "failedToDeleteFriend": "Vriend verwijderen mislukt.",
+  "failedToUpdateFavorite": "Favorietstatus bijwerken mislukt.",
+  "failedToUpdateBlock": "Blokkeerstatus bijwerken mislukt.",
+  "addFriendImplementation": "Functionaliteit voor vriend toevoegen wordt hier geïmplementeerd",
+  "noFriendsYet": "Nog geen vrienden. Voeg er een paar toe!",
+  "searchFriends": "Vrienden zoeken...",
+  "contactsPermissionDenied": "Toegang tot contacten geweigerd.",
+  "failedToLoadFriends": "Vrienden laden mislukt: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registratie mislukt. Controleer je gegevens en probeer het opnieuw.",
+  "loginFailed": "Inloggen mislukt. Controleer je e-mailadres en wachtwoord.",
+  "emailNotVerified": "E-mailadres niet geverifieerd. Controleer je inbox en verifieer je e-mailadres.",
+  "invalidCredentials": "Ongeldig e-mailadres of wachtwoord.",
+  "weakPassword": "Wachtwoord is te zwak. Gebruik een sterker wachtwoord.",
+  "emailAlreadyInUse": "Dit e-mailadres wordt al gebruikt door een ander account.",
+  "userNotFound": "Gebruiker niet gevonden. Controleer je e-mailadres of registreer je.",
+  "networkError": "Netwerkfout. Controleer je verbinding en probeer het opnieuw.",
+  "authError": "Er is een fout opgetreden tijdens de authenticatie: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Vrienden succesvol uitgenodigd!",
+  "failedToInviteFriends": "Vrienden uitnodigen mislukt.",
+  "passwordResetEmailSent": "E-mail voor wachtwoordherstel verzonden (als het account bestaat).",
+  "passwordResetEmailFailed": "E-mail voor wachtwoordherstel verzenden mislukt.",
+  "accountDeletedLogoutFailed": "Account verwijderd, maar uitloggen mislukt: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Account verwijderen mislukt. Probeer het opnieuw.",
+  "errorDeletingAccount": "Fout bij het verwijderen van account: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Audioberichten automatisch afspelen",
+  "autoPlayAlways": "Altijd",
+  "autoPlayHeadphonesOnly": "Alleen koptelefoon/Bluetooth",
+  "autoPlayOff": "Uit",
+  "termsOfService": "Servicevoorwaarden",
+  "couldNotLaunchUrl": "Kan {url} niet openen",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Gebruikers-ID niet gevonden. Kan chat niet starten.",
+  "failedToCreateChatroom": "Kan chatroom niet maken of ophalen.",
+  "errorStartingChat": "Fout bij starten van chat: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Toevoegen uit contacten openen mislukt: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Onbekend",
+  "yesterday": "Gisteren",
+  "noChatsYet": "Nog geen chats.",
+  "noMessagesYet": "Nog geen berichten",
+  "errorLoadingChats": "Fout bij laden van chats: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Verbinding met chatservice mislukt. Probeer het opnieuw.",
+  "couldNotEstablishConnection": "Kan geen chatverbinding tot stand brengen.",
+  "emptyChat": "Lege chat",
+  "groupChat": "Groepschat",
+  "chatUser": "Chatgebruiker",
+  "addFriendsFromContacts": "Vrienden toevoegen uit contacten",
+  "selectAll": "Alles selecteren",
+  "deselectAll": "Alles deselecteren",
+  "contactHasNoPhoneNumber": "Contact heeft geen telefoonnummer.",
+  "permissionDeniedCannotLoadContacts": "Toegang geweigerd. Kan contacten niet laden.",
+  "failedToLoadContacts": "Contacten laden mislukt: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Geen contacten gevonden op je apparaat.",
+  "loadingContacts": "Contacten laden...",
+  "noPhoneNumber": "Geen telefoonnummer",
+  "pleaseSelectContactsToAdd": "Selecteer contacten om toe te voegen.",
+  "selectedContactsNoValidPhones": "Geselecteerde contacten hebben geen geldige telefoonnummers.",
+  "authErrorPleaseLoginAgain": "Authenticatiefout. Log opnieuw in.",
+  "failedToAddFriends": "Vrienden toevoegen mislukt.",
+  "serverError": "Serverfout: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Geen contacten geladen om toe te voegen.",
+  "addAll": "Alles toevoegen",
+  "addSelected": "Geselecteerde toevoegen ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Toegang tot contacten vereist.",
+  "allowContactAccessMessage": "Door toegang tot contacten toe te staan kun je gemakkelijk je LidyTalk-vrienden vinden en toevoegen.",
+  "allowAccess": "Toegang toestaan",
+  "contactsPermissionPermanentlyDenied": "Toegang tot contacten permanent geweigerd. Sta toegang handmatig toe in de instellingen.",
+  "settings": "Instellingen",
+  "friendsAddedSuccessfully": "{count} vrienden succesvol toegevoegd.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Chatroom verlaten",
+  "leaveChatConfirmation": "Weet je zeker dat je deze chatroom wilt verlaten?",
+  "leaveChatWarning": "Je kunt niet opnieuw deelnemen tenzij je weer wordt uitgenodigd.",
+  "leaveButton": "Verlaten",
+  "leavingChatroom": "Chatroom verlaten...",
+  "leftChatroomSuccess": "Chatroom succesvol verlaten.",
+  "failedToLeaveChatroom": "Chatroom verlaten mislukt.",
+  "errorLeavingChatroom": "Fout bij verlaten van chatroom: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Chat verlaten",
+  "returningFromInviteScreen": "Terugkeren van uitnodigingsscherm.",
+  "myProfile": "Mijn profiel",
+  "profileImageUpdatedSuccess": "Profielfoto succesvol bijgewerkt.",
+  "failedToUploadProfileImage": "Profielfoto uploaden mislukt.",
+  "errorUploadingImage": "Fout bij uploaden van afbeelding: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Bijnaam mag niet leeg zijn.",
+  "nicknameUpdatedSuccess": "Bijnaam succesvol bijgewerkt.",
+  "failedToUpdateNickname": "Bijnaam bijwerken mislukt.",
+  "errorUpdatingNickname": "Fout bij bijwerken van bijnaam: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Statusbericht",
+  "statusMessageUpdatedSuccess": "Statusbericht succesvol bijgewerkt.",
+  "failedToUpdateStatusMessage": "Statusbericht bijwerken mislukt.",
+  "errorUpdatingStatusMessage": "Fout bij bijwerken van statusbericht: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Geen e-mailadres",
+  "noStatusMessage": "Geen statusbericht",
+  "addFriendByPhone": "Vriend toevoegen via telefoon",
+  "enterPhoneNumberPrompt": "Voer een telefoonnummer in.",
+  "phoneUserNotFound": "Gebruiker niet gevonden.",
+  "errorSearchingUser": "Fout bij zoeken naar gebruiker: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} succesvol toegevoegd!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Vriend toevoegen mislukt. Mogelijk is diegene al je vriend.",
+  "errorAddingFriend": "Fout bij toevoegen van vriend: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Zoeken",
+  "inviteWithCount": "Uitnodigen ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Geen meldingen.",
+  "clearAllNotifications": "Alle meldingen wissen",
+  "clearAllNotificationsConfirmation": "Weet je zeker dat je alle meldingen wilt verwijderen? Dit kan niet ongedaan worden gemaakt.",
+  "allNotificationsDeleted": "Alle meldingen zijn verwijderd.",
+  "errorDeletingNotifications": "Fout bij verwijderen van meldingen: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chatroom",
+  "findFriendsFromContacts": "Vind vrienden uit je contacten",
+  "syncContactsDescription": "Synchroniseer je contacten om vrienden te vinden die LidyTalk al gebruiken.",
+  "accessContacts": "Contacten openen",
+  "userIdLabel": "Gebruikers-ID",
+  "phoneLabel": "Telefoon",
+  "contactsLabel": "Contacten",
+  "searchByUserIdHint": "Zoeken op gebruikers-ID",
+  "searchUserIdMinChars": "Typ minimaal 2 tekens om te zoeken",
+  "noUsersFoundWithUserId": "Geen gebruikers gevonden met dit gebruikers-ID",
+  "noUsersFoundGeneric": "Geen gebruikers gevonden",
+  "contactNotOnLidytalk": "{name} gebruikt geen LidyTalk of kon niet worden toegevoegd.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Zoek vrienden op gebruikers-ID",
+  "searchForFriendsByPhone": "Zoek vrienden op telefoonnummer",
+  "videoCallDeclined": "De andere partij heeft het videogesprek geweigerd.",
+  "continueGoogle": "Doorgaan met Google",
+  "continueApple": "Doorgaan met Apple",
+  "linkGoogle": "Google-account koppelen",
+  "linkApple": "Apple-account koppelen",
+  "socialLinked": "Account gekoppeld.",
+  "socialExisting": "Log eerst in op je bestaande account en koppel deze inlogmethode daarna in Instellingen.",
+  "socialTaken": "Deze inlogmethode is al gekoppeld aan een account.",
+  "socialProfileTaken": "Kies een andere bijnaam of gebruikers-ID.",
+  "socialUnavailable": "Deze inlogmethode is momenteel niet beschikbaar.",
+  "replyAction": "Beantwoorden",
+  "copyOriginalAndTranslation": "Origineel en vertaling kopiëren",
+  "exportTextOnly": "Alleen tekst (.txt)",
+  "exportWithMedia": "Inclusief media en bestanden (.html)",
+  "deleteForEveryone": "Verwijderen voor iedereen"
+}

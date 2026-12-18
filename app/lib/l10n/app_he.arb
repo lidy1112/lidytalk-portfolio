@@ -1,0 +1,426 @@
+{
+  "@@locale": "he",
+  "appTitle": "LidyTalk",
+  "loginTitle": "התחברות",
+  "signupTitle": "הרשמה",
+  "emailHint": "אימייל",
+  "passwordHint": "סיסמה",
+  "nameHint": "שם מלא",
+  "confirmPasswordHint": "אימות סיסמה",
+  "loginButton": "התחברות",
+  "signupButton": "הרשמה",
+  "forgotPassword": "שכחת סיסמה?",
+  "noAccount": "אין לך חשבון?",
+  "hasAccount": "כבר יש לך חשבון?",
+  "verifyEmail": "בדוק את האימייל שלך",
+  "verifyPhone": "אימות מספר טלפון",
+  "enterDetails": "הזן את הפרטים שלך",
+  "registrationComplete": "ההרשמה הושלמה",
+  "rememberEmail": "זכור אימייל",
+  "enterEmailPrompt": "אנא הזן את כתובת האימייל שלך כדי לקבל קישור אימות.",
+  "validEmailRequired": "אנא הזן כתובת אימייל תקינה",
+  "sendVerificationEmail": "שלח אימייל אימות",
+  "emailVerificationSent": "קישור אימות נשלח אל {email}. אנא בדוק את תיבת הדואר הנכנס (וגם את תיקיית הספאם) ולחץ על הקישור.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "לאחר שלחצת על הקישור, לחץ על הכפתור למטה.",
+  "emailVerified": "אימתתי את האימייל שלי",
+  "resendVerificationEmail": "שלח שוב אימייל אימות",
+  "enterPhonePrompt": "אנא הזן את מספר הטלפון שלך כדי לקבל קוד אימות.",
+  "phoneNumber": "מספר טלפון",
+  "sendVerificationCode": "שלח קוד אימות",
+  "enterCodeSentToPhone": "הזן את הקוד שנשלח לטלפון שלך:",
+  "verificationCode": "קוד אימות (OTP)",
+  "enter6DigitCode": "אנא הזן את הקוד בן 6 הספרות",
+  "enterYourDetails": "לסיום, אנא הזן את הפרטים שלך.",
+  "nameOptional": "שם (אופציונלי)",
+  "nickname": "כינוי",
+  "nicknameRequired": "אנא הזן כינוי",
+  "passwordRequired": "אנא הזן סיסמה",
+  "passwordRequirements": "הסיסמה אינה עומדת בכל הדרישות",
+  "confirmPasswordRequired": "אנא אמת את הסיסמה שלך",
+  "passwordsDoNotMatch": "הסיסמאות אינן תואמות",
+  "register": "הרשמה",
+  "atLeast8Chars": "לפחות 8 תווים",
+  "containsLowercase": "מכילה אות קטנה באנגלית",
+  "containsNumber": "מכילה ספרה",
+  "registrationSuccessful": "ההרשמה הצליחה!",
+  "goToLogin": "עבור להתחברות",
+  "delete": "מחק",
+  "cancel": "ביטול",
+  "deleteConfirmation": "האם אתה בטוח שברצונך למחוק פריט זה?",
+  "settingsTitle": "הגדרות",
+  "profileTitle": "פרופיל",
+  "friendsTitle": "חברים",
+  "chatsTitle": "צ'אטים",
+  "notificationsTitle": "התראות",
+  "themeTitle": "ערכת נושא",
+  "darkMode": "מצב כהה",
+  "lightMode": "מצב בהיר",
+  "systemMode": "מצב מערכת",
+  "language": "שפה",
+  "logout": "התנתקות",
+  "send": "שלח",
+  "typing": "מקליד/ה...",
+  "online": "מחובר",
+  "offline": "לא מחובר",
+  "inviteFriends": "הזמן חברים",
+  "searchHint": "חיפוש...",
+  "noMessages": "אין הודעות עדיין",
+  "noFriends": "אין חברים עדיין",
+  "addFriend": "הוסף חבר",
+  "removeFriend": "הסר חבר",
+  "confirm": "אישור",
+  "deleteAccount": "מחיקת חשבון",
+  "edit": "עריכה",
+  "save": "שמירה",
+  "error": "שגיאה",
+  "success": "הצלחה",
+  "loading": "טוען...",
+  "retry": "נסה שוב",
+  "ok": "אישור",
+  "logoutConfirmation": "האם אתה בטוח שברצונך להתנתק?",
+  "deleteAccountConfirmation": "האם אתה בטוח שברצונך למחוק את חשבונך לצמיתות? פעולה זו אינה ניתנת לביטול.",
+  "done": "סיום",
+  "selectFriends": "בחר חברים",
+  "noFriendsToInvite": "אין חברים זמינים להזמנה",
+  "noFriendsFoundForSearch": "לא נמצאו חברים עבור החיפוש שלך.",
+  "currentParticipants": "משתתפים נוכחיים",
+  "favoritesHeader": "מועדפים",
+  "friendsHeader": "חברים",
+  "videoCall": "שיחת וידאו",
+  "startChat": "התחל צ'אט",
+  "favorite": "מועדף",
+  "block": "חסום",
+  "unblock": "בטל חסימה",
+  "deleteFriend": "מחק חבר",
+  "deleteFriendConfirmation": "האם אתה בטוח שברצונך למחוק את {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "החבר נמחק בהצלחה.",
+  "failedToDeleteFriend": "מחיקת החבר נכשלה.",
+  "failedToUpdateFavorite": "עדכון סטטוס המועדף נכשל.",
+  "failedToUpdateBlock": "עדכון סטטוס החסימה נכשל.",
+  "addFriendImplementation": "פונקציונליות הוספת חבר תוטמע כאן",
+  "noFriendsYet": "אין חברים עדיין. הוסף כמה!",
+  "searchFriends": "חפש חברים...",
+  "contactsPermissionDenied": "ההרשאה לאנשי קשר נדחתה.",
+  "failedToLoadFriends": "טעינת החברים נכשלה: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "ההרשמה נכשלה. אנא בדוק את הפרטים ונסה שוב.",
+  "loginFailed": "ההתחברות נכשלה. אנא בדוק את האימייל והסיסמה שלך.",
+  "emailNotVerified": "האימייל לא אומת. אנא בדוק את תיבת הדואר הנכנס ואמת את האימייל שלך.",
+  "invalidCredentials": "אימייל או סיסמה שגויים.",
+  "weakPassword": "הסיסמה חלשה מדי. אנא השתמש בסיסמה חזקה יותר.",
+  "emailAlreadyInUse": "כתובת האימייל כבר נמצאת בשימוש בחשבון אחר.",
+  "userNotFound": "המשתמש לא נמצא. אנא בדוק את האימייל שלך או הירשם.",
+  "networkError": "שגיאת רשת. אנא בדוק את החיבור שלך ונסה שוב.",
+  "authError": "אירעה שגיאה במהלך האימות: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "החברים הוזמנו בהצלחה!",
+  "failedToInviteFriends": "הזמנת החברים נכשלה.",
+  "passwordResetEmailSent": "אימייל לאיפוס סיסמה נשלח (אם החשבון קיים).",
+  "passwordResetEmailFailed": "שליחת האימייל לאיפוס סיסמה נכשלה.",
+  "accountDeletedLogoutFailed": "החשבון נמחק, אך ההתנתקות נכשלה: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "מחיקת החשבון נכשלה. אנא נסה שוב.",
+  "errorDeletingAccount": "שגיאה במחיקת החשבון: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "הפעלה אוטומטית של הודעות קוליות",
+  "autoPlayAlways": "תמיד",
+  "autoPlayHeadphonesOnly": "אוזניות/Bluetooth בלבד",
+  "autoPlayOff": "כבוי",
+  "termsOfService": "תנאי שימוש",
+  "couldNotLaunchUrl": "לא ניתן לפתוח את {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "מזהה המשתמש לא נמצא. לא ניתן להתחיל צ'אט.",
+  "failedToCreateChatroom": "יצירת או קבלת חדר הצ'אט נכשלה.",
+  "errorStartingChat": "שגיאה בהתחלת הצ'אט: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "פתיחת ההוספה מאנשי קשר נכשלה: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "לא ידוע",
+  "yesterday": "אתמול",
+  "noChatsYet": "אין צ'אטים עדיין.",
+  "noMessagesYet": "אין הודעות עדיין",
+  "errorLoadingChats": "שגיאה בטעינת הצ'אטים: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "החיבור לשירות הצ'אט נכשל. אנא נסה שוב.",
+  "couldNotEstablishConnection": "לא ניתן ליצור חיבור לצ'אט.",
+  "emptyChat": "צ'אט ריק",
+  "groupChat": "צ'אט קבוצתי",
+  "chatUser": "משתמש צ'אט",
+  "addFriendsFromContacts": "הוסף חברים מאנשי הקשר",
+  "selectAll": "בחר הכול",
+  "deselectAll": "בטל בחירת הכול",
+  "contactHasNoPhoneNumber": "לאיש הקשר אין מספר טלפון.",
+  "permissionDeniedCannotLoadContacts": "ההרשאה נדחתה. לא ניתן לטעון אנשי קשר.",
+  "failedToLoadContacts": "טעינת אנשי הקשר נכשלה: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "לא נמצאו אנשי קשר במכשיר שלך.",
+  "loadingContacts": "טוען אנשי קשר...",
+  "noPhoneNumber": "אין מספר טלפון",
+  "pleaseSelectContactsToAdd": "אנא בחר אנשי קשר להוספה.",
+  "selectedContactsNoValidPhones": "לאנשי הקשר שנבחרו אין מספרי טלפון תקינים.",
+  "authErrorPleaseLoginAgain": "שגיאת אימות. אנא התחבר מחדש.",
+  "failedToAddFriends": "הוספת החברים נכשלה.",
+  "serverError": "שגיאת שרת: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "אין אנשי קשר טעונים להוספה.",
+  "addAll": "הוסף הכול",
+  "addSelected": "הוסף נבחרים ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "נדרשת גישה לאנשי קשר.",
+  "allowContactAccessMessage": "מתן גישה לאנשי קשר מקל על מציאה והוספה של חבריך ב-LidyTalk.",
+  "allowAccess": "אפשר גישה",
+  "contactsPermissionPermanentlyDenied": "ההרשאה לאנשי קשר נדחתה לצמיתות. אנא אפשר גישה ידנית בהגדרות.",
+  "settings": "הגדרות",
+  "friendsAddedSuccessfully": "{count} חברים נוספו בהצלחה.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "עזיבת חדר הצ'אט",
+  "leaveChatConfirmation": "האם אתה בטוח שברצונך לעזוב את חדר הצ'אט הזה?",
+  "leaveChatWarning": "לא תוכל להצטרף מחדש אלא אם תוזמן שוב.",
+  "leaveButton": "עזוב",
+  "leavingChatroom": "עוזב את חדר הצ'אט...",
+  "leftChatroomSuccess": "עזבת את חדר הצ'אט בהצלחה.",
+  "failedToLeaveChatroom": "עזיבת חדר הצ'אט נכשלה.",
+  "errorLeavingChatroom": "שגיאה בעזיבת חדר הצ'אט: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "עזוב צ'אט",
+  "returningFromInviteScreen": "חוזר ממסך ההזמנה.",
+  "myProfile": "הפרופיל שלי",
+  "profileImageUpdatedSuccess": "תמונת הפרופיל עודכנה בהצלחה.",
+  "failedToUploadProfileImage": "העלאת תמונת הפרופיל נכשלה.",
+  "errorUploadingImage": "שגיאה בהעלאת התמונה: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "הכינוי לא יכול להיות ריק.",
+  "nicknameUpdatedSuccess": "הכינוי עודכן בהצלחה.",
+  "failedToUpdateNickname": "עדכון הכינוי נכשל.",
+  "errorUpdatingNickname": "שגיאה בעדכון הכינוי: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "הודעת סטטוס",
+  "statusMessageUpdatedSuccess": "הודעת הסטטוס עודכנה בהצלחה.",
+  "failedToUpdateStatusMessage": "עדכון הודעת הסטטוס נכשל.",
+  "errorUpdatingStatusMessage": "שגיאה בעדכון הודעת הסטטוס: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "אין אימייל",
+  "noStatusMessage": "אין הודעת סטטוס",
+  "addFriendByPhone": "הוסף חבר לפי טלפון",
+  "enterPhoneNumberPrompt": "אנא הזן מספר טלפון.",
+  "phoneUserNotFound": "המשתמש לא נמצא.",
+  "errorSearchingUser": "שגיאה בחיפוש המשתמש: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} נוסף בהצלחה!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "הוספת החבר נכשלה. ייתכן שאתם כבר חברים.",
+  "errorAddingFriend": "שגיאה בהוספת חבר: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "חיפוש",
+  "inviteWithCount": "הזמן ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "אין התראות.",
+  "clearAllNotifications": "נקה את כל ההתראות",
+  "clearAllNotificationsConfirmation": "האם אתה בטוח שברצונך למחוק את כל ההתראות? פעולה זו אינה ניתנת לביטול.",
+  "allNotificationsDeleted": "כל ההתראות נמחקו.",
+  "errorDeletingNotifications": "שגיאה במחיקת ההתראות: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "חדר צ'אט",
+  "findFriendsFromContacts": "מצא חברים מאנשי הקשר שלך",
+  "syncContactsDescription": "סנכרן את אנשי הקשר שלך כדי למצוא חברים שכבר משתמשים ב-LidyTalk.",
+  "accessContacts": "גישה לאנשי קשר",
+  "userIdLabel": "מזהה משתמש",
+  "phoneLabel": "טלפון",
+  "contactsLabel": "אנשי קשר",
+  "searchByUserIdHint": "חיפוש לפי מזהה משתמש",
+  "searchUserIdMinChars": "הקלד לפחות 2 תווים לחיפוש",
+  "noUsersFoundWithUserId": "לא נמצאו משתמשים עם מזהה משתמש זה",
+  "noUsersFoundGeneric": "לא נמצאו משתמשים",
+  "contactNotOnLidytalk": "{name} אינו ב-LidyTalk או שלא ניתן היה להוסיפו.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "חפש חברים לפי מזהה משתמש",
+  "searchForFriendsByPhone": "חפש חברים לפי מספר טלפון",
+  "videoCallDeclined": "הצד השני דחה את שיחת הווידאו.",
+  "continueGoogle": "המשך עם Google",
+  "continueApple": "המשך עם Apple",
+  "linkGoogle": "קשר חשבון Google",
+  "linkApple": "קשר חשבון Apple",
+  "socialLinked": "החשבון קושר.",
+  "socialExisting": "התחבר קודם לחשבון הקיים שלך, ולאחר מכן קשר את שיטת ההתחברות הזו בהגדרות.",
+  "socialTaken": "שיטת התחברות זו כבר מקושרת לחשבון.",
+  "socialProfileTaken": "בחר כינוי אחר או מזהה משתמש אחר.",
+  "socialUnavailable": "שיטת התחברות זו אינה זמינה כרגע.",
+  "replyAction": "השב",
+  "copyOriginalAndTranslation": "העתק מקור ותרגום",
+  "exportTextOnly": "טקסט בלבד (.txt)",
+  "exportWithMedia": "כלול מדיה וקבצים (.html)",
+  "deleteForEveryone": "מחק עבור כולם"
+}

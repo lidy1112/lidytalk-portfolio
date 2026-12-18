@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /api
+Disallow: /api/
+Disallow: /uploads/
+Disallow: /safety/
+Disallow: /admin
+
+User-agent: Google-adstxt
+Allow: /app-ads.txt
+
+Sitemap: https://lidytalk.com/sitemap.xml

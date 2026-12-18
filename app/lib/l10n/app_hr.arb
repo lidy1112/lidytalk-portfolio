@@ -1,0 +1,426 @@
+{
+  "@@locale": "hr",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Prijava",
+  "signupTitle": "Registracija",
+  "emailHint": "E-pošta",
+  "passwordHint": "Lozinka",
+  "nameHint": "Puno ime",
+  "confirmPasswordHint": "Potvrdi lozinku",
+  "loginButton": "Prijavi se",
+  "signupButton": "Registriraj se",
+  "forgotPassword": "Zaboravljena lozinka?",
+  "noAccount": "Nemate račun?",
+  "hasAccount": "Već imate račun?",
+  "verifyEmail": "Provjerite svoju e-poštu",
+  "verifyPhone": "Potvrdite telefonski broj",
+  "enterDetails": "Unesite svoje podatke",
+  "registrationComplete": "Registracija dovršena",
+  "rememberEmail": "Zapamti e-poštu",
+  "enterEmailPrompt": "Unesite svoju adresu e-pošte kako biste primili poveznicu za potvrdu.",
+  "validEmailRequired": "Unesite valjanu adresu e-pošte",
+  "sendVerificationEmail": "Pošalji e-poruku za potvrdu",
+  "emailVerificationSent": "Poveznica za potvrdu poslana je na {email}. Provjerite pristiglu poštu (i mapu neželjene pošte) te kliknite na poveznicu.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Nakon što kliknete na poveznicu, pritisnite gumb ispod.",
+  "emailVerified": "Potvrdio/la sam svoju e-poštu",
+  "resendVerificationEmail": "Ponovno pošalji e-poruku za potvrdu",
+  "enterPhonePrompt": "Unesite svoj telefonski broj kako biste primili kontrolni kôd.",
+  "phoneNumber": "Telefonski broj",
+  "sendVerificationCode": "Pošalji kontrolni kôd",
+  "enterCodeSentToPhone": "Unesite kôd poslan na vaš telefon:",
+  "verificationCode": "Kontrolni kôd (OTP)",
+  "enter6DigitCode": "Unesite 6-znamenkasti kôd",
+  "enterYourDetails": "Na kraju unesite svoje podatke.",
+  "nameOptional": "Ime (neobavezno)",
+  "nickname": "Nadimak",
+  "nicknameRequired": "Unesite nadimak",
+  "passwordRequired": "Unesite lozinku",
+  "passwordRequirements": "Lozinka ne ispunjava sve zahtjeve",
+  "confirmPasswordRequired": "Potvrdite svoju lozinku",
+  "passwordsDoNotMatch": "Lozinke se ne podudaraju",
+  "register": "Registriraj se",
+  "atLeast8Chars": "Najmanje 8 znakova",
+  "containsLowercase": "Sadrži malo slovo",
+  "containsNumber": "Sadrži broj",
+  "registrationSuccessful": "Registracija uspješna!",
+  "goToLogin": "Idi na prijavu",
+  "delete": "Izbriši",
+  "cancel": "Odustani",
+  "deleteConfirmation": "Jeste li sigurni da želite izbrisati ovu stavku?",
+  "settingsTitle": "Postavke",
+  "profileTitle": "Profil",
+  "friendsTitle": "Prijatelji",
+  "chatsTitle": "Razgovori",
+  "notificationsTitle": "Obavijesti",
+  "themeTitle": "Tema",
+  "darkMode": "Tamni način",
+  "lightMode": "Svijetli način",
+  "systemMode": "Način sustava",
+  "language": "Jezik",
+  "logout": "Odjava",
+  "send": "Pošalji",
+  "typing": "piše...",
+  "online": "Na mreži",
+  "offline": "Izvan mreže",
+  "inviteFriends": "Pozovi prijatelje",
+  "searchHint": "Pretraži...",
+  "noMessages": "Još nema poruka",
+  "noFriends": "Još nema prijatelja",
+  "addFriend": "Dodaj prijatelja",
+  "removeFriend": "Ukloni prijatelja",
+  "confirm": "Potvrdi",
+  "deleteAccount": "Izbriši račun",
+  "edit": "Uredi",
+  "save": "Spremi",
+  "error": "Pogreška",
+  "success": "Uspjeh",
+  "loading": "Učitavanje...",
+  "retry": "Pokušaj ponovno",
+  "ok": "U redu",
+  "logoutConfirmation": "Jeste li sigurni da se želite odjaviti?",
+  "deleteAccountConfirmation": "Jeste li sigurni da želite trajno izbrisati svoj račun? Ova se radnja ne može poništiti.",
+  "done": "Gotovo",
+  "selectFriends": "Odaberi prijatelje",
+  "noFriendsToInvite": "Nema dostupnih prijatelja za pozivanje",
+  "noFriendsFoundForSearch": "Nije pronađen nijedan prijatelj za vašu pretragu.",
+  "currentParticipants": "Trenutni sudionici",
+  "favoritesHeader": "Favoriti",
+  "friendsHeader": "Prijatelji",
+  "videoCall": "Videopoziv",
+  "startChat": "Započni razgovor",
+  "favorite": "Favorit",
+  "block": "Blokiraj",
+  "unblock": "Odblokiraj",
+  "deleteFriend": "Izbriši prijatelja",
+  "deleteFriendConfirmation": "Jeste li sigurni da želite izbrisati prijatelja {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Prijatelj je uspješno izbrisan.",
+  "failedToDeleteFriend": "Brisanje prijatelja nije uspjelo.",
+  "failedToUpdateFavorite": "Ažuriranje statusa favorita nije uspjelo.",
+  "failedToUpdateBlock": "Ažuriranje statusa blokiranja nije uspjelo.",
+  "addFriendImplementation": "Ovdje će biti implementirana mogućnost dodavanja prijatelja",
+  "noFriendsYet": "Još nema prijatelja. Dodajte nekoga!",
+  "searchFriends": "Pretraži prijatelje...",
+  "contactsPermissionDenied": "Dopuštenje za kontakte je odbijeno.",
+  "failedToLoadFriends": "Učitavanje prijatelja nije uspjelo: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registracija nije uspjela. Provjerite podatke i pokušajte ponovno.",
+  "loginFailed": "Prijava nije uspjela. Provjerite svoju e-poštu i lozinku.",
+  "emailNotVerified": "E-pošta nije potvrđena. Provjerite pristiglu poštu i potvrdite svoju e-poštu.",
+  "invalidCredentials": "Nevažeća e-pošta ili lozinka.",
+  "weakPassword": "Lozinka je preslaba. Upotrijebite snažniju lozinku.",
+  "emailAlreadyInUse": "Adresa e-pošte već se koristi za drugi račun.",
+  "userNotFound": "Korisnik nije pronađen. Provjerite e-poštu ili se registrirajte.",
+  "networkError": "Mrežna pogreška. Provjerite vezu i pokušajte ponovno.",
+  "authError": "Došlo je do pogreške tijekom provjere autentičnosti: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Prijatelji su uspješno pozvani!",
+  "failedToInviteFriends": "Pozivanje prijatelja nije uspjelo.",
+  "passwordResetEmailSent": "E-poruka za ponovno postavljanje lozinke poslana je (ako račun postoji).",
+  "passwordResetEmailFailed": "Slanje e-poruke za ponovno postavljanje lozinke nije uspjelo.",
+  "accountDeletedLogoutFailed": "Račun je izbrisan, ali odjava nije uspjela: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Brisanje računa nije uspjelo. Pokušajte ponovno.",
+  "errorDeletingAccount": "Pogreška pri brisanju računa: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Automatska reprodukcija glasovnih poruka",
+  "autoPlayAlways": "Uvijek",
+  "autoPlayHeadphonesOnly": "Samo slušalice/Bluetooth",
+  "autoPlayOff": "Isključeno",
+  "termsOfService": "Uvjeti pružanja usluge",
+  "couldNotLaunchUrl": "Nije moguće otvoriti {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID korisnika nije pronađen. Razgovor se ne može pokrenuti.",
+  "failedToCreateChatroom": "Stvaranje ili dohvaćanje sobe za razgovor nije uspjelo.",
+  "errorStartingChat": "Pogreška pri pokretanju razgovora: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Otvaranje dodavanja iz kontakata nije uspjelo: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Nepoznato",
+  "yesterday": "Jučer",
+  "noChatsYet": "Još nema razgovora.",
+  "noMessagesYet": "Još nema poruka",
+  "errorLoadingChats": "Pogreška pri učitavanju razgovora: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Povezivanje s uslugom razgovora nije uspjelo. Pokušajte ponovno.",
+  "couldNotEstablishConnection": "Nije bilo moguće uspostaviti vezu za razgovor.",
+  "emptyChat": "Prazan razgovor",
+  "groupChat": "Grupni razgovor",
+  "chatUser": "Korisnik razgovora",
+  "addFriendsFromContacts": "Dodaj prijatelje iz kontakata",
+  "selectAll": "Odaberi sve",
+  "deselectAll": "Poništi odabir",
+  "contactHasNoPhoneNumber": "Kontakt nema telefonski broj.",
+  "permissionDeniedCannotLoadContacts": "Dopuštenje je odbijeno. Kontakti se ne mogu učitati.",
+  "failedToLoadContacts": "Učitavanje kontakata nije uspjelo: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Na vašem uređaju nije pronađen nijedan kontakt.",
+  "loadingContacts": "Učitavanje kontakata...",
+  "noPhoneNumber": "Nema telefonskog broja",
+  "pleaseSelectContactsToAdd": "Odaberite kontakte za dodavanje.",
+  "selectedContactsNoValidPhones": "Odabrani kontakti nemaju valjane telefonske brojeve.",
+  "authErrorPleaseLoginAgain": "Pogreška provjere autentičnosti. Prijavite se ponovno.",
+  "failedToAddFriends": "Dodavanje prijatelja nije uspjelo.",
+  "serverError": "Pogreška poslužitelja: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Nema učitanih kontakata za dodavanje.",
+  "addAll": "Dodaj sve",
+  "addSelected": "Dodaj odabrane ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Potreban je pristup kontaktima.",
+  "allowContactAccessMessage": "Omogućavanje pristupa kontaktima olakšava pronalaženje i dodavanje prijatelja na aplikaciji LidyTalk.",
+  "allowAccess": "Dopusti pristup",
+  "contactsPermissionPermanentlyDenied": "Dopuštenje za kontakte trajno je odbijeno. Omogućite pristup ručno u postavkama.",
+  "settings": "Postavke",
+  "friendsAddedSuccessfully": "Uspješno je dodano {count} prijatelja.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Napusti sobu za razgovor",
+  "leaveChatConfirmation": "Jeste li sigurni da želite napustiti ovu sobu za razgovor?",
+  "leaveChatWarning": "Nećete se moći ponovno pridružiti ako vas ponovno ne pozovu.",
+  "leaveButton": "Napusti",
+  "leavingChatroom": "Napuštanje sobe za razgovor...",
+  "leftChatroomSuccess": "Uspješno ste napustili sobu za razgovor.",
+  "failedToLeaveChatroom": "Napuštanje sobe za razgovor nije uspjelo.",
+  "errorLeavingChatroom": "Pogreška pri napuštanju sobe za razgovor: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Napusti razgovor",
+  "returningFromInviteScreen": "Povratak sa zaslona za pozivnice.",
+  "myProfile": "Moj profil",
+  "profileImageUpdatedSuccess": "Slika profila uspješno je ažurirana.",
+  "failedToUploadProfileImage": "Prijenos slike profila nije uspio.",
+  "errorUploadingImage": "Pogreška pri prijenosu slike: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Nadimak ne može biti prazan.",
+  "nicknameUpdatedSuccess": "Nadimak je uspješno ažuriran.",
+  "failedToUpdateNickname": "Ažuriranje nadimka nije uspjelo.",
+  "errorUpdatingNickname": "Pogreška pri ažuriranju nadimka: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Poruka statusa",
+  "statusMessageUpdatedSuccess": "Poruka statusa uspješno je ažurirana.",
+  "failedToUpdateStatusMessage": "Ažuriranje poruke statusa nije uspjelo.",
+  "errorUpdatingStatusMessage": "Pogreška pri ažuriranju poruke statusa: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Nema e-pošte",
+  "noStatusMessage": "Nema poruke statusa",
+  "addFriendByPhone": "Dodaj prijatelja putem telefona",
+  "enterPhoneNumberPrompt": "Unesite telefonski broj.",
+  "phoneUserNotFound": "Korisnik nije pronađen.",
+  "errorSearchingUser": "Pogreška pri traženju korisnika: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} je uspješno dodan!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Dodavanje prijatelja nije uspjelo. Možda ste već prijatelji.",
+  "errorAddingFriend": "Pogreška pri dodavanju prijatelja: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Traži",
+  "inviteWithCount": "Pozovi ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Nema obavijesti.",
+  "clearAllNotifications": "Izbriši sve obavijesti",
+  "clearAllNotificationsConfirmation": "Jeste li sigurni da želite izbrisati sve obavijesti? Ova se radnja ne može poništiti.",
+  "allNotificationsDeleted": "Sve su obavijesti izbrisane.",
+  "errorDeletingNotifications": "Pogreška pri brisanju obavijesti: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Soba za razgovor",
+  "findFriendsFromContacts": "Pronađite prijatelje iz svojih kontakata",
+  "syncContactsDescription": "Sinkronizirajte kontakte kako biste pronašli prijatelje koji već koriste LidyTalk.",
+  "accessContacts": "Pristupi kontaktima",
+  "userIdLabel": "ID korisnika",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kontakti",
+  "searchByUserIdHint": "Traži po ID-u korisnika",
+  "searchUserIdMinChars": "Upišite najmanje 2 znaka za pretragu",
+  "noUsersFoundWithUserId": "Nije pronađen nijedan korisnik s ovim ID-om korisnika",
+  "noUsersFoundGeneric": "Nije pronađen nijedan korisnik",
+  "contactNotOnLidytalk": "{name} nije na aplikaciji LidyTalk ili se nije mogao dodati.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Traži prijatelje po ID-u korisnika",
+  "searchForFriendsByPhone": "Traži prijatelje po telefonskom broju",
+  "videoCallDeclined": "Druga strana je odbila videopoziv.",
+  "continueGoogle": "Nastavi putem Googlea",
+  "continueApple": "Nastavi putem Applea",
+  "linkGoogle": "Poveži Google račun",
+  "linkApple": "Poveži Apple račun",
+  "socialLinked": "Račun je povezan.",
+  "socialExisting": "Prvo se prijavite u svoj postojeći račun, a zatim povežite ovaj način prijave u Postavkama.",
+  "socialTaken": "Ovaj način prijave već je povezan s nekim računom.",
+  "socialProfileTaken": "Odaberite drugi nadimak ili ID korisnika.",
+  "socialUnavailable": "Ovaj način prijave trenutno nije dostupan.",
+  "replyAction": "Odgovori",
+  "copyOriginalAndTranslation": "Kopiraj izvornik i prijevod",
+  "exportTextOnly": "Samo tekst (.txt)",
+  "exportWithMedia": "Uključi medije i datoteke (.html)",
+  "deleteForEveryone": "Izbriši za sve"
+}

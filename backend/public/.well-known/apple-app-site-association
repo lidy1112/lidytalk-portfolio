@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["FLT89W5PX4.com.lidy.lidytalk"],
+        "components": [
+          {
+            "/": "/invite*",
+            "comment": "Matches LidyTalk invite links"
+          }
+        ]
+      }
+    ]
+  }
+}

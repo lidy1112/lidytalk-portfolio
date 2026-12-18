@@ -1,0 +1,426 @@
+{
+  "@@locale": "vi",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Đăng nhập",
+  "signupTitle": "Đăng ký",
+  "emailHint": "Email",
+  "passwordHint": "Mật khẩu",
+  "nameHint": "Họ và tên",
+  "confirmPasswordHint": "Xác nhận mật khẩu",
+  "loginButton": "Đăng nhập",
+  "signupButton": "Đăng ký",
+  "forgotPassword": "Quên mật khẩu?",
+  "noAccount": "Bạn chưa có tài khoản?",
+  "hasAccount": "Bạn đã có tài khoản?",
+  "verifyEmail": "Kiểm tra email",
+  "verifyPhone": "Xác minh số điện thoại",
+  "enterDetails": "Nhập thông tin của bạn",
+  "registrationComplete": "Đăng ký hoàn tất",
+  "rememberEmail": "Ghi nhớ email",
+  "enterEmailPrompt": "Nhập địa chỉ email để nhận liên kết xác minh.",
+  "validEmailRequired": "Vui lòng nhập email hợp lệ",
+  "sendVerificationEmail": "Gửi email xác minh",
+  "emailVerificationSent": "Đã gửi liên kết xác minh đến {email}. Hãy kiểm tra hộp thư đến và thư rác, rồi nhấn vào liên kết.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Sau khi mở liên kết, nhấn nút bên dưới.",
+  "emailVerified": "Tôi đã xác minh email",
+  "resendVerificationEmail": "Gửi lại email xác minh",
+  "enterPhonePrompt": "Nhập số điện thoại để nhận mã xác minh.",
+  "phoneNumber": "Số điện thoại",
+  "sendVerificationCode": "Gửi mã xác minh",
+  "enterCodeSentToPhone": "Nhập mã đã gửi đến điện thoại:",
+  "verificationCode": "Mã xác minh (OTP)",
+  "enter6DigitCode": "Vui lòng nhập mã gồm 6 chữ số",
+  "enterYourDetails": "Cuối cùng, nhập thông tin của bạn.",
+  "nameOptional": "Tên (không bắt buộc)",
+  "nickname": "Tên hiển thị",
+  "nicknameRequired": "Vui lòng nhập tên hiển thị",
+  "passwordRequired": "Vui lòng nhập mật khẩu",
+  "passwordRequirements": "Mật khẩu chưa đáp ứng đủ yêu cầu",
+  "confirmPasswordRequired": "Vui lòng xác nhận mật khẩu",
+  "passwordsDoNotMatch": "Mật khẩu không khớp",
+  "register": "Đăng ký",
+  "atLeast8Chars": "Ít nhất 8 ký tự",
+  "containsLowercase": "Có chữ cái viết thường",
+  "containsNumber": "Có chữ số",
+  "registrationSuccessful": "Đăng ký thành công!",
+  "goToLogin": "Đi đến đăng nhập",
+  "delete": "Xóa",
+  "cancel": "Hủy",
+  "deleteConfirmation": "Bạn có muốn xóa mục này không?",
+  "settingsTitle": "Cài đặt",
+  "profileTitle": "Hồ sơ",
+  "friendsTitle": "Bạn bè",
+  "chatsTitle": "Trò chuyện",
+  "notificationsTitle": "Thông báo",
+  "themeTitle": "Giao diện",
+  "darkMode": "Chế độ tối",
+  "lightMode": "Chế độ sáng",
+  "systemMode": "Theo hệ thống",
+  "language": "Ngôn ngữ",
+  "logout": "Đăng xuất",
+  "send": "Gửi",
+  "typing": "đang nhập…",
+  "online": "Trực tuyến",
+  "offline": "Ngoại tuyến",
+  "inviteFriends": "Mời bạn bè",
+  "searchHint": "Tìm kiếm…",
+  "noMessages": "Chưa có tin nhắn",
+  "noFriends": "Chưa có bạn bè",
+  "addFriend": "Thêm bạn",
+  "removeFriend": "Xóa bạn",
+  "confirm": "Xác nhận",
+  "deleteAccount": "Xóa tài khoản",
+  "edit": "Chỉnh sửa",
+  "save": "Lưu",
+  "error": "Lỗi",
+  "success": "Thành công",
+  "loading": "Đang tải…",
+  "retry": "Thử lại",
+  "ok": "OK",
+  "logoutConfirmation": "Bạn có muốn đăng xuất không?",
+  "deleteAccountConfirmation": "Bạn có muốn xóa tài khoản vĩnh viễn không? Không thể hoàn tác hành động này.",
+  "done": "Xong",
+  "selectFriends": "Chọn bạn bè",
+  "noFriendsToInvite": "Không có bạn bè để mời",
+  "noFriendsFoundForSearch": "Không tìm thấy bạn bè phù hợp.",
+  "currentParticipants": "Thành viên hiện tại",
+  "favoritesHeader": "Yêu thích",
+  "friendsHeader": "Bạn bè",
+  "videoCall": "Gọi video",
+  "startChat": "Bắt đầu trò chuyện",
+  "favorite": "Yêu thích",
+  "block": "Chặn",
+  "unblock": "Bỏ chặn",
+  "deleteFriend": "Xóa bạn",
+  "deleteFriendConfirmation": "Bạn có muốn xóa {name} không?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Đã xóa bạn.",
+  "failedToDeleteFriend": "Không thể xóa bạn.",
+  "failedToUpdateFavorite": "Không thể cập nhật mục yêu thích.",
+  "failedToUpdateBlock": "Không thể cập nhật trạng thái chặn.",
+  "addFriendImplementation": "Chức năng thêm bạn sẽ có tại đây",
+  "noFriendsYet": "Chưa có bạn bè. Hãy thêm bạn!",
+  "searchFriends": "Tìm bạn bè…",
+  "contactsPermissionDenied": "Quyền truy cập danh bạ bị từ chối.",
+  "failedToLoadFriends": "Không thể tải bạn bè: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Đăng ký thất bại. Kiểm tra thông tin và thử lại.",
+  "loginFailed": "Đăng nhập thất bại. Kiểm tra email và mật khẩu.",
+  "emailNotVerified": "Email chưa được xác minh. Kiểm tra hộp thư và xác minh email.",
+  "invalidCredentials": "Email hoặc mật khẩu không đúng.",
+  "weakPassword": "Mật khẩu quá yếu. Hãy dùng mật khẩu mạnh hơn.",
+  "emailAlreadyInUse": "Email này đã được dùng cho tài khoản khác.",
+  "userNotFound": "Không tìm thấy người dùng. Kiểm tra email hoặc đăng ký.",
+  "networkError": "Lỗi mạng. Kiểm tra kết nối và thử lại.",
+  "authError": "Lỗi xác thực: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Đã mời bạn bè!",
+  "failedToInviteFriends": "Không thể mời bạn bè.",
+  "passwordResetEmailSent": "Nếu tài khoản tồn tại, email đặt lại mật khẩu đã được gửi.",
+  "passwordResetEmailFailed": "Không thể gửi email đặt lại mật khẩu.",
+  "accountDeletedLogoutFailed": "Đã xóa tài khoản nhưng không thể đăng xuất: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Không thể xóa tài khoản. Vui lòng thử lại.",
+  "errorDeletingAccount": "Lỗi khi xóa tài khoản: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Tự động phát tin nhắn thoại",
+  "autoPlayAlways": "Luôn luôn",
+  "autoPlayHeadphonesOnly": "Chỉ tai nghe hoặc Bluetooth",
+  "autoPlayOff": "Tắt",
+  "termsOfService": "Điều khoản dịch vụ",
+  "couldNotLaunchUrl": "Không thể mở {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Không tìm thấy ID người dùng. Không thể bắt đầu trò chuyện.",
+  "failedToCreateChatroom": "Không thể tạo hoặc mở phòng trò chuyện.",
+  "errorStartingChat": "Lỗi khi bắt đầu trò chuyện: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Không thể mở chức năng thêm từ danh bạ: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Không rõ",
+  "yesterday": "Hôm qua",
+  "noChatsYet": "Chưa có cuộc trò chuyện.",
+  "noMessagesYet": "Chưa có tin nhắn",
+  "errorLoadingChats": "Lỗi tải cuộc trò chuyện: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Không thể kết nối dịch vụ trò chuyện. Vui lòng thử lại.",
+  "couldNotEstablishConnection": "Không thể thiết lập kết nối trò chuyện.",
+  "emptyChat": "Cuộc trò chuyện trống",
+  "groupChat": "Trò chuyện nhóm",
+  "chatUser": "Người dùng",
+  "addFriendsFromContacts": "Thêm bạn từ danh bạ",
+  "selectAll": "Chọn tất cả",
+  "deselectAll": "Bỏ chọn tất cả",
+  "contactHasNoPhoneNumber": "Liên hệ không có số điện thoại.",
+  "permissionDeniedCannotLoadContacts": "Không có quyền truy cập. Không thể tải danh bạ.",
+  "failedToLoadContacts": "Không thể tải danh bạ: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Không tìm thấy liên hệ trên thiết bị.",
+  "loadingContacts": "Đang tải danh bạ…",
+  "noPhoneNumber": "Không có số điện thoại",
+  "pleaseSelectContactsToAdd": "Vui lòng chọn liên hệ để thêm.",
+  "selectedContactsNoValidPhones": "Các liên hệ đã chọn không có số điện thoại hợp lệ.",
+  "authErrorPleaseLoginAgain": "Lỗi xác thực. Vui lòng đăng nhập lại.",
+  "failedToAddFriends": "Không thể thêm bạn bè.",
+  "serverError": "Lỗi máy chủ: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Chưa tải liên hệ để thêm.",
+  "addAll": "Thêm tất cả",
+  "addSelected": "Thêm đã chọn ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Cần quyền truy cập danh bạ.",
+  "allowContactAccessMessage": "Cho phép truy cập danh bạ để dễ tìm và thêm bạn bè trên LidyTalk.",
+  "allowAccess": "Cho phép truy cập",
+  "contactsPermissionPermanentlyDenied": "Quyền danh bạ bị chặn. Hãy cho phép truy cập trong cài đặt.",
+  "settings": "Cài đặt",
+  "friendsAddedSuccessfully": "Đã thêm {count} bạn bè.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Rời phòng trò chuyện",
+  "leaveChatConfirmation": "Bạn có muốn rời phòng trò chuyện này không?",
+  "leaveChatWarning": "Bạn chỉ có thể tham gia lại khi được mời.",
+  "leaveButton": "Rời",
+  "leavingChatroom": "Đang rời phòng trò chuyện…",
+  "leftChatroomSuccess": "Đã rời phòng trò chuyện.",
+  "failedToLeaveChatroom": "Không thể rời phòng trò chuyện.",
+  "errorLeavingChatroom": "Lỗi khi rời phòng: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Rời phòng trò chuyện",
+  "returningFromInviteScreen": "Đang quay lại từ màn hình mời.",
+  "myProfile": "Hồ sơ của tôi",
+  "profileImageUpdatedSuccess": "Đã cập nhật ảnh hồ sơ.",
+  "failedToUploadProfileImage": "Không thể tải ảnh hồ sơ lên.",
+  "errorUploadingImage": "Lỗi tải ảnh lên: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Tên hiển thị không được để trống.",
+  "nicknameUpdatedSuccess": "Đã cập nhật tên hiển thị.",
+  "failedToUpdateNickname": "Không thể cập nhật tên hiển thị.",
+  "errorUpdatingNickname": "Lỗi cập nhật tên hiển thị: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Dòng trạng thái",
+  "statusMessageUpdatedSuccess": "Đã cập nhật trạng thái.",
+  "failedToUpdateStatusMessage": "Không thể cập nhật trạng thái.",
+  "errorUpdatingStatusMessage": "Lỗi cập nhật trạng thái: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Không có email",
+  "noStatusMessage": "Chưa có trạng thái",
+  "addFriendByPhone": "Thêm bạn bằng số điện thoại",
+  "enterPhoneNumberPrompt": "Vui lòng nhập số điện thoại.",
+  "phoneUserNotFound": "Không tìm thấy người dùng.",
+  "errorSearchingUser": "Lỗi tìm người dùng: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Đã thêm {nickname}!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Không thể thêm bạn. Có thể đã là bạn bè.",
+  "errorAddingFriend": "Lỗi thêm bạn: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Tìm kiếm",
+  "inviteWithCount": "Mời ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Không có thông báo.",
+  "clearAllNotifications": "Xóa tất cả thông báo",
+  "clearAllNotificationsConfirmation": "Bạn có muốn xóa tất cả thông báo không? Không thể hoàn tác.",
+  "allNotificationsDeleted": "Đã xóa tất cả thông báo.",
+  "errorDeletingNotifications": "Lỗi xóa thông báo: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Phòng trò chuyện",
+  "findFriendsFromContacts": "Tìm bạn từ danh bạ",
+  "syncContactsDescription": "Đồng bộ danh bạ để tìm bạn bè đang sử dụng LidyTalk.",
+  "accessContacts": "Truy cập danh bạ",
+  "userIdLabel": "ID người dùng",
+  "phoneLabel": "Điện thoại",
+  "contactsLabel": "Danh bạ",
+  "searchByUserIdHint": "Tìm bằng ID người dùng",
+  "searchUserIdMinChars": "Nhập ít nhất 2 ký tự để tìm",
+  "noUsersFoundWithUserId": "Không tìm thấy người dùng với ID này",
+  "noUsersFoundGeneric": "Không tìm thấy người dùng",
+  "contactNotOnLidytalk": "{name} chưa dùng LidyTalk hoặc không thể được thêm.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Tìm bạn bằng ID người dùng",
+  "searchForFriendsByPhone": "Tìm bạn bằng số điện thoại",
+  "videoCallDeclined": "Người kia đã từ chối cuộc gọi video.",
+  "continueGoogle": "Tiếp tục với Google",
+  "continueApple": "Tiếp tục với Apple",
+  "linkGoogle": "Liên kết tài khoản Google",
+  "linkApple": "Liên kết tài khoản Apple",
+  "socialLinked": "Đã liên kết tài khoản.",
+  "socialExisting": "Hãy đăng nhập tài khoản hiện có rồi liên kết trong Cài đặt.",
+  "socialTaken": "Phương thức này đã được liên kết.",
+  "socialProfileTaken": "Vui lòng chọn tên hiển thị hoặc ID khác.",
+  "socialUnavailable": "Hiện không thể dùng phương thức đăng nhập này.",
+  "replyAction": "Trả lời",
+  "copyOriginalAndTranslation": "Sao chép bản gốc và bản dịch",
+  "exportTextOnly": "Chỉ văn bản (.txt)",
+  "exportWithMedia": "Bao gồm đa phương tiện và tệp (.html)",
+  "deleteForEveryone": "Xóa với mọi người"
+}

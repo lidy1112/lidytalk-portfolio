@@ -1,0 +1,426 @@
+{
+  "@@locale": "pt",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Entrar",
+  "signupTitle": "Cadastrar",
+  "emailHint": "E-mail",
+  "passwordHint": "Senha",
+  "nameHint": "Nome Completo",
+  "confirmPasswordHint": "Confirmar Senha",
+  "loginButton": "Entrar",
+  "signupButton": "Cadastrar",
+  "forgotPassword": "Esqueceu a senha?",
+  "noAccount": "Não tem uma conta?",
+  "hasAccount": "Já tem uma conta?",
+  "verifyEmail": "Verifique seu E-mail",
+  "verifyPhone": "Verificar Número de Telefone",
+  "enterDetails": "Digite seus Dados",
+  "registrationComplete": "Cadastro Completo",
+  "rememberEmail": "Lembrar E-mail",
+  "enterEmailPrompt": "Por favor, digite seu endereço de e-mail para receber um link de verificação.",
+  "validEmailRequired": "Por favor, digite um e-mail válido",
+  "sendVerificationEmail": "Enviar E-mail de Verificação",
+  "emailVerificationSent": "Um link de verificação foi enviado para {email}. Por favor, verifique sua caixa de entrada (e pasta de spam) e clique no link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "usuario@exemplo.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Depois de clicar no link, pressione o botão abaixo.",
+  "emailVerified": "Verifiquei meu E-mail",
+  "resendVerificationEmail": "Reenviar E-mail de Verificação",
+  "enterPhonePrompt": "Por favor, digite seu número de telefone para receber um código de verificação.",
+  "phoneNumber": "Número de Telefone",
+  "sendVerificationCode": "Enviar Código de Verificação",
+  "enterCodeSentToPhone": "Digite o código enviado para seu telefone:",
+  "verificationCode": "Código de Verificação (OTP)",
+  "enter6DigitCode": "Por favor, digite o código de 6 dígitos",
+  "enterYourDetails": "Por fim, por favor digite seus dados.",
+  "nameOptional": "Nome (Opcional)",
+  "nickname": "Apelido",
+  "nicknameRequired": "Por favor, digite um apelido",
+  "passwordRequired": "Por favor, digite uma senha",
+  "passwordRequirements": "A senha não atende a todos os requisitos",
+  "confirmPasswordRequired": "Por favor, confirme sua senha",
+  "passwordsDoNotMatch": "As senhas não coincidem",
+  "register": "Cadastrar",
+  "atLeast8Chars": "Pelo menos 8 caracteres",
+  "containsLowercase": "Contém uma letra minúscula",
+  "containsNumber": "Contém um número",
+  "registrationSuccessful": "Cadastro Realizado com Sucesso!",
+  "goToLogin": "Ir para Login",
+  "delete": "Excluir",
+  "cancel": "Cancelar",
+  "deleteConfirmation": "Tem certeza de que deseja excluir este item?",
+  "settingsTitle": "Configurações",
+  "profileTitle": "Perfil",
+  "friendsTitle": "Amigos",
+  "chatsTitle": "Conversas",
+  "notificationsTitle": "Notificações",
+  "themeTitle": "Tema",
+  "darkMode": "Modo Escuro",
+  "lightMode": "Modo Claro",
+  "systemMode": "Modo do Sistema",
+  "language": "Idioma",
+  "logout": "Sair",
+  "send": "Enviar",
+  "typing": "digitando...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Convidar Amigos",
+  "searchHint": "Buscar...",
+  "noMessages": "Ainda não há mensagens",
+  "noFriends": "Ainda não há amigos",
+  "addFriend": "Adicionar Amigo",
+  "removeFriend": "Remover Amigo",
+  "confirm": "Confirmar",
+  "deleteAccount": "Excluir Conta",
+  "edit": "Editar",
+  "save": "Salvar",
+  "error": "Erro",
+  "success": "Sucesso",
+  "loading": "Carregando...",
+  "retry": "Tentar Novamente",
+  "ok": "OK",
+  "logoutConfirmation": "Tem certeza de que deseja sair?",
+  "deleteAccountConfirmation": "Tem certeza de que deseja excluir permanentemente sua conta? Esta ação não pode ser desfeita.",
+  "done": "Concluído",
+  "selectFriends": "Selecionar Amigos",
+  "noFriendsToInvite": "Nenhum amigo disponível para convidar",
+  "noFriendsFoundForSearch": "Nenhum amigo encontrado para sua busca.",
+  "currentParticipants": "Participantes Atuais",
+  "favoritesHeader": "Favoritos",
+  "friendsHeader": "Amigos",
+  "videoCall": "Chamada de vídeo",
+  "startChat": "Iniciar Conversa",
+  "favorite": "Favorito",
+  "block": "Bloquear",
+  "unblock": "Desbloquear",
+  "deleteFriend": "Excluir Amigo",
+  "deleteFriendConfirmation": "Tem certeza de que deseja excluir {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "João Silva"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Amigo excluído com sucesso.",
+  "failedToDeleteFriend": "Falha ao excluir amigo.",
+  "failedToUpdateFavorite": "Falha ao atualizar status de favorito.",
+  "failedToUpdateBlock": "Falha ao atualizar status de bloqueio.",
+  "addFriendImplementation": "A funcionalidade de adicionar amigos será implementada aqui",
+  "noFriendsYet": "Ainda não há amigos. Adicione alguns!",
+  "searchFriends": "Buscar amigos...",
+  "contactsPermissionDenied": "Permissão de contatos negada.",
+  "failedToLoadFriends": "Falha ao carregar amigos: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "registrationFailed": "Falha no cadastro. Por favor, verifique os detalhes e tente novamente.",
+  "loginFailed": "Falha no login. Por favor, verifique seu e-mail e senha.",
+  "emailNotVerified": "E-mail não verificado. Por favor, verifique sua caixa de entrada e confirme seu e-mail.",
+  "invalidCredentials": "E-mail ou senha inválidos.",
+  "weakPassword": "Senha muito fraca. Por favor, use uma senha mais forte.",
+  "emailAlreadyInUse": "O endereço de e-mail já está sendo usado por outra conta.",
+  "userNotFound": "Usuário não encontrado. Por favor, verifique seu e-mail ou cadastre-se.",
+  "networkError": "Erro de rede. Por favor, verifique sua conexão e tente novamente.",
+  "authError": "Ocorreu um erro durante a autenticação: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Senha inválida"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Amigos convidados com sucesso!",
+  "failedToInviteFriends": "Falha ao convidar amigos.",
+  "passwordResetEmailSent": "E-mail de redefinição de senha enviado (se a conta existir).",
+  "passwordResetEmailFailed": "Falha ao enviar e-mail de redefinição de senha.",
+  "accountDeletedLogoutFailed": "Conta excluída, mas o logout falhou: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Falha ao excluir conta. Por favor, tente novamente.",
+  "errorDeletingAccount": "Erro ao excluir conta: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Reproduzir Mensagens de Áudio Automaticamente",
+  "autoPlayAlways": "Sempre",
+  "autoPlayHeadphonesOnly": "Apenas Fones de Ouvido/Bluetooth",
+  "autoPlayOff": "Desligado",
+  "termsOfService": "Termos de Serviço",
+  "couldNotLaunchUrl": "Não foi possível abrir {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://exemplo.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID de usuário não encontrado. Não é possível iniciar conversa.",
+  "failedToCreateChatroom": "Falha ao criar ou obter sala de conversa.",
+  "errorStartingChat": "Erro ao iniciar conversa: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "failedToOpenContacts": "Falha ao abrir adicionar dos contatos: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permissão negada"
+      }
+    }
+  },
+  "unknown": "Desconhecido",
+  "yesterday": "Ontem",
+  "noChatsYet": "Ainda não há conversas.",
+  "noMessagesYet": "Ainda não há mensagens",
+  "errorLoadingChats": "Erro ao carregar conversas: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "failedToConnectChat": "Falha ao conectar ao serviço de conversa. Por favor, tente novamente.",
+  "couldNotEstablishConnection": "Não foi possível estabelecer conexão de conversa.",
+  "emptyChat": "Conversa Vazia",
+  "groupChat": "Conversa em Grupo",
+  "chatUser": "Usuário da Conversa",
+  "addFriendsFromContacts": "Adicionar Amigos dos Contatos",
+  "selectAll": "Selecionar Todos",
+  "deselectAll": "Desmarcar Todos",
+  "contactHasNoPhoneNumber": "Contato não tem número de telefone.",
+  "permissionDeniedCannotLoadContacts": "Permissão negada. Não é possível carregar contatos.",
+  "failedToLoadContacts": "Falha ao carregar contatos: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "noContactsFound": "Nenhum contato encontrado no seu dispositivo.",
+  "loadingContacts": "Carregando contatos...",
+  "noPhoneNumber": "Sem número de telefone",
+  "pleaseSelectContactsToAdd": "Por favor, selecione contatos para adicionar.",
+  "selectedContactsNoValidPhones": "Contatos selecionados não têm números de telefone válidos.",
+  "authErrorPleaseLoginAgain": "Erro de autenticação. Por favor, faça login novamente.",
+  "failedToAddFriends": "Falha ao adicionar amigos.",
+  "serverError": "Erro no servidor: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Nenhum contato carregado para adicionar.",
+  "addAll": "Adicionar Todos",
+  "addSelected": "Adicionar Selecionados ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Acesso aos contatos necessário.",
+  "allowContactAccessMessage": "Permitir acesso aos contatos facilita encontrar e adicionar seus amigos do LidyTalk.",
+  "allowAccess": "Permitir Acesso",
+  "contactsPermissionPermanentlyDenied": "Permissão de contatos negada permanentemente. Por favor, permita o acesso manualmente nas configurações.",
+  "settings": "Configurações",
+  "friendsAddedSuccessfully": "{count} amigos adicionados com sucesso.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Sair da Sala de Conversa",
+  "leaveChatConfirmation": "Tem certeza de que deseja sair desta sala de conversa?",
+  "leaveChatWarning": "Você não poderá entrar novamente a menos que seja convidado.",
+  "leaveButton": "Sair",
+  "leavingChatroom": "Saindo da sala de conversa...",
+  "leftChatroomSuccess": "Saiu da sala de conversa com sucesso.",
+  "failedToLeaveChatroom": "Falha ao sair da sala de conversa.",
+  "errorLeavingChatroom": "Erro ao sair da sala de conversa: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "leaveChat": "Sair da Conversa",
+  "returningFromInviteScreen": "Retornando da tela de convite.",
+  "myProfile": "Meu Perfil",
+  "profileImageUpdatedSuccess": "Imagem de perfil atualizada com sucesso.",
+  "failedToUploadProfileImage": "Falha ao fazer upload da imagem de perfil.",
+  "errorUploadingImage": "Erro ao fazer upload da imagem: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "O apelido não pode estar vazio.",
+  "nicknameUpdatedSuccess": "Apelido atualizado com sucesso.",
+  "failedToUpdateNickname": "Falha ao atualizar apelido.",
+  "errorUpdatingNickname": "Erro ao atualizar apelido: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "statusMessage": "Mensagem de Status",
+  "statusMessageUpdatedSuccess": "Mensagem de status atualizada com sucesso.",
+  "failedToUpdateStatusMessage": "Falha ao atualizar mensagem de status.",
+  "errorUpdatingStatusMessage": "Erro ao atualizar mensagem de status: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "noEmail": "Sem e-mail",
+  "noStatusMessage": "Sem mensagem de status",
+  "addFriendByPhone": "Adicionar Amigo por Telefone",
+  "enterPhoneNumberPrompt": "Por favor, digite um número de telefone.",
+  "phoneUserNotFound": "Usuário não encontrado.",
+  "errorSearchingUser": "Erro ao buscar usuário: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} adicionado com sucesso!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "João Silva"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Falha ao adicionar amigo. Ele(a) pode já ser seu amigo.",
+  "errorAddingFriend": "Erro ao adicionar amigo: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro de rede"
+      }
+    }
+  },
+  "search": "Buscar",
+  "inviteWithCount": "Convidar ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Sem notificações.",
+  "clearAllNotifications": "Limpar Todas as Notificações",
+  "clearAllNotificationsConfirmation": "Tem certeza de que deseja excluir todas as notificações? Esta ação não pode ser desfeita.",
+  "allNotificationsDeleted": "Todas as notificações foram excluídas.",
+  "errorDeletingNotifications": "Erro ao excluir notificações: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Erro desconhecido"
+      }
+    }
+  },
+  "chatRoom": "Sala de Conversa",
+  "findFriendsFromContacts": "Encontrar amigos nos contatos",
+  "syncContactsDescription": "Sincronize seus contatos para encontrar amigos que já usam o Lidytalk.",
+  "accessContacts": "Acessar Contatos",
+  "userIdLabel": "ID de Usuário",
+  "phoneLabel": "Telefone",
+  "contactsLabel": "Contatos",
+  "searchByUserIdHint": "Buscar por ID de Usuário",
+  "searchUserIdMinChars": "Digite pelo menos 2 caracteres para buscar",
+  "noUsersFoundWithUserId": "Nenhum usuário encontrado com este ID",
+  "noUsersFoundGeneric": "Nenhum usuário encontrado",
+  "contactNotOnLidytalk": "{name} não está no Lidytalk ou não pôde ser adicionado.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "João Silva"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Buscar amigos por ID de Usuário",
+  "searchForFriendsByPhone": "Buscar amigos por Número de Telefone",
+  "continueGoogle": "Continuar com Google",
+  "continueApple": "Continuar com Apple",
+  "linkGoogle": "Associar conta Google",
+  "linkApple": "Associar conta Apple",
+  "socialLinked": "Conta associada.",
+  "socialExisting": "Entre primeiro na sua conta e associe este método de início de sessão nas definições.",
+  "socialTaken": "Este método de início de sessão já está associado a uma conta.",
+  "socialProfileTaken": "Escolha outra alcunha ou outro ID de utilizador.",
+  "socialUnavailable": "Este método de início de sessão está indisponível de momento.",
+  "videoCallDeclined": "A outra pessoa recusou a videochamada.",
+  "replyAction": "Responder",
+  "copyOriginalAndTranslation": "Copiar original e tradução",
+  "exportTextOnly": "Apenas texto (.txt)",
+  "exportWithMedia": "Incluir mídia e arquivos (.html)",
+  "deleteForEveryone": "Eliminar para todos"
+}

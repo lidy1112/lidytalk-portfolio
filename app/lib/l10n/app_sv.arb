@@ -1,0 +1,426 @@
+{
+  "@@locale": "sv",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Logga in",
+  "signupTitle": "Registrera dig",
+  "emailHint": "E-post",
+  "passwordHint": "Lösenord",
+  "nameHint": "Fullständigt namn",
+  "confirmPasswordHint": "Bekräfta lösenord",
+  "loginButton": "Logga in",
+  "signupButton": "Registrera dig",
+  "forgotPassword": "Glömt lösenord?",
+  "noAccount": "Har du inget konto?",
+  "hasAccount": "Har du redan ett konto?",
+  "verifyEmail": "Kontrollera din e-post",
+  "verifyPhone": "Verifiera telefonnummer",
+  "enterDetails": "Ange dina uppgifter",
+  "registrationComplete": "Registrering slutförd",
+  "rememberEmail": "Kom ihåg e-post",
+  "enterEmailPrompt": "Ange din e-postadress för att få en verifieringslänk.",
+  "validEmailRequired": "Ange en giltig e-postadress",
+  "sendVerificationEmail": "Skicka verifieringsmejl",
+  "emailVerificationSent": "En verifieringslänk har skickats till {email}. Kontrollera din inkorg (och skräppostmappen) och klicka på länken.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "När du har klickat på länken trycker du på knappen nedan.",
+  "emailVerified": "Jag har verifierat min e-post",
+  "resendVerificationEmail": "Skicka verifieringsmejl igen",
+  "enterPhonePrompt": "Ange ditt telefonnummer för att få en verifieringskod.",
+  "phoneNumber": "Telefonnummer",
+  "sendVerificationCode": "Skicka verifieringskod",
+  "enterCodeSentToPhone": "Ange koden som skickades till din telefon:",
+  "verificationCode": "Verifieringskod (OTP)",
+  "enter6DigitCode": "Ange den 6-siffriga koden",
+  "enterYourDetails": "Slutligen, ange dina uppgifter.",
+  "nameOptional": "Namn (valfritt)",
+  "nickname": "Smeknamn",
+  "nicknameRequired": "Ange ett smeknamn",
+  "passwordRequired": "Ange ett lösenord",
+  "passwordRequirements": "Lösenordet uppfyller inte alla krav",
+  "confirmPasswordRequired": "Bekräfta ditt lösenord",
+  "passwordsDoNotMatch": "Lösenorden matchar inte",
+  "register": "Registrera",
+  "atLeast8Chars": "Minst 8 tecken",
+  "containsLowercase": "Innehåller en liten bokstav",
+  "containsNumber": "Innehåller en siffra",
+  "registrationSuccessful": "Registreringen lyckades!",
+  "goToLogin": "Gå till inloggning",
+  "delete": "Radera",
+  "cancel": "Avbryt",
+  "deleteConfirmation": "Är du säker på att du vill radera detta objekt?",
+  "settingsTitle": "Inställningar",
+  "profileTitle": "Profil",
+  "friendsTitle": "Vänner",
+  "chatsTitle": "Chattar",
+  "notificationsTitle": "Aviseringar",
+  "themeTitle": "Tema",
+  "darkMode": "Mörkt läge",
+  "lightMode": "Ljust läge",
+  "systemMode": "Systemläge",
+  "language": "Språk",
+  "logout": "Logga ut",
+  "send": "Skicka",
+  "typing": "skriver...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Bjud in vänner",
+  "searchHint": "Sök...",
+  "noMessages": "Inga meddelanden än",
+  "noFriends": "Inga vänner än",
+  "addFriend": "Lägg till vän",
+  "removeFriend": "Ta bort vän",
+  "confirm": "Bekräfta",
+  "deleteAccount": "Radera konto",
+  "edit": "Redigera",
+  "save": "Spara",
+  "error": "Fel",
+  "success": "Klart",
+  "loading": "Laddar...",
+  "retry": "Försök igen",
+  "ok": "OK",
+  "logoutConfirmation": "Är du säker på att du vill logga ut?",
+  "deleteAccountConfirmation": "Är du säker på att du vill radera ditt konto permanent? Åtgärden kan inte ångras.",
+  "done": "Klar",
+  "selectFriends": "Välj vänner",
+  "noFriendsToInvite": "Inga vänner tillgängliga att bjuda in",
+  "noFriendsFoundForSearch": "Inga vänner hittades för din sökning.",
+  "currentParticipants": "Nuvarande deltagare",
+  "favoritesHeader": "Favoriter",
+  "friendsHeader": "Vänner",
+  "videoCall": "Videosamtal",
+  "startChat": "Starta chatt",
+  "favorite": "Favorit",
+  "block": "Blockera",
+  "unblock": "Avblockera",
+  "deleteFriend": "Ta bort vän",
+  "deleteFriendConfirmation": "Är du säker på att du vill ta bort {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Vännen har tagits bort.",
+  "failedToDeleteFriend": "Det gick inte att ta bort vännen.",
+  "failedToUpdateFavorite": "Det gick inte att uppdatera favoritstatus.",
+  "failedToUpdateBlock": "Det gick inte att uppdatera blockeringsstatus.",
+  "addFriendImplementation": "Funktionen för att lägga till vänner implementeras här",
+  "noFriendsYet": "Inga vänner än. Lägg till några!",
+  "searchFriends": "Sök vänner...",
+  "contactsPermissionDenied": "Behörighet till kontakter nekades.",
+  "failedToLoadFriends": "Kunde inte läsa in vänner: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Registreringen misslyckades. Kontrollera uppgifterna och försök igen.",
+  "loginFailed": "Inloggningen misslyckades. Kontrollera din e-post och ditt lösenord.",
+  "emailNotVerified": "E-postadressen är inte verifierad. Kontrollera din inkorg och verifiera din e-post.",
+  "invalidCredentials": "Ogiltig e-post eller lösenord.",
+  "weakPassword": "Lösenordet är för svagt. Använd ett starkare lösenord.",
+  "emailAlreadyInUse": "E-postadressen används redan av ett annat konto.",
+  "userNotFound": "Användaren hittades inte. Kontrollera din e-post eller registrera dig.",
+  "networkError": "Nätverksfel. Kontrollera din anslutning och försök igen.",
+  "authError": "Ett fel uppstod vid autentisering: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Vänner har bjudits in!",
+  "failedToInviteFriends": "Det gick inte att bjuda in vänner.",
+  "passwordResetEmailSent": "E-post för återställning av lösenord har skickats (om kontot finns).",
+  "passwordResetEmailFailed": "Det gick inte att skicka e-post för återställning av lösenord.",
+  "accountDeletedLogoutFailed": "Kontot har raderats, men utloggningen misslyckades: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Det gick inte att radera kontot. Försök igen.",
+  "errorDeletingAccount": "Fel vid radering av konto: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Spela upp röstmeddelanden automatiskt",
+  "autoPlayAlways": "Alltid",
+  "autoPlayHeadphonesOnly": "Endast hörlurar/Bluetooth",
+  "autoPlayOff": "Av",
+  "termsOfService": "Användarvillkor",
+  "couldNotLaunchUrl": "Kunde inte öppna {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Användar-ID hittades inte. Kan inte starta chatt.",
+  "failedToCreateChatroom": "Kunde inte skapa eller hämta chattrum.",
+  "errorStartingChat": "Fel vid start av chatt: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Kunde inte öppna lägg till från kontakter: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Okänd",
+  "yesterday": "Igår",
+  "noChatsYet": "Inga chattar än.",
+  "noMessagesYet": "Inga meddelanden än",
+  "errorLoadingChats": "Fel vid inläsning av chattar: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Kunde inte ansluta till chattjänsten. Försök igen.",
+  "couldNotEstablishConnection": "Kunde inte upprätta chattanslutning.",
+  "emptyChat": "Tom chatt",
+  "groupChat": "Gruppchatt",
+  "chatUser": "Chattanvändare",
+  "addFriendsFromContacts": "Lägg till vänner från kontakter",
+  "selectAll": "Markera alla",
+  "deselectAll": "Avmarkera alla",
+  "contactHasNoPhoneNumber": "Kontakten har inget telefonnummer.",
+  "permissionDeniedCannotLoadContacts": "Behörighet nekades. Kan inte läsa in kontakter.",
+  "failedToLoadContacts": "Kunde inte läsa in kontakter: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Inga kontakter hittades på din enhet.",
+  "loadingContacts": "Läser in kontakter...",
+  "noPhoneNumber": "Inget telefonnummer",
+  "pleaseSelectContactsToAdd": "Välj kontakter att lägga till.",
+  "selectedContactsNoValidPhones": "Valda kontakter har inga giltiga telefonnummer.",
+  "authErrorPleaseLoginAgain": "Autentiseringsfel. Logga in igen.",
+  "failedToAddFriends": "Det gick inte att lägga till vänner.",
+  "serverError": "Serverfel: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Inga kontakter inlästa att lägga till.",
+  "addAll": "Lägg till alla",
+  "addSelected": "Lägg till valda ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Åtkomst till kontakter krävs.",
+  "allowContactAccessMessage": "Om du tillåter kontaktåtkomst blir det enkelt att hitta och lägga till dina vänner på LidyTalk.",
+  "allowAccess": "Tillåt åtkomst",
+  "contactsPermissionPermanentlyDenied": "Kontaktbehörighet nekades permanent. Tillåt åtkomst manuellt i inställningarna.",
+  "settings": "Inställningar",
+  "friendsAddedSuccessfully": "{count} vänner har lagts till.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Lämna chattrum",
+  "leaveChatConfirmation": "Är du säker på att du vill lämna detta chattrum?",
+  "leaveChatWarning": "Du kan inte gå med igen om du inte blir inbjuden på nytt.",
+  "leaveButton": "Lämna",
+  "leavingChatroom": "Lämnar chattrum...",
+  "leftChatroomSuccess": "Du har lämnat chattrummet.",
+  "failedToLeaveChatroom": "Kunde inte lämna chattrummet.",
+  "errorLeavingChatroom": "Fel vid utträde ur chattrum: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Lämna chatt",
+  "returningFromInviteScreen": "Återvänder från inbjudningsskärmen.",
+  "myProfile": "Min profil",
+  "profileImageUpdatedSuccess": "Profilbilden har uppdaterats.",
+  "failedToUploadProfileImage": "Det gick inte att ladda upp profilbilden.",
+  "errorUploadingImage": "Fel vid uppladdning av bild: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Smeknamnet får inte vara tomt.",
+  "nicknameUpdatedSuccess": "Smeknamnet har uppdaterats.",
+  "failedToUpdateNickname": "Det gick inte att uppdatera smeknamnet.",
+  "errorUpdatingNickname": "Fel vid uppdatering av smeknamn: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Statusmeddelande",
+  "statusMessageUpdatedSuccess": "Statusmeddelandet har uppdaterats.",
+  "failedToUpdateStatusMessage": "Det gick inte att uppdatera statusmeddelandet.",
+  "errorUpdatingStatusMessage": "Fel vid uppdatering av statusmeddelande: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Ingen e-post",
+  "noStatusMessage": "Inget statusmeddelande",
+  "addFriendByPhone": "Lägg till vän via telefon",
+  "enterPhoneNumberPrompt": "Ange ett telefonnummer.",
+  "phoneUserNotFound": "Användaren hittades inte.",
+  "errorSearchingUser": "Fel vid sökning efter användare: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} har lagts till!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Kunde inte lägga till vän. Ni kanske redan är vänner.",
+  "errorAddingFriend": "Fel vid tillägg av vän: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Sök",
+  "inviteWithCount": "Bjud in ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Inga aviseringar.",
+  "clearAllNotifications": "Rensa alla aviseringar",
+  "clearAllNotificationsConfirmation": "Är du säker på att du vill radera alla aviseringar? Åtgärden kan inte ångras.",
+  "allNotificationsDeleted": "Alla aviseringar har raderats.",
+  "errorDeletingNotifications": "Fel vid radering av aviseringar: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chattrum",
+  "findFriendsFromContacts": "Hitta vänner från dina kontakter",
+  "syncContactsDescription": "Synka dina kontakter för att hitta vänner som redan använder LidyTalk.",
+  "accessContacts": "Kom åt kontakter",
+  "userIdLabel": "Användar-ID",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kontakter",
+  "searchByUserIdHint": "Sök efter användar-ID",
+  "searchUserIdMinChars": "Skriv minst 2 tecken för att söka",
+  "noUsersFoundWithUserId": "Inga användare hittades med detta användar-ID",
+  "noUsersFoundGeneric": "Inga användare hittades",
+  "contactNotOnLidytalk": "{name} finns inte på LidyTalk eller kunde inte läggas till.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Sök efter vänner med användar-ID",
+  "searchForFriendsByPhone": "Sök efter vänner med telefonnummer",
+  "videoCallDeclined": "Motparten avböjde videosamtalet.",
+  "continueGoogle": "Fortsätt med Google",
+  "continueApple": "Fortsätt med Apple",
+  "linkGoogle": "Koppla Google-konto",
+  "linkApple": "Koppla Apple-konto",
+  "socialLinked": "Kontot har kopplats.",
+  "socialExisting": "Logga in på ditt befintliga konto först och koppla sedan den här inloggningsmetoden i Inställningar.",
+  "socialTaken": "Den här inloggningsmetoden är redan kopplad till ett konto.",
+  "socialProfileTaken": "Välj ett annat smeknamn eller användar-ID.",
+  "socialUnavailable": "Den här inloggningsmetoden är inte tillgänglig just nu.",
+  "replyAction": "Svara",
+  "copyOriginalAndTranslation": "Kopiera original och översättning",
+  "exportTextOnly": "Endast text (.txt)",
+  "exportWithMedia": "Inkludera media och filer (.html)",
+  "deleteForEveryone": "Radera för alla"
+}

@@ -1,0 +1,103 @@
+# Flutter/Dart 공통
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+**/build/
+
+# IDE/에디터
+.idea/
+.vscode/
+*.iml
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# Android
+/android/local.properties
+**/android/**/build/
+**/android/**/captures/
+**/android/.gradle/
+**/android/**/.cxx/
+**/android/**/generated/
+**/android/**/intermediates/
+**/android/**/outputs/
+**/android/**/reports/
+/android/app/release
+/android/app/release/**
+
+# iOS
+**/ios/Pods/
+**/ios/build/
+/ios-bak/.generated/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/ephemeral/
+/ios-bak/.symlinks/
+**/ios/**/DerivedData/
+
+# Web
+/web/.dart_tool/
+/web/build/
+
+# Firebase/환경(필요 시)
+# firebase_options.dart는 보통 커밋하지만, 환경 분리 필요 시 주석 해제
+# lib/firebase_options.dart
+
+# L10n 자동 생성물(팀 정책에 따라)
+lib/l10n/app_localizations_*.dart
+
+# 잠금 파일(팀 정책에 따라 선택)
+# iOS 앱은 Podfile.lock 커밋 권장, Dart 앱은 pubspec.lock 커밋 권장
+# ios/Podfile.lock
+# pubspec.lock
+
+# 로그/임시
+*.log
+*.tmp
+*.temp
+
+# 테스트/프로파일
+coverage/
+.dart_tool/coverage/
+
+# 기타 산출물
+**/android/build/reports/
+**/android/build/outputs/
+**/android/build/reports/problems/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/lib/generated/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release

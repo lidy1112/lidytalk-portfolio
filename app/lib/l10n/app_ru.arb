@@ -1,0 +1,426 @@
+{
+  "@@locale": "ru",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Вход",
+  "signupTitle": "Регистрация",
+  "emailHint": "Эл. почта",
+  "passwordHint": "Пароль",
+  "nameHint": "Полное имя",
+  "confirmPasswordHint": "Подтвердите пароль",
+  "loginButton": "Войти",
+  "signupButton": "Зарегистрироваться",
+  "forgotPassword": "Забыли пароль?",
+  "noAccount": "Нет аккаунта?",
+  "hasAccount": "Уже есть аккаунт?",
+  "verifyEmail": "Проверьте почту",
+  "verifyPhone": "Подтвердите номер телефона",
+  "enterDetails": "Введите свои данные",
+  "registrationComplete": "Регистрация завершена",
+  "rememberEmail": "Запомнить эл. почту",
+  "enterEmailPrompt": "Введите адрес электронной почты, чтобы получить ссылку для подтверждения.",
+  "validEmailRequired": "Введите корректный адрес эл. почты",
+  "sendVerificationEmail": "Отправить письмо для подтверждения",
+  "emailVerificationSent": "Ссылка для подтверждения отправлена на {email}. Проверьте папку «Входящие» (и «Спам») и перейдите по ссылке.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "После перехода по ссылке нажмите кнопку ниже.",
+  "emailVerified": "Я подтвердил(а) эл. почту",
+  "resendVerificationEmail": "Отправить письмо повторно",
+  "enterPhonePrompt": "Введите номер телефона, чтобы получить код подтверждения.",
+  "phoneNumber": "Номер телефона",
+  "sendVerificationCode": "Отправить код подтверждения",
+  "enterCodeSentToPhone": "Введите код, отправленный на ваш телефон:",
+  "verificationCode": "Код подтверждения (OTP)",
+  "enter6DigitCode": "Введите 6-значный код",
+  "enterYourDetails": "Наконец, введите свои данные.",
+  "nameOptional": "Имя (необязательно)",
+  "nickname": "Никнейм",
+  "nicknameRequired": "Введите никнейм",
+  "passwordRequired": "Введите пароль",
+  "passwordRequirements": "Пароль не соответствует всем требованиям",
+  "confirmPasswordRequired": "Подтвердите пароль",
+  "passwordsDoNotMatch": "Пароли не совпадают",
+  "register": "Зарегистрироваться",
+  "atLeast8Chars": "Не менее 8 символов",
+  "containsLowercase": "Содержит строчную букву",
+  "containsNumber": "Содержит цифру",
+  "registrationSuccessful": "Регистрация прошла успешно!",
+  "goToLogin": "Перейти ко входу",
+  "delete": "Удалить",
+  "cancel": "Отмена",
+  "deleteConfirmation": "Вы уверены, что хотите удалить этот элемент?",
+  "settingsTitle": "Настройки",
+  "profileTitle": "Профиль",
+  "friendsTitle": "Друзья",
+  "chatsTitle": "Чаты",
+  "notificationsTitle": "Уведомления",
+  "themeTitle": "Тема",
+  "darkMode": "Тёмная тема",
+  "lightMode": "Светлая тема",
+  "systemMode": "Системная тема",
+  "language": "Язык",
+  "logout": "Выйти",
+  "send": "Отправить",
+  "typing": "печатает...",
+  "online": "В сети",
+  "offline": "Не в сети",
+  "inviteFriends": "Пригласить друзей",
+  "searchHint": "Поиск...",
+  "noMessages": "Сообщений пока нет",
+  "noFriends": "Друзей пока нет",
+  "addFriend": "Добавить друга",
+  "removeFriend": "Удалить из друзей",
+  "confirm": "Подтвердить",
+  "deleteAccount": "Удалить аккаунт",
+  "edit": "Изменить",
+  "save": "Сохранить",
+  "error": "Ошибка",
+  "success": "Успешно",
+  "loading": "Загрузка...",
+  "retry": "Повторить",
+  "ok": "ОК",
+  "logoutConfirmation": "Вы уверены, что хотите выйти?",
+  "deleteAccountConfirmation": "Вы уверены, что хотите навсегда удалить свой аккаунт? Это действие нельзя отменить.",
+  "done": "Готово",
+  "selectFriends": "Выбрать друзей",
+  "noFriendsToInvite": "Нет доступных друзей для приглашения",
+  "noFriendsFoundForSearch": "По вашему запросу друзья не найдены.",
+  "currentParticipants": "Текущие участники",
+  "favoritesHeader": "Избранные",
+  "friendsHeader": "Друзья",
+  "videoCall": "Видеозвонок",
+  "startChat": "Начать чат",
+  "favorite": "В избранное",
+  "block": "Заблокировать",
+  "unblock": "Разблокировать",
+  "deleteFriend": "Удалить друга",
+  "deleteFriendConfirmation": "Вы уверены, что хотите удалить {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Друг успешно удалён.",
+  "failedToDeleteFriend": "Не удалось удалить друга.",
+  "failedToUpdateFavorite": "Не удалось обновить статус избранного.",
+  "failedToUpdateBlock": "Не удалось обновить статус блокировки.",
+  "addFriendImplementation": "Функция добавления друзей будет реализована здесь",
+  "noFriendsYet": "Друзей пока нет. Добавьте кого-нибудь!",
+  "searchFriends": "Поиск друзей...",
+  "contactsPermissionDenied": "Доступ к контактам запрещён.",
+  "failedToLoadFriends": "Не удалось загрузить друзей: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Ошибка регистрации. Проверьте данные и попробуйте снова.",
+  "loginFailed": "Ошибка входа. Проверьте эл. почту и пароль.",
+  "emailNotVerified": "Эл. почта не подтверждена. Проверьте входящие и подтвердите адрес.",
+  "invalidCredentials": "Неверная эл. почта или пароль.",
+  "weakPassword": "Пароль слишком слабый. Используйте более надёжный пароль.",
+  "emailAlreadyInUse": "Этот адрес эл. почты уже используется другим аккаунтом.",
+  "userNotFound": "Пользователь не найден. Проверьте эл. почту или зарегистрируйтесь.",
+  "networkError": "Ошибка сети. Проверьте подключение и попробуйте снова.",
+  "authError": "Произошла ошибка при аутентификации: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Друзья успешно приглашены!",
+  "failedToInviteFriends": "Не удалось пригласить друзей.",
+  "passwordResetEmailSent": "Письмо для сброса пароля отправлено (если аккаунт существует).",
+  "passwordResetEmailFailed": "Не удалось отправить письмо для сброса пароля.",
+  "accountDeletedLogoutFailed": "Аккаунт удалён, но выйти из системы не удалось: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Не удалось удалить аккаунт. Попробуйте снова.",
+  "errorDeletingAccount": "Ошибка при удалении аккаунта: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Автовоспроизведение голосовых сообщений",
+  "autoPlayAlways": "Всегда",
+  "autoPlayHeadphonesOnly": "Только в наушниках/Bluetooth",
+  "autoPlayOff": "Выкл.",
+  "termsOfService": "Условия использования",
+  "couldNotLaunchUrl": "Не удалось открыть {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID пользователя не найден. Невозможно начать чат.",
+  "failedToCreateChatroom": "Не удалось создать или открыть чат.",
+  "errorStartingChat": "Ошибка запуска чата: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Не удалось открыть добавление из контактов: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Неизвестно",
+  "yesterday": "Вчера",
+  "noChatsYet": "Чатов пока нет.",
+  "noMessagesYet": "Сообщений пока нет",
+  "errorLoadingChats": "Ошибка загрузки чатов: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Не удалось подключиться к сервису чата. Попробуйте снова.",
+  "couldNotEstablishConnection": "Не удалось установить соединение с чатом.",
+  "emptyChat": "Пустой чат",
+  "groupChat": "Групповой чат",
+  "chatUser": "Собеседник",
+  "addFriendsFromContacts": "Добавить друзей из контактов",
+  "selectAll": "Выбрать всех",
+  "deselectAll": "Снять выделение",
+  "contactHasNoPhoneNumber": "У контакта нет номера телефона.",
+  "permissionDeniedCannotLoadContacts": "Доступ запрещён. Невозможно загрузить контакты.",
+  "failedToLoadContacts": "Не удалось загрузить контакты: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "На вашем устройстве контакты не найдены.",
+  "loadingContacts": "Загрузка контактов...",
+  "noPhoneNumber": "Нет номера телефона",
+  "pleaseSelectContactsToAdd": "Выберите контакты для добавления.",
+  "selectedContactsNoValidPhones": "У выбранных контактов нет действительных номеров телефона.",
+  "authErrorPleaseLoginAgain": "Ошибка аутентификации. Войдите снова.",
+  "failedToAddFriends": "Не удалось добавить друзей.",
+  "serverError": "Ошибка сервера: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Нет загруженных контактов для добавления.",
+  "addAll": "Добавить все",
+  "addSelected": "Добавить выбранные ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Требуется доступ к контактам.",
+  "allowContactAccessMessage": "Разрешение доступа к контактам упрощает поиск и добавление ваших друзей в LidyTalk.",
+  "allowAccess": "Разрешить доступ",
+  "contactsPermissionPermanentlyDenied": "Доступ к контактам запрещён навсегда. Разрешите его вручную в настройках.",
+  "settings": "Настройки",
+  "friendsAddedSuccessfully": "Успешно добавлено друзей: {count}.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Покинуть чат",
+  "leaveChatConfirmation": "Вы уверены, что хотите покинуть этот чат?",
+  "leaveChatWarning": "Вы не сможете вернуться без повторного приглашения.",
+  "leaveButton": "Покинуть",
+  "leavingChatroom": "Выход из чата...",
+  "leftChatroomSuccess": "Вы успешно покинули чат.",
+  "failedToLeaveChatroom": "Не удалось покинуть чат.",
+  "errorLeavingChatroom": "Ошибка при выходе из чата: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Покинуть чат",
+  "returningFromInviteScreen": "Возврат с экрана приглашения.",
+  "myProfile": "Мой профиль",
+  "profileImageUpdatedSuccess": "Фото профиля успешно обновлено.",
+  "failedToUploadProfileImage": "Не удалось загрузить фото профиля.",
+  "errorUploadingImage": "Ошибка загрузки изображения: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Никнейм не может быть пустым.",
+  "nicknameUpdatedSuccess": "Никнейм успешно обновлён.",
+  "failedToUpdateNickname": "Не удалось обновить никнейм.",
+  "errorUpdatingNickname": "Ошибка обновления никнейма: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Статус",
+  "statusMessageUpdatedSuccess": "Статус успешно обновлён.",
+  "failedToUpdateStatusMessage": "Не удалось обновить статус.",
+  "errorUpdatingStatusMessage": "Ошибка обновления статуса: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Нет эл. почты",
+  "noStatusMessage": "Нет статуса",
+  "addFriendByPhone": "Добавить друга по телефону",
+  "enterPhoneNumberPrompt": "Введите номер телефона.",
+  "phoneUserNotFound": "Пользователь не найден.",
+  "errorSearchingUser": "Ошибка поиска пользователя: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Пользователь {nickname} успешно добавлен!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Не удалось добавить друга. Возможно, он уже у вас в друзьях.",
+  "errorAddingFriend": "Ошибка при добавлении друга: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Поиск",
+  "inviteWithCount": "Пригласить ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Уведомлений нет.",
+  "clearAllNotifications": "Очистить все уведомления",
+  "clearAllNotificationsConfirmation": "Вы уверены, что хотите удалить все уведомления? Это действие нельзя отменить.",
+  "allNotificationsDeleted": "Все уведомления удалены.",
+  "errorDeletingNotifications": "Ошибка при удалении уведомлений: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Чат",
+  "findFriendsFromContacts": "Найти друзей из контактов",
+  "syncContactsDescription": "Синхронизируйте контакты, чтобы найти друзей, которые уже пользуются LidyTalk.",
+  "accessContacts": "Доступ к контактам",
+  "userIdLabel": "ID пользователя",
+  "phoneLabel": "Телефон",
+  "contactsLabel": "Контакты",
+  "searchByUserIdHint": "Поиск по ID пользователя",
+  "searchUserIdMinChars": "Введите не менее 2 символов для поиска",
+  "noUsersFoundWithUserId": "Пользователи с таким ID не найдены",
+  "noUsersFoundGeneric": "Пользователи не найдены",
+  "contactNotOnLidytalk": "{name} не зарегистрирован(а) в LidyTalk или не удалось добавить.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Поиск друзей по ID пользователя",
+  "searchForFriendsByPhone": "Поиск друзей по номеру телефона",
+  "videoCallDeclined": "Собеседник отклонил видеозвонок.",
+  "continueGoogle": "Продолжить через Google",
+  "continueApple": "Продолжить через Apple",
+  "linkGoogle": "Привязать аккаунт Google",
+  "linkApple": "Привязать аккаунт Apple",
+  "socialLinked": "Аккаунт привязан.",
+  "socialExisting": "Сначала войдите в существующий аккаунт, затем привяжите этот способ входа в Настройках.",
+  "socialTaken": "Этот способ входа уже привязан к другому аккаунту.",
+  "socialProfileTaken": "Выберите другой никнейм или ID пользователя.",
+  "socialUnavailable": "Этот способ входа сейчас недоступен.",
+  "replyAction": "Ответить",
+  "copyOriginalAndTranslation": "Копировать оригинал и перевод",
+  "exportTextOnly": "Только текст (.txt)",
+  "exportWithMedia": "С медиа и файлами (.html)",
+  "deleteForEveryone": "Удалить у всех"
+}

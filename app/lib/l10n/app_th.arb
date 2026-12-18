@@ -1,0 +1,426 @@
+{
+  "@@locale": "th",
+  "appTitle": "LidyTalk",
+  "loginTitle": "เข้าสู่ระบบ",
+  "signupTitle": "สมัครสมาชิก",
+  "emailHint": "อีเมล",
+  "passwordHint": "รหัสผ่าน",
+  "nameHint": "ชื่อเต็ม",
+  "confirmPasswordHint": "ยืนยันรหัสผ่าน",
+  "loginButton": "เข้าสู่ระบบ",
+  "signupButton": "สมัครสมาชิก",
+  "forgotPassword": "ลืมรหัสผ่าน?",
+  "noAccount": "ยังไม่มีบัญชีใช่ไหม?",
+  "hasAccount": "มีบัญชีอยู่แล้ว?",
+  "verifyEmail": "ตรวจสอบอีเมลของคุณ",
+  "verifyPhone": "ยืนยันหมายเลขโทรศัพท์",
+  "enterDetails": "กรอกรายละเอียดของคุณ",
+  "registrationComplete": "การสมัครเสร็จสมบูรณ์",
+  "rememberEmail": "จำอีเมลไว้",
+  "enterEmailPrompt": "กรุณากรอกอีเมลของคุณเพื่อรับลิงก์ยืนยันตัวตน",
+  "validEmailRequired": "กรุณากรอกอีเมลที่ถูกต้อง",
+  "sendVerificationEmail": "ส่งอีเมลยืนยันตัวตน",
+  "emailVerificationSent": "ได้ส่งลิงก์ยืนยันไปที่ {email} แล้ว กรุณาตรวจสอบกล่องจดหมาย (รวมถึงจดหมายขยะ) และคลิกลิงก์ดังกล่าว",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "หลังจากคลิกลิงก์แล้ว โปรดกดปุ่มด้านล่าง",
+  "emailVerified": "ฉันได้ยืนยันอีเมลแล้ว",
+  "resendVerificationEmail": "ส่งอีเมลยืนยันอีกครั้ง",
+  "enterPhonePrompt": "กรุณากรอกหมายเลขโทรศัพท์เพื่อรับรหัสยืนยัน",
+  "phoneNumber": "หมายเลขโทรศัพท์",
+  "sendVerificationCode": "ส่งรหัสยืนยัน",
+  "enterCodeSentToPhone": "กรอกรหัสที่ส่งไปยังโทรศัพท์ของคุณ:",
+  "verificationCode": "รหัสยืนยัน (OTP)",
+  "enter6DigitCode": "กรุณากรอกรหัส 6 หลัก",
+  "enterYourDetails": "สุดท้าย กรุณากรอกรายละเอียดของคุณ",
+  "nameOptional": "ชื่อ (ไม่บังคับ)",
+  "nickname": "ชื่อเล่น",
+  "nicknameRequired": "กรุณากรอกชื่อเล่น",
+  "passwordRequired": "กรุณากรอกรหัสผ่าน",
+  "passwordRequirements": "รหัสผ่านไม่เป็นไปตามข้อกำหนดทั้งหมด",
+  "confirmPasswordRequired": "กรุณายืนยันรหัสผ่านของคุณ",
+  "passwordsDoNotMatch": "รหัสผ่านไม่ตรงกัน",
+  "register": "สมัครสมาชิก",
+  "atLeast8Chars": "อย่างน้อย 8 ตัวอักษร",
+  "containsLowercase": "ต้องมีตัวอักษรพิมพ์เล็ก",
+  "containsNumber": "ต้องมีตัวเลข",
+  "registrationSuccessful": "สมัครสมาชิกสำเร็จ!",
+  "goToLogin": "ไปที่หน้าล็อกอิน",
+  "delete": "ลบ",
+  "cancel": "ยกเลิก",
+  "deleteConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการลายรายการนี้?",
+  "settingsTitle": "การตั้งค่า",
+  "profileTitle": "โปรไฟล์",
+  "friendsTitle": "เพื่อน",
+  "chatsTitle": "แชต",
+  "notificationsTitle": "การแจ้งเตือน",
+  "themeTitle": "ธีม",
+  "darkMode": "โหมดมืด",
+  "lightMode": "โหมดสว่าง",
+  "systemMode": "ตามระบบ",
+  "language": "ภาษา",
+  "logout": "ออกจากระบบ",
+  "send": "ส่ง",
+  "typing": "กำลังพิมพ์...",
+  "online": "ออนไลน์",
+  "offline": "ออฟไลน์",
+  "inviteFriends": "เชิญเพื่อน",
+  "searchHint": "ค้นหา...",
+  "noMessages": "ยังไม่มีข้อความ",
+  "noFriends": "ยังไม่มีเพื่อน",
+  "addFriend": "เพิ่มเพื่อน",
+  "removeFriend": "ลบเพื่อน",
+  "confirm": "ยืนยัน",
+  "deleteAccount": "ลบบัญชี",
+  "edit": "แก้ไข",
+  "save": "บันทึก",
+  "error": "ข้อผิดพลาด",
+  "success": "สำเร็จ",
+  "loading": "กำลังโหลด...",
+  "retry": "ลองอีกครั้ง",
+  "ok": "ตกลง",
+  "logoutConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ?",
+  "deleteAccountConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการลบบัญชีนี้อย่างถาวร? การกระทำนี้ไม่สามารถยกเลิกได้",
+  "done": "เสร็จสิ้น",
+  "selectFriends": "เลือกเพื่อน",
+  "noFriendsToInvite": "ไม่มีเพื่อนที่สามารถเชิญได้",
+  "noFriendsFoundForSearch": "ไม่พบเพื่อนที่ตรงกับการค้นหา",
+  "currentParticipants": "ผู้เข้าร่วมปัจจุบัน",
+  "favoritesHeader": "รายการโปรด",
+  "friendsHeader": "เพื่อน",
+  "videoCall": "วิดีโอคอล",
+  "startChat": "เริ่มแชต",
+  "favorite": "รายการโปรด",
+  "block": "บล็อก",
+  "unblock": "ยกเลิกบล็อก",
+  "deleteFriend": "ลบเพื่อน",
+  "deleteFriendConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการลบ {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "ลบเพื่อนสำเร็จแล้ว",
+  "failedToDeleteFriend": "ลบเพื่อนไม่สำเร็จ",
+  "failedToUpdateFavorite": "อัปเดตรายการโปรดไม่สำเร็จ",
+  "failedToUpdateBlock": "อัปเดตสถานะบล็อกไม่สำเร็จ",
+  "addFriendImplementation": "ฟังก์ชันเพิ่มเพื่อนจะถูกนำมาใช้ที่นี่",
+  "noFriendsYet": "ยังไม่มีเพื่อน เพิ่มเพื่อนใหม่เลย!",
+  "searchFriends": "ค้นหาเพื่อน...",
+  "contactsPermissionDenied": "สิทธิ์การเข้าถึงรายชื่อถูกปฏิเสธ",
+  "failedToLoadFriends": "โหลดรายชื่อเพื่อนไม่สำเร็จ: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "สมัครไม่สำเร็จ กรุณาตรวจสอบข้อมูลและลองอีกครั้ง",
+  "loginFailed": "เข้าสู่ระบบไม่สำเร็จ กรุณาตรวจสอบอีเมลและรหัสผ่าน",
+  "emailNotVerified": "อีเมลยังไม่ได้รับการยืนยัน กรุณาตรวจสอบกล่องจดหมาย",
+  "invalidCredentials": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+  "weakPassword": "รหัสผ่านอ่อนเกินไป กรุณาใช้รหัสผ่านที่แข็งแรงขึ้น",
+  "emailAlreadyInUse": "อีเมลนี้ถูกใช้งานแล้ว",
+  "userNotFound": "ไม่พบบัญชีผู้ใช้ กรุณาตรวจสอบอีเมลหรือสมัครใหม่",
+  "networkError": "เกิดข้อผิดพลาดของเครือข่าย กรุณาลองใหม่อีกครั้ง",
+  "authError": "เกิดข้อผิดพลาดระหว่างการยืนยันตัวตน: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "เชิญเพื่อนสำเร็จ!",
+  "failedToInviteFriends": "เชิญเพื่อนไม่สำเร็จ",
+  "passwordResetEmailSent": "ส่งอีเมลรีเซ็ตรหัสผ่านแล้ว (ถ้ามีบัญชีอยู่)",
+  "passwordResetEmailFailed": "ส่งอีเมลรีเซ็ตรหัสผ่านไม่สำเร็จ",
+  "accountDeletedLogoutFailed": "ลบบัญชีแล้ว แต่การออกจากระบบล้มเหลว: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "ลบบัญชีไม่สำเร็จ กรุณาลองอีกครั้ง",
+  "errorDeletingAccount": "เกิดข้อผิดพลาดในการลบบัญชี: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "เล่นข้อความเสียงอัตโนมัติ",
+  "autoPlayAlways": "ตลอดเวลา",
+  "autoPlayHeadphonesOnly": "เฉพาะเมื่อเชื่อมต่อหูฟัง/Bluetooth",
+  "autoPlayOff": "ปิด",
+  "termsOfService": "ข้อกำหนดในการให้บริการ",
+  "couldNotLaunchUrl": "ไม่สามารถเปิด {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "อังกฤษ",
+  "koreanLanguage": "เกาหลี",
+  "userIdNotFound": "ไม่พบรหัสผู้ใช้ ไม่สามารถเริ่มแชตได้",
+  "failedToCreateChatroom": "สร้างหรือเข้าร่วมแชตไม่สำเร็จ",
+  "errorStartingChat": "เกิดข้อผิดพลาดในการเริ่มแชต: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "เปิดรายชื่อไม่สำเร็จ: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "ไม่ทราบ",
+  "yesterday": "เมื่อวาน",
+  "noChatsYet": "ยังไม่มีการแชต",
+  "noMessagesYet": "ยังไม่มีข้อความ",
+  "errorLoadingChats": "โหลดแชตไม่สำเร็จ: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "เชื่อมต่อบริการแชตไม่สำเร็จ กรุณาลองใหม่อีกครั้ง",
+  "couldNotEstablishConnection": "ไม่สามารถเชื่อมต่อแชตได้",
+  "emptyChat": "ไม่มีข้อความในแชต",
+  "groupChat": "แชตกุ่ม",
+  "chatUser": "ผู้ใช้แชต",
+  "addFriendsFromContacts": "เพิ่มเพื่อนจากรายชื่อ",
+  "selectAll": "เลือกทั้งหมด",
+  "deselectAll": "ยกเลิกการเลือกทั้งหมด",
+  "contactHasNoPhoneNumber": "รายชื่อนี้ไม่มีหมายเลขโทรศัพท์",
+  "permissionDeniedCannotLoadContacts": "ปฏิเสธสิทธิ์ ไม่สามารถโหลดรายชื่อได้",
+  "failedToLoadContacts": "โหลดรายชื่อไม่สำเร็จ: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "ไม่พบรายชื่อในอุปกรณ์ของคุณ",
+  "loadingContacts": "กำลังโหลดรายชื่อ...",
+  "noPhoneNumber": "ไม่มีหมายเลขโทรศัพท์",
+  "pleaseSelectContactsToAdd": "กรุณาเลือกรายชื่อที่จะเพิ่ม",
+  "selectedContactsNoValidPhones": "รายชื่อที่เลือกไม่มีหมายเลขโทรศัพท์ที่ถูกต้อง",
+  "authErrorPleaseLoginAgain": "การยืนยันตัวตนล้มเหลว กรุณาเข้าสู่ระบบอีกครั้ง",
+  "failedToAddFriends": "เพิ่มเพื่อนไม่สำเร็จ",
+  "serverError": "ข้อผิดพลาดของเซิร์ฟเวอร์: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "ไม่มีรายชื่อที่สามารถเพิ่มได้",
+  "addAll": "เพิ่มทั้งหมด",
+  "addSelected": "เพิ่มที่เลือก ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "ต้องการการเข้าถึงรายชื่อ",
+  "allowContactAccessMessage": "การอนุญาตให้เข้าถึงรายชื่อจะช่วยให้ค้นหาและเพิ่มเพื่อนได้ง่ายขึ้นใน LidyTalk",
+  "allowAccess": "อนุญาตการเข้าถึง",
+  "contactsPermissionPermanentlyDenied": "สิทธิ์ในการเข้าถึงรายชื่อถูกปฏิเสธอย่างถาวร กรุณาอนุญาตด้วยตนเองในการตั้งค่า",
+  "settings": "การตั้งค่า",
+  "friendsAddedSuccessfully": "เพิ่มเพื่อนสำเร็จ {count} คน",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "ออกจากห้องแชต",
+  "leaveChatConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการออกจากห้องแชตนี้?",
+  "leaveChatWarning": "คุณจะไม่สามารถกลับเข้าได้ เว้นแต่จะได้รับเชิญอีกครั้ง",
+  "leaveButton": "ออก",
+  "leavingChatroom": "กำลังออกจากห้องแชต...",
+  "leftChatroomSuccess": "ออกจากห้องแชตสำเร็จ",
+  "failedToLeaveChatroom": "ออกจากห้องแชตไม่สำเร็จ",
+  "errorLeavingChatroom": "เกิดข้อผิดพลาดในการออกจากห้องแชต: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "ออกจากการแชต",
+  "returningFromInviteScreen": "กลับจากหน้าคำเชิญ",
+  "myProfile": "โปรไฟล์ของฉัน",
+  "profileImageUpdatedSuccess": "อัปเดตรูปโปรไฟล์สำเร็จ",
+  "failedToUploadProfileImage": "อัปโหลดรูปโปรไฟล์ไม่สำเร็จ",
+  "errorUploadingImage": "เกิดข้อผิดพลาดในการอัปโหลดรูป: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "ชื่อเล่นห้ามเว้นว่าง",
+  "nicknameUpdatedSuccess": "อัปเดตชื่อเล่นสำเร็จ",
+  "failedToUpdateNickname": "อัปเดตชื่อเล่นไม่สำเร็จ",
+  "errorUpdatingNickname": "เกิดข้อผิดพลาดในการอัปเดตชื่อเล่น: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "ข้อความสถานะ",
+  "statusMessageUpdatedSuccess": "อัปเดตข้อความสถานะสำเร็จ",
+  "failedToUpdateStatusMessage": "อัปเดตข้อความสถานะไม่สำเร็จ",
+  "errorUpdatingStatusMessage": "เกิดข้อผิดพลาดในการอัปเดตข้อความสถานะ: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "ไม่มีอีเมล",
+  "noStatusMessage": "ไม่มีข้อความสถานะ",
+  "addFriendByPhone": "เพิ่มเพื่อนด้วยหมายเลขโทรศัพท์",
+  "enterPhoneNumberPrompt": "กรุณากรอกหมายเลขโทรศัพท์",
+  "phoneUserNotFound": "ไม่พบผู้ใช้",
+  "errorSearchingUser": "เกิดข้อผิดพลาดในการค้นหาผู้ใช้: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "เพิ่ม {nickname} สำเร็จ!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "เพิ่มเพื่อนไม่สำเร็จ พวกเขาอาจเป็นเพื่อนของคุณอยู่แล้ว",
+  "errorAddingFriend": "เกิดข้อผิดพลาดในการเพิ่มเพื่อน: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "ค้นหา",
+  "inviteWithCount": "เชิญ ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "ยังไม่มีการแจ้งเตือน",
+  "clearAllNotifications": "ลบการแจ้งเตือนทั้งหมด",
+  "clearAllNotificationsConfirmation": "คุณแน่ใจหรือไม่ว่าต้องการลบการแจ้งเตือนทั้งหมด? การกระทำนี้ไม่สามารถยกเลิกได้",
+  "allNotificationsDeleted": "ลบการแจ้งเตือนทั้งหมดแล้ว",
+  "errorDeletingNotifications": "เกิดข้อผิดพลาดในการลบการแจ้งเตือน: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "ห้องแชต",
+  "findFriendsFromContacts": "ค้นหาเพื่อนจากรายชื่อติดต่อ",
+  "syncContactsDescription": "ซิงค์รายชื่อติดต่อของคุณเพื่อค้นหาเพื่อนที่ใช้ Lidytalk อยู่แล้ว",
+  "accessContacts": "เข้าถึงรายชื่อติดต่อ",
+  "userIdLabel": "User ID",
+  "phoneLabel": "เบอร์โทรศัพท์",
+  "contactsLabel": "รายชื่อติดต่อ",
+  "searchByUserIdHint": "ค้นหาด้วย User ID",
+  "searchUserIdMinChars": "พิมอย่างน้อย 2 ตัวอักษรเพื่อค้นหา",
+  "noUsersFoundWithUserId": "ไม่พบผู้ใช้ที่มี User ID นี้",
+  "noUsersFoundGeneric": "ไม่พบผู้ใช้",
+  "contactNotOnLidytalk": "{name} ไม่ได้ใช้ Lidytalk หรือไม่สามารถเพิ่มได้",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "สมชาย"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "ค้นหาเพื่อนด้วย User ID",
+  "searchForFriendsByPhone": "ค้นหาเพื่อนด้วยเบอร์โทรศัพท์",
+  "continueGoogle": "ดำเนินการต่อด้วย Google",
+  "continueApple": "ดำเนินการต่อด้วย Apple",
+  "linkGoogle": "เชื่อมโยงบัญชี Google",
+  "linkApple": "เชื่อมโยงบัญชี Apple",
+  "socialLinked": "เชื่อมโยงบัญชีแล้ว",
+  "socialExisting": "เข้าสู่ระบบบัญชีเดิมก่อน แล้วเชื่อมโยงวิธีเข้าสู่ระบบนี้ในการตั้งค่า",
+  "socialTaken": "วิธีเข้าสู่ระบบนี้เชื่อมโยงกับบัญชีอยู่แล้ว",
+  "socialProfileTaken": "โปรดเลือกชื่อเล่นหรือรหัสผู้ใช้อื่น",
+  "socialUnavailable": "วิธีเข้าสู่ระบบนี้ยังไม่พร้อมใช้งาน",
+  "videoCallDeclined": "อีกฝ่ายปฏิเสธสายวิดีโอ",
+  "replyAction": "ตอบกลับ",
+  "copyOriginalAndTranslation": "คัดลอกต้นฉบับและคำแปล",
+  "exportTextOnly": "เฉพาะข้อความ (.txt)",
+  "exportWithMedia": "รวมสื่อและไฟล์แนบ (.html)",
+  "deleteForEveryone": "ลบสำหรับทุกคน"
+}

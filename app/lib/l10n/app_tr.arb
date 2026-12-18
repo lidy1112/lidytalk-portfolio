@@ -1,0 +1,426 @@
+{
+  "@@locale": "tr",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Giriş Yap",
+  "signupTitle": "Kayıt Ol",
+  "emailHint": "E-posta",
+  "passwordHint": "Şifre",
+  "nameHint": "Ad Soyad",
+  "confirmPasswordHint": "Şifreyi Onayla",
+  "loginButton": "Giriş Yap",
+  "signupButton": "Kayıt Ol",
+  "forgotPassword": "Şifremi Unuttum?",
+  "noAccount": "Hesabınız yok mu?",
+  "hasAccount": "Zaten hesabınız var mı?",
+  "verifyEmail": "E-postanızı Kontrol Edin",
+  "verifyPhone": "Telefon Numarasını Doğrula",
+  "enterDetails": "Bilgilerinizi Girin",
+  "registrationComplete": "Kayıt Tamamlandı",
+  "rememberEmail": "E-postayı Hatırla",
+  "enterEmailPrompt": "Doğrulama bağlantısı almak için lütfen e-posta adresinizi girin.",
+  "validEmailRequired": "Lütfen geçerli bir e-posta girin",
+  "sendVerificationEmail": "Doğrulama E-postası Gönder",
+  "emailVerificationSent": "{email} adresine bir doğrulama bağlantısı gönderildi. Lütfen gelen kutunuzu (ve spam klasörünü) kontrol edip bağlantıya tıklayın.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Bağlantıya tıkladıktan sonra aşağıdaki düğmeye basın.",
+  "emailVerified": "E-postamı Doğruladım",
+  "resendVerificationEmail": "Doğrulama E-postasını Yeniden Gönder",
+  "enterPhonePrompt": "Doğrulama kodu almak için lütfen telefon numaranızı girin.",
+  "phoneNumber": "Telefon Numarası",
+  "sendVerificationCode": "Doğrulama Kodu Gönder",
+  "enterCodeSentToPhone": "Telefonunuza gönderilen kodu girin:",
+  "verificationCode": "Doğrulama Kodu (OTP)",
+  "enter6DigitCode": "Lütfen 6 haneli kodu girin",
+  "enterYourDetails": "Son olarak bilgilerinizi girin.",
+  "nameOptional": "Ad (İsteğe bağlı)",
+  "nickname": "Takma Ad",
+  "nicknameRequired": "Lütfen bir takma ad girin",
+  "passwordRequired": "Lütfen bir şifre girin",
+  "passwordRequirements": "Şifre tüm gereksinimleri karşılamıyor",
+  "confirmPasswordRequired": "Lütfen şifrenizi onaylayın",
+  "passwordsDoNotMatch": "Şifreler eşleşmiyor",
+  "register": "Kayıt Ol",
+  "atLeast8Chars": "En az 8 karakter",
+  "containsLowercase": "Bir küçük harf içerir",
+  "containsNumber": "Bir rakam içerir",
+  "registrationSuccessful": "Kayıt Başarılı!",
+  "goToLogin": "Girişe Git",
+  "delete": "Sil",
+  "cancel": "İptal",
+  "deleteConfirmation": "Bu öğeyi silmek istediğinizden emin misiniz?",
+  "settingsTitle": "Ayarlar",
+  "profileTitle": "Profil",
+  "friendsTitle": "Arkadaşlar",
+  "chatsTitle": "Sohbetler",
+  "notificationsTitle": "Bildirimler",
+  "themeTitle": "Tema",
+  "darkMode": "Karanlık Mod",
+  "lightMode": "Aydınlık Mod",
+  "systemMode": "Sistem Modu",
+  "language": "Dil",
+  "logout": "Çıkış Yap",
+  "send": "Gönder",
+  "typing": "yazıyor...",
+  "online": "Çevrimiçi",
+  "offline": "Çevrimdışı",
+  "inviteFriends": "Arkadaş Davet Et",
+  "searchHint": "Ara...",
+  "noMessages": "Henüz mesaj yok",
+  "noFriends": "Henüz arkadaş yok",
+  "addFriend": "Arkadaş Ekle",
+  "removeFriend": "Arkadaşı Çıkar",
+  "confirm": "Onayla",
+  "deleteAccount": "Hesabı Sil",
+  "edit": "Düzenle",
+  "save": "Kaydet",
+  "error": "Hata",
+  "success": "Başarılı",
+  "loading": "Yükleniyor...",
+  "retry": "Tekrar Dene",
+  "ok": "Tamam",
+  "logoutConfirmation": "Çıkış yapmak istediğinizden emin misiniz?",
+  "deleteAccountConfirmation": "Hesabınızı kalıcı olarak silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+  "done": "Bitti",
+  "selectFriends": "Arkadaş Seç",
+  "noFriendsToInvite": "Davet edilebilecek arkadaş yok",
+  "noFriendsFoundForSearch": "Aramanızla eşleşen arkadaş bulunamadı.",
+  "currentParticipants": "Mevcut Katılımcılar",
+  "favoritesHeader": "Favoriler",
+  "friendsHeader": "Arkadaşlar",
+  "videoCall": "Görüntülü Arama",
+  "startChat": "Sohbet Başlat",
+  "favorite": "Favori",
+  "block": "Engelle",
+  "unblock": "Engeli Kaldır",
+  "deleteFriend": "Arkadaşı Sil",
+  "deleteFriendConfirmation": "{name} kişisini silmek istediğinizden emin misiniz?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Arkadaş başarıyla silindi.",
+  "failedToDeleteFriend": "Arkadaş silinemedi.",
+  "failedToUpdateFavorite": "Favori durumu güncellenemedi.",
+  "failedToUpdateBlock": "Engelleme durumu güncellenemedi.",
+  "addFriendImplementation": "Arkadaş ekleme özelliği burada uygulanacak",
+  "noFriendsYet": "Henüz arkadaş yok. Biraz ekleyin!",
+  "searchFriends": "Arkadaş ara...",
+  "contactsPermissionDenied": "Kişiler izni reddedildi.",
+  "failedToLoadFriends": "Arkadaşlar yüklenemedi: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Kayıt başarısız oldu. Bilgileri kontrol edip tekrar deneyin.",
+  "loginFailed": "Giriş başarısız oldu. E-posta ve şifrenizi kontrol edin.",
+  "emailNotVerified": "E-posta doğrulanmadı. Gelen kutunuzu kontrol edip e-postanızı doğrulayın.",
+  "invalidCredentials": "Geçersiz e-posta veya şifre.",
+  "weakPassword": "Şifre çok zayıf. Lütfen daha güçlü bir şifre kullanın.",
+  "emailAlreadyInUse": "Bu e-posta adresi başka bir hesap tarafından zaten kullanılıyor.",
+  "userNotFound": "Kullanıcı bulunamadı. E-postanızı kontrol edin veya kayıt olun.",
+  "networkError": "Ağ hatası. Bağlantınızı kontrol edip tekrar deneyin.",
+  "authError": "Kimlik doğrulama sırasında bir hata oluştu: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Arkadaşlar başarıyla davet edildi!",
+  "failedToInviteFriends": "Arkadaşlar davet edilemedi.",
+  "passwordResetEmailSent": "Şifre sıfırlama e-postası gönderildi (hesap mevcutsa).",
+  "passwordResetEmailFailed": "Şifre sıfırlama e-postası gönderilemedi.",
+  "accountDeletedLogoutFailed": "Hesap silindi ancak çıkış yapılamadı: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Hesap silinemedi. Lütfen tekrar deneyin.",
+  "errorDeletingAccount": "Hesap silinirken hata oluştu: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Sesli Mesajları Otomatik Oynat",
+  "autoPlayAlways": "Her zaman",
+  "autoPlayHeadphonesOnly": "Yalnızca Kulaklık/Bluetooth",
+  "autoPlayOff": "Kapalı",
+  "termsOfService": "Kullanım Koşulları",
+  "couldNotLaunchUrl": "{url} açılamadı",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Kullanıcı kimliği bulunamadı. Sohbet başlatılamıyor.",
+  "failedToCreateChatroom": "Sohbet odası oluşturulamadı veya alınamadı.",
+  "errorStartingChat": "Sohbet başlatılırken hata oluştu: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Kişilerden ekleme açılamadı: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Bilinmeyen",
+  "yesterday": "Dün",
+  "noChatsYet": "Henüz sohbet yok.",
+  "noMessagesYet": "Henüz mesaj yok",
+  "errorLoadingChats": "Sohbetler yüklenirken hata oluştu: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Sohbet hizmetine bağlanılamadı. Lütfen tekrar deneyin.",
+  "couldNotEstablishConnection": "Sohbet bağlantısı kurulamadı.",
+  "emptyChat": "Boş Sohbet",
+  "groupChat": "Grup Sohbeti",
+  "chatUser": "Sohbet Kullanıcısı",
+  "addFriendsFromContacts": "Kişilerden Arkadaş Ekle",
+  "selectAll": "Tümünü Seç",
+  "deselectAll": "Seçimi Kaldır",
+  "contactHasNoPhoneNumber": "Kişinin telefon numarası yok.",
+  "permissionDeniedCannotLoadContacts": "İzin reddedildi. Kişiler yüklenemiyor.",
+  "failedToLoadContacts": "Kişiler yüklenemedi: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Cihazınızda kişi bulunamadı.",
+  "loadingContacts": "Kişiler yükleniyor...",
+  "noPhoneNumber": "Telefon numarası yok",
+  "pleaseSelectContactsToAdd": "Lütfen eklenecek kişileri seçin.",
+  "selectedContactsNoValidPhones": "Seçilen kişilerin geçerli telefon numarası yok.",
+  "authErrorPleaseLoginAgain": "Kimlik doğrulama hatası. Lütfen tekrar giriş yapın.",
+  "failedToAddFriends": "Arkadaşlar eklenemedi.",
+  "serverError": "Sunucu hatası: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Eklenecek kişi yüklenmedi.",
+  "addAll": "Tümünü Ekle",
+  "addSelected": "Seçilenleri Ekle ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Kişilere erişim izni gerekli.",
+  "allowContactAccessMessage": "Kişilere erişime izin vermek LidyTalk arkadaşlarınızı kolayca bulup eklemenizi sağlar.",
+  "allowAccess": "Erişime İzin Ver",
+  "contactsPermissionPermanentlyDenied": "Kişiler izni kalıcı olarak reddedildi. Lütfen ayarlardan manuel olarak izin verin.",
+  "settings": "Ayarlar",
+  "friendsAddedSuccessfully": "{count} arkadaş başarıyla eklendi.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Sohbetten Ayrıl",
+  "leaveChatConfirmation": "Bu sohbet odasından ayrılmak istediğinizden emin misiniz?",
+  "leaveChatWarning": "Tekrar davet edilmedikçe yeniden katılamazsınız.",
+  "leaveButton": "Ayrıl",
+  "leavingChatroom": "Sohbetten ayrılınıyor...",
+  "leftChatroomSuccess": "Sohbet odasından başarıyla ayrıldınız.",
+  "failedToLeaveChatroom": "Sohbet odasından ayrılınamadı.",
+  "errorLeavingChatroom": "Sohbet odasından ayrılırken hata oluştu: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Sohbetten Ayrıl",
+  "returningFromInviteScreen": "Davet ekranından dönülüyor.",
+  "myProfile": "Profilim",
+  "profileImageUpdatedSuccess": "Profil resmi başarıyla güncellendi.",
+  "failedToUploadProfileImage": "Profil resmi yüklenemedi.",
+  "errorUploadingImage": "Resim yüklenirken hata oluştu: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Takma ad boş bırakılamaz.",
+  "nicknameUpdatedSuccess": "Takma ad başarıyla güncellendi.",
+  "failedToUpdateNickname": "Takma ad güncellenemedi.",
+  "errorUpdatingNickname": "Takma ad güncellenirken hata oluştu: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Durum Mesajı",
+  "statusMessageUpdatedSuccess": "Durum mesajı başarıyla güncellendi.",
+  "failedToUpdateStatusMessage": "Durum mesajı güncellenemedi.",
+  "errorUpdatingStatusMessage": "Durum mesajı güncellenirken hata oluştu: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "E-posta yok",
+  "noStatusMessage": "Durum mesajı yok",
+  "addFriendByPhone": "Telefonla Arkadaş Ekle",
+  "enterPhoneNumberPrompt": "Lütfen bir telefon numarası girin.",
+  "phoneUserNotFound": "Kullanıcı bulunamadı.",
+  "errorSearchingUser": "Kullanıcı aranırken hata oluştu: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} başarıyla eklendi!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Arkadaş eklenemedi. Zaten arkadaşınız olabilir.",
+  "errorAddingFriend": "Arkadaş eklenirken hata oluştu: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Ara",
+  "inviteWithCount": "Davet Et ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Bildirim yok.",
+  "clearAllNotifications": "Tüm Bildirimleri Temizle",
+  "clearAllNotificationsConfirmation": "Tüm bildirimleri silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+  "allNotificationsDeleted": "Tüm bildirimler silindi.",
+  "errorDeletingNotifications": "Bildirimler silinirken hata oluştu: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Sohbet Odası",
+  "findFriendsFromContacts": "Kişilerinizden arkadaş bulun",
+  "syncContactsDescription": "Halihazırda LidyTalk kullanan arkadaşlarınızı bulmak için kişilerinizi senkronize edin.",
+  "accessContacts": "Kişilere Eriş",
+  "userIdLabel": "Kullanıcı Kimliği",
+  "phoneLabel": "Telefon",
+  "contactsLabel": "Kişiler",
+  "searchByUserIdHint": "Kullanıcı kimliğine göre ara",
+  "searchUserIdMinChars": "Aramak için en az 2 karakter yazın",
+  "noUsersFoundWithUserId": "Bu kullanıcı kimliğiyle eşleşen kullanıcı bulunamadı",
+  "noUsersFoundGeneric": "Kullanıcı bulunamadı",
+  "contactNotOnLidytalk": "{name} LidyTalk kullanmıyor veya eklenemedi.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Kullanıcı kimliğiyle arkadaş ara",
+  "searchForFriendsByPhone": "Telefon numarasıyla arkadaş ara",
+  "videoCallDeclined": "Karşı taraf görüntülü aramayı reddetti.",
+  "continueGoogle": "Google ile devam et",
+  "continueApple": "Apple ile devam et",
+  "linkGoogle": "Google hesabını bağla",
+  "linkApple": "Apple hesabını bağla",
+  "socialLinked": "Hesap bağlandı.",
+  "socialExisting": "Önce mevcut hesabınıza giriş yapın, ardından bu giriş yöntemini Ayarlar'dan bağlayın.",
+  "socialTaken": "Bu giriş yöntemi zaten başka bir hesaba bağlı.",
+  "socialProfileTaken": "Başka bir takma ad veya kullanıcı kimliği seçin.",
+  "socialUnavailable": "Bu giriş yöntemi şu anda kullanılamıyor.",
+  "replyAction": "Yanıtla",
+  "copyOriginalAndTranslation": "Orijinali ve çeviriyi kopyala",
+  "exportTextOnly": "Yalnızca metin (.txt)",
+  "exportWithMedia": "Medya ve dosyaları dahil et (.html)",
+  "deleteForEveryone": "Herkes için sil"
+}

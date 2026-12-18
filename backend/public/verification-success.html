@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JPGSHQJWJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9JPGSHQJWJ');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Email Verification Successful | LidyTalk</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 12px; background-color: #f9f9f9; }
+        h1 { color: #4CAF50; }
+        .language-selector { margin-bottom: 20px; }
+        .language-selector button { 
+            padding: 5px 10px; 
+            margin: 0 5px; 
+            cursor: pointer; 
+            background-color: #f0f0f0; 
+            border: 1px solid #ccc; 
+            border-radius: 8px; 
+        }
+        .language-selector button.active { 
+            background-color: #4CAF50; 
+            color: white; 
+            border-color: #4CAF50; 
+        }
+    </style>
+</head>
+<body>
+    <div id="lang-mount" class="language-selector"></div>
+    <div class="container">
+        <h1 id="title">✅ Email Verification Successful</h1>
+        <p id="message1">Your email address has been successfully verified.</p>
+        <p id="message2">You can now return to the app to complete login or proceed with the next steps.</p>
+        <p style="margin-top: 22px;">
+            <a href="lidytalk://verified" style="display: inline-block; padding: 10px 22px; background: #4CAF50; color: #fff; text-decoration: none; border-radius: 8px; font-weight: 600;">LidyTalk</a>
+        </p>
+    </div>
+
+    <script src="/js/support-i18n.js"></script>
+    <script>
+        window.LidySupportI18n.mountSelector(document.getElementById('lang-mount'), function (s) {
+            document.title = s.vsTitle.replace(/^✅\s*/, '') + ' | LidyTalk';
+            document.getElementById('title').textContent = s.vsTitle;
+            document.getElementById('message1').textContent = s.vsM1;
+            document.getElementById('message2').textContent = s.vsM2;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+{
+  "@@locale": "ar",
+  "appTitle": "LidyTalk",
+  "loginTitle": "تسجيل الدخول",
+  "signupTitle": "إنشاء حساب",
+  "emailHint": "البريد الإلكتروني",
+  "passwordHint": "كلمة المرور",
+  "nameHint": "الاسم الكامل",
+  "confirmPasswordHint": "تأكيد كلمة المرور",
+  "loginButton": "تسجيل الدخول",
+  "signupButton": "إنشاء حساب",
+  "forgotPassword": "هل نسيت كلمة المرور؟",
+  "noAccount": "ليس لديك حساب؟",
+  "hasAccount": "لديك حساب بالفعل؟",
+  "verifyEmail": "تحقق من بريدك الإلكتروني",
+  "verifyPhone": "التحقق من رقم الهاتف",
+  "enterDetails": "أدخل بياناتك",
+  "registrationComplete": "اكتمل التسجيل",
+  "rememberEmail": "تذكر البريد الإلكتروني",
+  "enterEmailPrompt": "أدخل عنوان بريدك الإلكتروني لتلقي رابط التحقق.",
+  "validEmailRequired": "أدخل بريدًا إلكترونيًا صالحًا",
+  "sendVerificationEmail": "إرسال بريد التحقق",
+  "emailVerificationSent": "تم إرسال رابط التحقق إلى {email}. تحقق من صندوق الوارد ومجلد البريد غير المرغوب فيه وافتح الرابط.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "بعد فتح الرابط، اضغط على الزر أدناه.",
+  "emailVerified": "لقد تحققت من بريدي الإلكتروني",
+  "resendVerificationEmail": "إعادة إرسال بريد التحقق",
+  "enterPhonePrompt": "أدخل رقم هاتفك لتلقي رمز التحقق.",
+  "phoneNumber": "رقم الهاتف",
+  "sendVerificationCode": "إرسال رمز التحقق",
+  "enterCodeSentToPhone": "أدخل الرمز المرسل إلى هاتفك:",
+  "verificationCode": "رمز التحقق (OTP)",
+  "enter6DigitCode": "أدخل الرمز المكون من 6 أرقام",
+  "enterYourDetails": "أخيرًا، أدخل بياناتك.",
+  "nameOptional": "الاسم (اختياري)",
+  "nickname": "الاسم المعروض",
+  "nicknameRequired": "أدخل اسمًا للعرض",
+  "passwordRequired": "أدخل كلمة المرور",
+  "passwordRequirements": "كلمة المرور لا تستوفي جميع المتطلبات",
+  "confirmPasswordRequired": "أكد كلمة المرور",
+  "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين",
+  "register": "تسجيل",
+  "atLeast8Chars": "8 أحرف على الأقل",
+  "containsLowercase": "تحتوي على حرف لاتيني صغير",
+  "containsNumber": "تحتوي على رقم",
+  "registrationSuccessful": "تم التسجيل بنجاح!",
+  "goToLogin": "الانتقال إلى تسجيل الدخول",
+  "delete": "حذف",
+  "cancel": "إلغاء",
+  "deleteConfirmation": "هل تريد حذف هذا العنصر؟",
+  "settingsTitle": "الإعدادات",
+  "profileTitle": "الملف الشخصي",
+  "friendsTitle": "الأصدقاء",
+  "chatsTitle": "المحادثات",
+  "notificationsTitle": "الإشعارات",
+  "themeTitle": "المظهر",
+  "darkMode": "الوضع الداكن",
+  "lightMode": "الوضع الفاتح",
+  "systemMode": "حسب النظام",
+  "language": "اللغة",
+  "logout": "تسجيل الخروج",
+  "send": "إرسال",
+  "typing": "يكتب…",
+  "online": "متصل",
+  "offline": "غير متصل",
+  "inviteFriends": "دعوة الأصدقاء",
+  "searchHint": "بحث…",
+  "noMessages": "لا توجد رسائل بعد",
+  "noFriends": "لا يوجد أصدقاء بعد",
+  "addFriend": "إضافة صديق",
+  "removeFriend": "إزالة صديق",
+  "confirm": "تأكيد",
+  "deleteAccount": "حذف الحساب",
+  "edit": "تعديل",
+  "save": "حفظ",
+  "error": "خطأ",
+  "success": "تم بنجاح",
+  "loading": "جارٍ التحميل…",
+  "retry": "إعادة المحاولة",
+  "ok": "موافق",
+  "logoutConfirmation": "هل تريد تسجيل الخروج؟",
+  "deleteAccountConfirmation": "هل تريد حذف حسابك نهائيًا؟ لا يمكن التراجع عن هذا الإجراء.",
+  "done": "تم",
+  "selectFriends": "اختيار الأصدقاء",
+  "noFriendsToInvite": "لا يوجد أصدقاء لدعوتهم",
+  "noFriendsFoundForSearch": "لم يتم العثور على أصدقاء مطابقين لبحثك.",
+  "currentParticipants": "المشاركون الحاليون",
+  "favoritesHeader": "المفضلة",
+  "friendsHeader": "الأصدقاء",
+  "videoCall": "مكالمة فيديو",
+  "startChat": "بدء محادثة",
+  "favorite": "مفضل",
+  "block": "حظر",
+  "unblock": "إلغاء الحظر",
+  "deleteFriend": "حذف الصديق",
+  "deleteFriendConfirmation": "هل تريد حذف {name}؟",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "تم حذف الصديق.",
+  "failedToDeleteFriend": "تعذر حذف الصديق.",
+  "failedToUpdateFavorite": "تعذر تحديث المفضلة.",
+  "failedToUpdateBlock": "تعذر تحديث حالة الحظر.",
+  "addFriendImplementation": "ستتوفر ميزة إضافة الأصدقاء هنا",
+  "noFriendsYet": "لا يوجد أصدقاء بعد. أضف بعض الأصدقاء!",
+  "searchFriends": "البحث عن أصدقاء…",
+  "contactsPermissionDenied": "تم رفض الوصول إلى جهات الاتصال.",
+  "failedToLoadFriends": "تعذر تحميل الأصدقاء: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "فشل التسجيل. تحقق من البيانات وحاول مجددًا.",
+  "loginFailed": "فشل تسجيل الدخول. تحقق من البريد الإلكتروني وكلمة المرور.",
+  "emailNotVerified": "البريد الإلكتروني غير مؤكد. تحقق من صندوق الوارد وأكد بريدك.",
+  "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "weakPassword": "كلمة المرور ضعيفة جدًا. استخدم كلمة مرور أقوى.",
+  "emailAlreadyInUse": "عنوان البريد الإلكتروني مستخدم في حساب آخر.",
+  "userNotFound": "لم يتم العثور على المستخدم. تحقق من البريد الإلكتروني أو أنشئ حسابًا.",
+  "networkError": "خطأ في الشبكة. تحقق من الاتصال وحاول مجددًا.",
+  "authError": "خطأ في المصادقة: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "تمت دعوة الأصدقاء!",
+  "failedToInviteFriends": "تعذرت دعوة الأصدقاء.",
+  "passwordResetEmailSent": "إذا كان الحساب موجودًا، فقد تم إرسال بريد لإعادة تعيين كلمة المرور.",
+  "passwordResetEmailFailed": "تعذر إرسال بريد إعادة تعيين كلمة المرور.",
+  "accountDeletedLogoutFailed": "تم حذف الحساب، لكن تعذر تسجيل الخروج: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "تعذر حذف الحساب. حاول مجددًا.",
+  "errorDeletingAccount": "خطأ أثناء حذف الحساب: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "تشغيل الرسائل الصوتية تلقائيًا",
+  "autoPlayAlways": "دائمًا",
+  "autoPlayHeadphonesOnly": "سماعات الرأس أو البلوتوث فقط",
+  "autoPlayOff": "إيقاف",
+  "termsOfService": "شروط الخدمة",
+  "couldNotLaunchUrl": "تعذر فتح {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "لم يتم العثور على معرف المستخدم. لا يمكن بدء المحادثة.",
+  "failedToCreateChatroom": "تعذر إنشاء المحادثة أو فتحها.",
+  "errorStartingChat": "خطأ أثناء بدء المحادثة: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "تعذر فتح الإضافة من جهات الاتصال: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "غير معروف",
+  "yesterday": "أمس",
+  "noChatsYet": "لا توجد محادثات بعد.",
+  "noMessagesYet": "لا توجد رسائل بعد",
+  "errorLoadingChats": "خطأ في تحميل المحادثات: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "تعذر الاتصال بخدمة المحادثة. حاول مجددًا.",
+  "couldNotEstablishConnection": "تعذر إنشاء اتصال بالمحادثة.",
+  "emptyChat": "محادثة فارغة",
+  "groupChat": "محادثة جماعية",
+  "chatUser": "مستخدم المحادثة",
+  "addFriendsFromContacts": "إضافة أصدقاء من جهات الاتصال",
+  "selectAll": "تحديد الكل",
+  "deselectAll": "إلغاء تحديد الكل",
+  "contactHasNoPhoneNumber": "لا يوجد رقم هاتف لجهة الاتصال.",
+  "permissionDeniedCannotLoadContacts": "تم رفض الإذن. لا يمكن تحميل جهات الاتصال.",
+  "failedToLoadContacts": "تعذر تحميل جهات الاتصال: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "لم يتم العثور على جهات اتصال على جهازك.",
+  "loadingContacts": "جارٍ تحميل جهات الاتصال…",
+  "noPhoneNumber": "لا يوجد رقم هاتف",
+  "pleaseSelectContactsToAdd": "اختر جهات الاتصال لإضافتها.",
+  "selectedContactsNoValidPhones": "جهات الاتصال المحددة لا تحتوي على أرقام هاتف صالحة.",
+  "authErrorPleaseLoginAgain": "خطأ في المصادقة. سجل الدخول مجددًا.",
+  "failedToAddFriends": "تعذرت إضافة الأصدقاء.",
+  "serverError": "خطأ في الخادم: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "لا توجد جهات اتصال محملة لإضافتها.",
+  "addAll": "إضافة الكل",
+  "addSelected": "إضافة المحدد ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "مطلوب الوصول إلى جهات الاتصال.",
+  "allowContactAccessMessage": "اسمح بالوصول إلى جهات الاتصال للعثور على أصدقائك في LidyTalk وإضافتهم بسهولة.",
+  "allowAccess": "السماح بالوصول",
+  "contactsPermissionPermanentlyDenied": "تم حظر الوصول إلى جهات الاتصال. فعّله يدويًا في الإعدادات.",
+  "settings": "الإعدادات",
+  "friendsAddedSuccessfully": "تمت إضافة {count} من الأصدقاء.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "مغادرة المحادثة",
+  "leaveChatConfirmation": "هل تريد مغادرة هذه المحادثة؟",
+  "leaveChatWarning": "لن تتمكن من الانضمام مجددًا إلا بدعوة.",
+  "leaveButton": "مغادرة",
+  "leavingChatroom": "جارٍ مغادرة المحادثة…",
+  "leftChatroomSuccess": "تمت مغادرة المحادثة.",
+  "failedToLeaveChatroom": "تعذرت مغادرة المحادثة.",
+  "errorLeavingChatroom": "خطأ أثناء مغادرة المحادثة: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "مغادرة المحادثة",
+  "returningFromInviteScreen": "العودة من شاشة الدعوة.",
+  "myProfile": "ملفي الشخصي",
+  "profileImageUpdatedSuccess": "تم تحديث صورة الملف الشخصي.",
+  "failedToUploadProfileImage": "تعذر رفع صورة الملف الشخصي.",
+  "errorUploadingImage": "خطأ أثناء رفع الصورة: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "لا يمكن أن يكون الاسم المعروض فارغًا.",
+  "nicknameUpdatedSuccess": "تم تحديث الاسم المعروض.",
+  "failedToUpdateNickname": "تعذر تحديث الاسم المعروض.",
+  "errorUpdatingNickname": "خطأ أثناء تحديث الاسم المعروض: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "رسالة الحالة",
+  "statusMessageUpdatedSuccess": "تم تحديث رسالة الحالة.",
+  "failedToUpdateStatusMessage": "تعذر تحديث رسالة الحالة.",
+  "errorUpdatingStatusMessage": "خطأ أثناء تحديث رسالة الحالة: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "لا يوجد بريد إلكتروني",
+  "noStatusMessage": "لا توجد رسالة حالة",
+  "addFriendByPhone": "إضافة صديق برقم الهاتف",
+  "enterPhoneNumberPrompt": "أدخل رقم الهاتف.",
+  "phoneUserNotFound": "لم يتم العثور على المستخدم.",
+  "errorSearchingUser": "خطأ أثناء البحث عن المستخدم: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "تمت إضافة {nickname}!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "تعذرت إضافة الصديق. قد يكون صديقك بالفعل.",
+  "errorAddingFriend": "خطأ أثناء إضافة الصديق: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "بحث",
+  "inviteWithCount": "دعوة ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "لا توجد إشعارات.",
+  "clearAllNotifications": "حذف جميع الإشعارات",
+  "clearAllNotificationsConfirmation": "هل تريد حذف جميع الإشعارات؟ لا يمكن التراجع عن هذا الإجراء.",
+  "allNotificationsDeleted": "تم حذف جميع الإشعارات.",
+  "errorDeletingNotifications": "خطأ أثناء حذف الإشعارات: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "المحادثة",
+  "findFriendsFromContacts": "العثور على أصدقاء من جهات الاتصال",
+  "syncContactsDescription": "زامن جهات اتصالك للعثور على أصدقائك الذين يستخدمون LidyTalk.",
+  "accessContacts": "الوصول إلى جهات الاتصال",
+  "userIdLabel": "معرف المستخدم",
+  "phoneLabel": "الهاتف",
+  "contactsLabel": "جهات الاتصال",
+  "searchByUserIdHint": "البحث بمعرف المستخدم",
+  "searchUserIdMinChars": "أدخل حرفين على الأقل للبحث",
+  "noUsersFoundWithUserId": "لم يتم العثور على مستخدم بهذا المعرف",
+  "noUsersFoundGeneric": "لم يتم العثور على مستخدمين",
+  "contactNotOnLidytalk": "{name} لا يستخدم LidyTalk أو تعذرت إضافته.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "البحث عن أصدقاء بمعرف المستخدم",
+  "searchForFriendsByPhone": "البحث عن أصدقاء برقم الهاتف",
+  "videoCallDeclined": "رفض الطرف الآخر مكالمة الفيديو.",
+  "continueGoogle": "المتابعة باستخدام Google",
+  "continueApple": "المتابعة باستخدام Apple",
+  "linkGoogle": "ربط حساب Google",
+  "linkApple": "ربط حساب Apple",
+  "socialLinked": "تم ربط الحساب.",
+  "socialExisting": "سجّل الدخول إلى حسابك الحالي أولًا، ثم اربط طريقة الدخول هذه من الإعدادات.",
+  "socialTaken": "طريقة الدخول هذه مرتبطة بحساب بالفعل.",
+  "socialProfileTaken": "اختر اسمًا مستعارًا آخر أو معرّف مستخدم آخر.",
+  "socialUnavailable": "طريقة الدخول هذه غير متاحة حاليًا.",
+  "replyAction": "رد",
+  "copyOriginalAndTranslation": "نسخ النص الأصلي والترجمة معًا",
+  "exportTextOnly": "النص فقط (.txt)",
+  "exportWithMedia": "تضمين الوسائط والملفات (.html)",
+  "deleteForEveryone": "حذف لدى الجميع"
+}

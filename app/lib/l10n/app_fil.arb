@@ -1,0 +1,426 @@
+{
+  "@@locale": "fil",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Mag-login",
+  "signupTitle": "Mag-sign Up",
+  "emailHint": "Email",
+  "passwordHint": "Password",
+  "nameHint": "Buong Pangalan",
+  "confirmPasswordHint": "Kumpirmahin ang Password",
+  "loginButton": "Mag-login",
+  "signupButton": "Mag-sign Up",
+  "forgotPassword": "Nakalimutan ang Password?",
+  "noAccount": "Walang account?",
+  "hasAccount": "Mayroon nang account?",
+  "verifyEmail": "I-verify ang Iyong Email",
+  "verifyPhone": "I-verify ang Numero ng Telepono",
+  "enterDetails": "Ilagay ang Iyong mga Detalye",
+  "registrationComplete": "Kumpleto na ang Pagpaparehistro",
+  "rememberEmail": "Tandaan ang Email",
+  "enterEmailPrompt": "Mangyaring ilagay ang iyong email address upang makatanggap ng verification link.",
+  "validEmailRequired": "Mangyaring maglagay ng valid na email",
+  "sendVerificationEmail": "Ipadala ang Verification Email",
+  "emailVerificationSent": "Ang verification link ay naipadala na sa {email}. Mangyaring suriin ang iyong inbox (at spam folder) at i-click ang link.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Kapag na-click mo na ang link, pindutin ang button sa ibaba.",
+  "emailVerified": "Na-verify Ko na ang Aking Email",
+  "resendVerificationEmail": "Ipadala Ulit ang Verification Email",
+  "enterPhonePrompt": "Mangyaring ilagay ang iyong numero ng telepono upang makatanggap ng verification code.",
+  "phoneNumber": "Numero ng Telepono",
+  "sendVerificationCode": "Ipadala ang Verification Code",
+  "enterCodeSentToPhone": "Ilagay ang code na ipinadala sa iyong telepono:",
+  "verificationCode": "Verification Code (OTP)",
+  "enter6DigitCode": "Mangyaring ilagay ang 6-digit na code",
+  "enterYourDetails": "Sa wakas, mangyaring ilagay ang iyong mga detalye.",
+  "nameOptional": "Pangalan (Opsyonal)",
+  "nickname": "Palayaw",
+  "nicknameRequired": "Mangyaring maglagay ng palayaw",
+  "passwordRequired": "Mangyaring maglagay ng password",
+  "passwordRequirements": "Ang password ay hindi nakakatugon sa lahat ng kinakailangan",
+  "confirmPasswordRequired": "Mangyaring kumpirmahin ang iyong password",
+  "passwordsDoNotMatch": "Hindi magkatugma ang mga password",
+  "register": "Magrehistro",
+  "atLeast8Chars": "Hindi bababa sa 8 character",
+  "containsLowercase": "Naglalaman ng lowercase na titik",
+  "containsNumber": "Naglalaman ng numero",
+  "registrationSuccessful": "Matagumpay ang Pagpaparehistro!",
+  "goToLogin": "Pumunta sa Login",
+  "delete": "Tanggalin",
+  "cancel": "Kanselahin",
+  "deleteConfirmation": "Sigurado ka bang gusto mong tanggalin ang item na ito?",
+  "settingsTitle": "Mga Setting",
+  "profileTitle": "Profile",
+  "friendsTitle": "Mga Kaibigan",
+  "chatsTitle": "Mga Chat",
+  "notificationsTitle": "Mga Notification",
+  "themeTitle": "Tema",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "systemMode": "System Mode",
+  "language": "Wika",
+  "logout": "Mag-logout",
+  "send": "Ipadala",
+  "typing": "tumutuype...",
+  "online": "Online",
+  "offline": "Offline",
+  "inviteFriends": "Mag-imbita ng mga Kaibigan",
+  "searchHint": "Maghanap...",
+  "noMessages": "Wala pang mga mensahe",
+  "noFriends": "Wala pang mga kaibigan",
+  "addFriend": "Magdagdag ng Kaibigan",
+  "removeFriend": "Tanggalin ang Kaibigan",
+  "confirm": "Kumpirmahin",
+  "deleteAccount": "Tanggalin ang Account",
+  "edit": "I-edit",
+  "save": "I-save",
+  "error": "Error",
+  "success": "Tagumpay",
+  "loading": "Naglo-load...",
+  "retry": "Subukan Muli",
+  "ok": "OK",
+  "logoutConfirmation": "Sigurado ka bang gusto mong mag-logout?",
+  "deleteAccountConfirmation": "Sigurado ka bang gusto mong permanenteng tanggalin ang iyong account? Hindi na ito maaaring bawiin.",
+  "done": "Tapos na",
+  "selectFriends": "Pumili ng mga Kaibigan",
+  "noFriendsToInvite": "Walang available na kaibigan na maiimbita",
+  "noFriendsFoundForSearch": "Walang nahanap na kaibigan para sa iyong paghahanap.",
+  "currentParticipants": "Kasalukuyang mga Kalahok",
+  "favoritesHeader": "Mga Paborito",
+  "friendsHeader": "Mga Kaibigan",
+  "videoCall": "Video Call",
+  "startChat": "Magsimula ng Chat",
+  "favorite": "Paborito",
+  "block": "I-block",
+  "unblock": "I-unblock",
+  "deleteFriend": "Tanggalin ang Kaibigan",
+  "deleteFriendConfirmation": "Sigurado ka bang gusto mong tanggalin si {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Juan Dela Cruz"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Matagumpay na natanggal ang kaibigan.",
+  "failedToDeleteFriend": "Nabigo sa pagtanggal ng kaibigan.",
+  "failedToUpdateFavorite": "Nabigo sa pag-update ng favorite status.",
+  "failedToUpdateBlock": "Nabigo sa pag-update ng block status.",
+  "addFriendImplementation": "Ang functionality ng pagdagdag ng kaibigan ay maipapatupad dito",
+  "noFriendsYet": "Wala pang mga kaibigan. Magdagdag ng ilan!",
+  "searchFriends": "Maghanap ng mga kaibigan...",
+  "contactsPermissionDenied": "Tinanggihan ang permission sa mga contact.",
+  "failedToLoadFriends": "Nabigo sa paglo-load ng mga kaibigan: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Nabigo ang pagpaparehistro. Mangyaring suriin ang mga detalye at subukan muli.",
+  "loginFailed": "Nabigo ang pag-login. Mangyaring suriin ang iyong email at password.",
+  "emailNotVerified": "Hindi na-verify ang email. Mangyaring suriin ang iyong inbox at i-verify ang iyong email.",
+  "invalidCredentials": "Invalid na email o password.",
+  "weakPassword": "Ang password ay masyadong mahina. Mangyaring gumamit ng mas malakas na password.",
+  "emailAlreadyInUse": "Ang email address ay ginagamit na ng ibang account.",
+  "userNotFound": "Hindi nahanap ang user. Mangyaring suriin ang iyong email o mag-sign up.",
+  "networkError": "Network error. Mangyaring suriin ang iyong koneksyon at subukan muli.",
+  "authError": "May naganap na error sa panahon ng authentication: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Matagumpay na naimbitahan ang mga kaibigan!",
+  "failedToInviteFriends": "Nabigo sa pag-imbita ng mga kaibigan.",
+  "passwordResetEmailSent": "Naipadala na ang password reset email (kung ang account ay umiiral).",
+  "passwordResetEmailFailed": "Nabigo sa pagpapadala ng password reset email.",
+  "accountDeletedLogoutFailed": "Natanggal ang account, ngunit nabigo ang logout: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Nabigo sa pagtanggal ng account. Mangyaring subukan muli.",
+  "errorDeletingAccount": "Error sa pagtanggal ng account: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Auto-play ng mga Audio Message",
+  "autoPlayAlways": "Palagi",
+  "autoPlayHeadphonesOnly": "Headphones/Bluetooth Lamang",
+  "autoPlayOff": "Off",
+  "termsOfService": "Mga Tuntunin ng Serbisyo",
+  "couldNotLaunchUrl": "Hindi mabukas ang {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Hindi nahanap ang User ID. Hindi magsimula ng chat.",
+  "failedToCreateChatroom": "Nabigo sa paglikha o pagkuha ng chatroom.",
+  "errorStartingChat": "Error sa pagsisimula ng chat: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Nabigo sa pagbukas ng pagdagdag mula sa mga contact: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Hindi kilala",
+  "yesterday": "Kahapon",
+  "noChatsYet": "Wala pang mga chat.",
+  "noMessagesYet": "Wala pang mga mensahe",
+  "errorLoadingChats": "Error sa paglo-load ng mga chat: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Nabigo sa pagkonekta sa chat service. Mangyaring subukan muli.",
+  "couldNotEstablishConnection": "Hindi makakonekta sa chat.",
+  "emptyChat": "Walang Laman na Chat",
+  "groupChat": "Group Chat",
+  "chatUser": "User ng Chat",
+  "addFriendsFromContacts": "Magdagdag ng mga Kaibigan mula sa Contacts",
+  "selectAll": "Piliin Lahat",
+  "deselectAll": "I-deselect Lahat",
+  "contactHasNoPhoneNumber": "Ang contact ay walang numero ng telepono.",
+  "permissionDeniedCannotLoadContacts": "Tinanggihan ang permission. Hindi ma-load ang mga contact.",
+  "failedToLoadContacts": "Nabigo sa paglo-load ng mga contact: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Walang nahanap na contact sa iyong device.",
+  "loadingContacts": "Naglo-load ng mga contact...",
+  "noPhoneNumber": "Walang numero ng telepono",
+  "pleaseSelectContactsToAdd": "Mangyaring pumili ng mga contact na idadagdag.",
+  "selectedContactsNoValidPhones": "Ang mga napiling contact ay walang valid na numero ng telepono.",
+  "authErrorPleaseLoginAgain": "Authentication error. Mangyaring mag-login muli.",
+  "failedToAddFriends": "Nabigo sa pagdagdag ng mga kaibigan.",
+  "serverError": "Server error: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Walang na-load na contact na idadagdag.",
+  "addAll": "Idagdag Lahat",
+  "addSelected": "Idagdag ang mga Napili ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Kinakailangan ang access sa contact.",
+  "allowContactAccessMessage": "Ang pagpapahintulot ng access sa contact ay nakakatulong na madaling mahanap at maidagdag ang iyong mga kaibigan sa LidyTalk.",
+  "allowAccess": "Payagan ang Access",
+  "contactsPermissionPermanentlyDenied": "Ang permission sa mga contact ay permanenteng tinanggihan. Mangyaring payagan ang access nang manu-mano sa settings.",
+  "settings": "Mga Setting",
+  "friendsAddedSuccessfully": "{count} kaibigan ang matagumpay na naidagdag.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Umalis sa Chatroom",
+  "leaveChatConfirmation": "Sigurado ka bang gusto mong umalis sa chatroom na ito?",
+  "leaveChatWarning": "Hindi ka na makakapasok muli maliban kung imbitahan ka ulit.",
+  "leaveButton": "Umalis",
+  "leavingChatroom": "Umaalis sa chatroom...",
+  "leftChatroomSuccess": "Matagumpay na umalis sa chatroom.",
+  "failedToLeaveChatroom": "Nabigo sa pag-alis sa chatroom.",
+  "errorLeavingChatroom": "Error sa pag-alis sa chatroom: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Umalis sa Chat",
+  "returningFromInviteScreen": "Bumabalik mula sa invite screen.",
+  "myProfile": "Aking Profile",
+  "profileImageUpdatedSuccess": "Matagumpay na na-update ang profile image.",
+  "failedToUploadProfileImage": "Nabigo sa pag-upload ng profile image.",
+  "errorUploadingImage": "Error sa pag-upload ng image: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Ang palayaw ay hindi maaaring walang laman.",
+  "nicknameUpdatedSuccess": "Matagumpay na na-update ang palayaw.",
+  "failedToUpdateNickname": "Nabigo sa pag-update ng palayaw.",
+  "errorUpdatingNickname": "Error sa pag-update ng palayaw: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Status Message",
+  "statusMessageUpdatedSuccess": "Matagumpay na na-update ang status message.",
+  "failedToUpdateStatusMessage": "Nabigo sa pag-update ng status message.",
+  "errorUpdatingStatusMessage": "Error sa pag-update ng status message: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Walang email",
+  "noStatusMessage": "Walang status message",
+  "addFriendByPhone": "Magdagdag ng Kaibigan gamit ang Telepono",
+  "enterPhoneNumberPrompt": "Mangyaring maglagay ng numero ng telepono.",
+  "phoneUserNotFound": "Hindi nahanap ang user.",
+  "errorSearchingUser": "Error sa paghahanap ng user: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Matagumpay na naidagdag si {nickname}!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "Juan Dela Cruz"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Nabigo sa pagdagdag ng kaibigan. Maaaring kaibigan mo na sila.",
+  "errorAddingFriend": "Error sa pagdagdag ng kaibigan: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Maghanap",
+  "inviteWithCount": "Mag-imbita ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Walang mga notification.",
+  "clearAllNotifications": "Burahin ang Lahat ng Notification",
+  "clearAllNotificationsConfirmation": "Sigurado ka bang gusto mong tanggalin ang lahat ng notification? Hindi na ito maaaring bawiin.",
+  "allNotificationsDeleted": "Ang lahat ng notification ay natanggal na.",
+  "errorDeletingNotifications": "Error sa pagtanggal ng mga notification: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Chat Room",
+  "findFriendsFromContacts": "Hanapin ang mga kaibigan mula sa contacts",
+  "syncContactsDescription": "I-sync ang iyong mga contact para mahanap ang mga kaibigan na gumagamit na ng Lidytalk.",
+  "accessContacts": "I-access ang Contacts",
+  "userIdLabel": "User ID",
+  "phoneLabel": "Telepono",
+  "contactsLabel": "Mga Contact",
+  "searchByUserIdHint": "Maghanap gamit ang User ID",
+  "searchUserIdMinChars": "Mag-type ng hindi bababa sa 2 character para maghanap",
+  "noUsersFoundWithUserId": "Walang nahanap na user gamit ang User ID na ito",
+  "noUsersFoundGeneric": "Walang nahanap na user",
+  "contactNotOnLidytalk": "Si {name} ay wala sa Lidytalk o hindi maidagdag.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Juan Dela Cruz"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Maghanap ng kaibigan gamit ang User ID",
+  "searchForFriendsByPhone": "Maghanap ng kaibigan gamit ang Phone Number",
+  "continueGoogle": "Magpatuloy gamit ang Google",
+  "continueApple": "Magpatuloy gamit ang Apple",
+  "linkGoogle": "Iugnay ang Google account",
+  "linkApple": "Iugnay ang Apple account",
+  "socialLinked": "Naiugnay na ang account.",
+  "socialExisting": "Mag-sign in muna sa dati mong account, saka iugnay ang paraang ito sa Mga Setting.",
+  "socialTaken": "Naiugnay na sa isang account ang paraang ito ng pag-sign in.",
+  "socialProfileTaken": "Pumili ng ibang palayaw o user ID.",
+  "socialUnavailable": "Hindi magagamit ngayon ang paraang ito ng pag-sign in.",
+  "videoCallDeclined": "Tinanggihan ng kausap ang video call.",
+  "replyAction": "Tumugon",
+  "copyOriginalAndTranslation": "Kopyahin ang orihinal at ang salin",
+  "exportTextOnly": "Teksto lamang (.txt)",
+  "exportWithMedia": "Isama ang media at mga file (.html)",
+  "deleteForEveryone": "I-delete para sa lahat"
+}

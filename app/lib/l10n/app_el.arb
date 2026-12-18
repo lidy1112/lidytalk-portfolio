@@ -1,0 +1,426 @@
+{
+  "@@locale": "el",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Σύνδεση",
+  "signupTitle": "Εγγραφή",
+  "emailHint": "Email",
+  "passwordHint": "Κωδικός πρόσβασης",
+  "nameHint": "Ονοματεπώνυμο",
+  "confirmPasswordHint": "Επιβεβαίωση κωδικού",
+  "loginButton": "Σύνδεση",
+  "signupButton": "Εγγραφή",
+  "forgotPassword": "Ξεχάσατε τον κωδικό;",
+  "noAccount": "Δεν έχετε λογαριασμό;",
+  "hasAccount": "Έχετε ήδη λογαριασμό;",
+  "verifyEmail": "Ελέγξτε το email σας",
+  "verifyPhone": "Επαλήθευση τηλεφώνου",
+  "enterDetails": "Εισαγάγετε τα στοιχεία σας",
+  "registrationComplete": "Η εγγραφή ολοκληρώθηκε",
+  "rememberEmail": "Απομνημόνευση email",
+  "enterEmailPrompt": "Παρακαλούμε εισαγάγετε τη διεύθυνση email σας για να λάβετε σύνδεσμο επαλήθευσης.",
+  "validEmailRequired": "Παρακαλούμε εισαγάγετε ένα έγκυρο email",
+  "sendVerificationEmail": "Αποστολή email επαλήθευσης",
+  "emailVerificationSent": "Ένας σύνδεσμος επαλήθευσης στάλθηκε στο {email}. Ελέγξτε τα εισερχόμενά σας (και τον φάκελο ανεπιθύμητων) και κάντε κλικ στον σύνδεσμο.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Αφού κάνετε κλικ στον σύνδεσμο, πατήστε το παρακάτω κουμπί.",
+  "emailVerified": "Επαλήθευσα το email μου",
+  "resendVerificationEmail": "Εκ νέου αποστολή email επαλήθευσης",
+  "enterPhonePrompt": "Παρακαλούμε εισαγάγετε τον αριθμό τηλεφώνου σας για να λάβετε κωδικό επαλήθευσης.",
+  "phoneNumber": "Αριθμός τηλεφώνου",
+  "sendVerificationCode": "Αποστολή κωδικού επαλήθευσης",
+  "enterCodeSentToPhone": "Εισαγάγετε τον κωδικό που στάλθηκε στο τηλέφωνό σας:",
+  "verificationCode": "Κωδικός επαλήθευσης (OTP)",
+  "enter6DigitCode": "Παρακαλούμε εισαγάγετε τον 6ψήφιο κωδικό",
+  "enterYourDetails": "Τέλος, παρακαλούμε εισαγάγετε τα στοιχεία σας.",
+  "nameOptional": "Όνομα (Προαιρετικό)",
+  "nickname": "Ψευδώνυμο",
+  "nicknameRequired": "Παρακαλούμε εισαγάγετε ένα ψευδώνυμο",
+  "passwordRequired": "Παρακαλούμε εισαγάγετε έναν κωδικό πρόσβασης",
+  "passwordRequirements": "Ο κωδικός πρόσβασης δεν πληροί όλες τις απαιτήσεις",
+  "confirmPasswordRequired": "Παρακαλούμε επιβεβαιώστε τον κωδικό πρόσβασης",
+  "passwordsDoNotMatch": "Οι κωδικοί πρόσβασης δεν ταιριάζουν",
+  "register": "Εγγραφή",
+  "atLeast8Chars": "Τουλάχιστον 8 χαρακτήρες",
+  "containsLowercase": "Περιέχει ένα πεζό γράμμα",
+  "containsNumber": "Περιέχει έναν αριθμό",
+  "registrationSuccessful": "Επιτυχής εγγραφή!",
+  "goToLogin": "Μετάβαση στη σύνδεση",
+  "delete": "Διαγραφή",
+  "cancel": "Ακύρωση",
+  "deleteConfirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το στοιχείο;",
+  "settingsTitle": "Ρυθμίσεις",
+  "profileTitle": "Προφίλ",
+  "friendsTitle": "Φίλοι",
+  "chatsTitle": "Συνομιλίες",
+  "notificationsTitle": "Ειδοποιήσεις",
+  "themeTitle": "Θέμα",
+  "darkMode": "Σκοτεινή λειτουργία",
+  "lightMode": "Φωτεινή λειτουργία",
+  "systemMode": "Λειτουργία συστήματος",
+  "language": "Γλώσσα",
+  "logout": "Αποσύνδεση",
+  "send": "Αποστολή",
+  "typing": "πληκτρολογεί...",
+  "online": "Συνδεδεμένος",
+  "offline": "Αποσυνδεδεμένος",
+  "inviteFriends": "Πρόσκληση φίλων",
+  "searchHint": "Αναζήτηση...",
+  "noMessages": "Δεν υπάρχουν μηνύματα ακόμα",
+  "noFriends": "Δεν υπάρχουν φίλοι ακόμα",
+  "addFriend": "Προσθήκη φίλου",
+  "removeFriend": "Αφαίρεση φίλου",
+  "confirm": "Επιβεβαίωση",
+  "deleteAccount": "Διαγραφή λογαριασμού",
+  "edit": "Επεξεργασία",
+  "save": "Αποθήκευση",
+  "error": "Σφάλμα",
+  "success": "Επιτυχία",
+  "loading": "Φόρτωση...",
+  "retry": "Επανάληψη",
+  "ok": "OK",
+  "logoutConfirmation": "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε;",
+  "deleteAccountConfirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε οριστικά τον λογαριασμό σας; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
+  "done": "Τέλος",
+  "selectFriends": "Επιλογή φίλων",
+  "noFriendsToInvite": "Δεν υπάρχουν διαθέσιμοι φίλοι για πρόσκληση",
+  "noFriendsFoundForSearch": "Δεν βρέθηκαν φίλοι για την αναζήτησή σας.",
+  "currentParticipants": "Τρέχοντες συμμετέχοντες",
+  "favoritesHeader": "Αγαπημένα",
+  "friendsHeader": "Φίλοι",
+  "videoCall": "Βιντεοκλήση",
+  "startChat": "Έναρξη συνομιλίας",
+  "favorite": "Αγαπημένο",
+  "block": "Αποκλεισμός",
+  "unblock": "Άρση αποκλεισμού",
+  "deleteFriend": "Διαγραφή φίλου",
+  "deleteFriendConfirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε τον/την {name};",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Ο φίλος διαγράφηκε με επιτυχία.",
+  "failedToDeleteFriend": "Αποτυχία διαγραφής φίλου.",
+  "failedToUpdateFavorite": "Αποτυχία ενημέρωσης κατάστασης αγαπημένου.",
+  "failedToUpdateBlock": "Αποτυχία ενημέρωσης κατάστασης αποκλεισμού.",
+  "addFriendImplementation": "Η λειτουργία προσθήκης φίλου θα υλοποιηθεί εδώ",
+  "noFriendsYet": "Δεν έχετε φίλους ακόμα. Προσθέστε μερικούς!",
+  "searchFriends": "Αναζήτηση φίλων...",
+  "contactsPermissionDenied": "Η άδεια επαφών απορρίφθηκε.",
+  "failedToLoadFriends": "Αποτυχία φόρτωσης φίλων: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Η εγγραφή απέτυχε. Ελέγξτε τα στοιχεία και δοκιμάστε ξανά.",
+  "loginFailed": "Η σύνδεση απέτυχε. Ελέγξτε το email και τον κωδικό πρόσβασης.",
+  "emailNotVerified": "Το email δεν έχει επαληθευτεί. Ελέγξτε τα εισερχόμενά σας και επαληθεύστε το email σας.",
+  "invalidCredentials": "Μη έγκυρο email ή κωδικός πρόσβασης.",
+  "weakPassword": "Ο κωδικός πρόσβασης είναι πολύ αδύναμος. Χρησιμοποιήστε έναν πιο ισχυρό κωδικό.",
+  "emailAlreadyInUse": "Η διεύθυνση email χρησιμοποιείται ήδη από άλλον λογαριασμό.",
+  "userNotFound": "Ο χρήστης δεν βρέθηκε. Ελέγξτε το email σας ή εγγραφείτε.",
+  "networkError": "Σφάλμα δικτύου. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
+  "authError": "Παρουσιάστηκε σφάλμα κατά τον έλεγχο ταυτότητας: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Οι φίλοι προσκλήθηκαν με επιτυχία!",
+  "failedToInviteFriends": "Αποτυχία πρόσκλησης φίλων.",
+  "passwordResetEmailSent": "Το email επαναφοράς κωδικού στάλθηκε (εάν υπάρχει ο λογαριασμός).",
+  "passwordResetEmailFailed": "Αποτυχία αποστολής email επαναφοράς κωδικού.",
+  "accountDeletedLogoutFailed": "Ο λογαριασμός διαγράφηκε, αλλά η αποσύνδεση απέτυχε: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Αποτυχία διαγραφής λογαριασμού. Παρακαλούμε δοκιμάστε ξανά.",
+  "errorDeletingAccount": "Σφάλμα κατά τη διαγραφή λογαριασμού: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Αυτόματη αναπαραγωγή ηχητικών μηνυμάτων",
+  "autoPlayAlways": "Πάντα",
+  "autoPlayHeadphonesOnly": "Μόνο με ακουστικά/Bluetooth",
+  "autoPlayOff": "Ανενεργό",
+  "termsOfService": "Όροι Χρήσης",
+  "couldNotLaunchUrl": "Δεν ήταν δυνατό το άνοιγμα του {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "Το αναγνωριστικό χρήστη δεν βρέθηκε. Αδυναμία έναρξης συνομιλίας.",
+  "failedToCreateChatroom": "Αποτυχία δημιουργίας ή ανάκτησης δωματίου συνομιλίας.",
+  "errorStartingChat": "Σφάλμα κατά την έναρξη συνομιλίας: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Αποτυχία ανοίγματος προσθήκης από επαφές: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Άγνωστο",
+  "yesterday": "Χθες",
+  "noChatsYet": "Δεν υπάρχουν συνομιλίες ακόμα.",
+  "noMessagesYet": "Δεν υπάρχουν μηνύματα ακόμα",
+  "errorLoadingChats": "Σφάλμα φόρτωσης συνομιλιών: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Αποτυχία σύνδεσης με την υπηρεσία συνομιλίας. Δοκιμάστε ξανά.",
+  "couldNotEstablishConnection": "Δεν ήταν δυνατή η δημιουργία σύνδεσης συνομιλίας.",
+  "emptyChat": "Κενή συνομιλία",
+  "groupChat": "Ομαδική συνομιλία",
+  "chatUser": "Χρήστης συνομιλίας",
+  "addFriendsFromContacts": "Προσθήκη φίλων από επαφές",
+  "selectAll": "Επιλογή όλων",
+  "deselectAll": "Αποεπιλογή όλων",
+  "contactHasNoPhoneNumber": "Η επαφή δεν έχει αριθμό τηλεφώνου.",
+  "permissionDeniedCannotLoadContacts": "Άρνηση άδειας. Αδυναμία φόρτωσης επαφών.",
+  "failedToLoadContacts": "Αποτυχία φόρτωσης επαφών: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "Δεν βρέθηκαν επαφές στη συσκευή σας.",
+  "loadingContacts": "Φόρτωση επαφών...",
+  "noPhoneNumber": "Χωρίς αριθμό τηλεφώνου",
+  "pleaseSelectContactsToAdd": "Επιλέξτε επαφές για προσθήκη.",
+  "selectedContactsNoValidPhones": "Οι επιλεγμένες επαφές δεν έχουν έγκυρους αριθμούς τηλεφώνου.",
+  "authErrorPleaseLoginAgain": "Σφάλμα ελέγχου ταυτότητας. Συνδεθείτε ξανά.",
+  "failedToAddFriends": "Αποτυχία προσθήκης φίλων.",
+  "serverError": "Σφάλμα διακομιστή: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Δεν υπάρχουν φορτωμένες επαφές για προσθήκη.",
+  "addAll": "Προσθήκη όλων",
+  "addSelected": "Προσθήκη επιλεγμένων ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Απαιτείται πρόσβαση στις επαφές.",
+  "allowContactAccessMessage": "Η πρόσβαση στις επαφές διευκολύνει την εύρεση και προσθήκη των φίλων σας στο LidyTalk.",
+  "allowAccess": "Να επιτραπεί η πρόσβαση",
+  "contactsPermissionPermanentlyDenied": "Η άδεια επαφών απορρίφθηκε οριστικά. Επιτρέψτε την πρόσβαση χειροκίνητα από τις ρυθμίσεις.",
+  "settings": "Ρυθμίσεις",
+  "friendsAddedSuccessfully": "Προστέθηκαν {count} φίλοι με επιτυχία.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Αποχώρηση από τη συνομιλία",
+  "leaveChatConfirmation": "Είστε βέβαιοι ότι θέλετε να αποχωρήσετε από αυτήν τη συνομιλία;",
+  "leaveChatWarning": "Δεν θα μπορείτε να συμμετάσχετε ξανά, εκτός αν προσκληθείτε εκ νέου.",
+  "leaveButton": "Αποχώρηση",
+  "leavingChatroom": "Αποχώρηση από τη συνομιλία...",
+  "leftChatroomSuccess": "Αποχωρήσατε από τη συνομιλία με επιτυχία.",
+  "failedToLeaveChatroom": "Αποτυχία αποχώρησης από τη συνομιλία.",
+  "errorLeavingChatroom": "Σφάλμα κατά την αποχώρηση από τη συνομιλία: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Αποχώρηση από συνομιλία",
+  "returningFromInviteScreen": "Επιστροφή από την οθόνη πρόσκλησης.",
+  "myProfile": "Το προφίλ μου",
+  "profileImageUpdatedSuccess": "Η εικόνα προφίλ ενημερώθηκε με επιτυχία.",
+  "failedToUploadProfileImage": "Αποτυχία μεταφόρτωσης εικόνας προφίλ.",
+  "errorUploadingImage": "Σφάλμα μεταφόρτωσης εικόνας: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Το ψευδώνυμο δεν μπορεί να είναι κενό.",
+  "nicknameUpdatedSuccess": "Το ψευδώνυμο ενημερώθηκε με επιτυχία.",
+  "failedToUpdateNickname": "Αποτυχία ενημέρωσης ψευδωνύμου.",
+  "errorUpdatingNickname": "Σφάλμα ενημέρωσης ψευδωνύμου: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Μήνυμα κατάστασης",
+  "statusMessageUpdatedSuccess": "Το μήνυμα κατάστασης ενημερώθηκε με επιτυχία.",
+  "failedToUpdateStatusMessage": "Αποτυχία ενημέρωσης μηνύματος κατάστασης.",
+  "errorUpdatingStatusMessage": "Σφάλμα ενημέρωσης μηνύματος κατάστασης: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Χωρίς email",
+  "noStatusMessage": "Χωρίς μήνυμα κατάστασης",
+  "addFriendByPhone": "Προσθήκη φίλου με τηλέφωνο",
+  "enterPhoneNumberPrompt": "Εισαγάγετε έναν αριθμό τηλεφώνου.",
+  "phoneUserNotFound": "Ο χρήστης δεν βρέθηκε.",
+  "errorSearchingUser": "Σφάλμα αναζήτησης χρήστη: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Ο/Η {nickname} προστέθηκε με επιτυχία!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Αποτυχία προσθήκης φίλου. Ίσως είστε ήδη φίλοι.",
+  "errorAddingFriend": "Σφάλμα προσθήκης φίλου: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Αναζήτηση",
+  "inviteWithCount": "Πρόσκληση ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Δεν υπάρχουν ειδοποιήσεις.",
+  "clearAllNotifications": "Εκκαθάριση όλων των ειδοποιήσεων",
+  "clearAllNotificationsConfirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλες τις ειδοποιήσεις; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
+  "allNotificationsDeleted": "Όλες οι ειδοποιήσεις διαγράφηκαν.",
+  "errorDeletingNotifications": "Σφάλμα διαγραφής ειδοποιήσεων: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Δωμάτιο συνομιλίας",
+  "findFriendsFromContacts": "Βρείτε φίλους από τις επαφές σας",
+  "syncContactsDescription": "Συγχρονίστε τις επαφές σας για να βρείτε φίλους που χρησιμοποιούν ήδη το LidyTalk.",
+  "accessContacts": "Πρόσβαση στις επαφές",
+  "userIdLabel": "ID χρήστη",
+  "phoneLabel": "Τηλέφωνο",
+  "contactsLabel": "Επαφές",
+  "searchByUserIdHint": "Αναζήτηση με ID χρήστη",
+  "searchUserIdMinChars": "Πληκτρολογήστε τουλάχιστον 2 χαρακτήρες για αναζήτηση",
+  "noUsersFoundWithUserId": "Δεν βρέθηκαν χρήστες με αυτό το ID χρήστη",
+  "noUsersFoundGeneric": "Δεν βρέθηκαν χρήστες",
+  "contactNotOnLidytalk": "Ο/Η {name} δεν είναι στο LidyTalk ή δεν μπόρεσε να προστεθεί.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Αναζήτηση φίλων με ID χρήστη",
+  "searchForFriendsByPhone": "Αναζήτηση φίλων με αριθμό τηλεφώνου",
+  "videoCallDeclined": "Ο συνομιλητής απέρριψε τη βιντεοκλήση.",
+  "continueGoogle": "Συνέχεια με Google",
+  "continueApple": "Συνέχεια με Apple",
+  "linkGoogle": "Σύνδεση λογαριασμού Google",
+  "linkApple": "Σύνδεση λογαριασμού Apple",
+  "socialLinked": "Ο λογαριασμός συνδέθηκε.",
+  "socialExisting": "Συνδεθείτε πρώτα στον υπάρχοντα λογαριασμό σας και έπειτα συνδέστε αυτήν τη μέθοδο εισόδου στις Ρυθμίσεις.",
+  "socialTaken": "Αυτή η μέθοδος σύνδεσης είναι ήδη συνδεδεμένη με έναν λογαριασμό.",
+  "socialProfileTaken": "Επιλέξτε άλλο ψευδώνυμο ή ID χρήστη.",
+  "socialUnavailable": "Αυτή η μέθοδος σύνδεσης δεν είναι διαθέσιμη αυτήν τη στιγμή.",
+  "replyAction": "Απάντηση",
+  "copyOriginalAndTranslation": "Αντιγραφή πρωτοτύπου και μετάφρασης",
+  "exportTextOnly": "Μόνο κείμενο (.txt)",
+  "exportWithMedia": "Συμπερίληψη πολυμέσων και αρχείων (.html)",
+  "deleteForEveryone": "Διαγραφή για όλους"
+}

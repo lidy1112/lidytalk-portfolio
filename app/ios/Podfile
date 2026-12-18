@@ -1,0 +1,133 @@
+# Uncomment this line to define a global platform for your project
+platform :ios, '15.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_ios_podfile_setup
+
+install! 'cocoapods', :disable_input_output_paths => true
+
+target 'Runner' do
+  use_frameworks!
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+
+    target.build_configurations.each do |config|
+      # Enable camera and microphone permission handlers for video calls.
+      config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= ['$(inherited)']
+      config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] += [
+        'PERMISSION_CAMERA=1',
+        'PERMISSION_MICROPHONE=1',
+      ]
+
+      # Bitcode 비활성화 강제
+      config.build_settings['ENABLE_BITCODE'] = 'NO'
+
+      # Xcode 16+/26 계열 explicit modules 이슈 우회
+      config.build_settings['CLANG_ENABLE_EXPLICIT_MODULES'] = 'NO'
+      config.build_settings['SWIFT_ENABLE_EXPLICIT_MODULES'] = 'NO'
+
+      # (선택 사항) Distribution 설정 강제 - 필요시 주석 해제
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
+
+  # Guard flutter_contacts 1.1.9+2 against UIScene cold launch where
+  # UIApplication.shared.delegate?.window is nil during plugin registration.
+  fc_swift = File.join(__dir__, '.symlinks', 'plugins', 'flutter_contacts', 'ios', 'Classes', 'SwiftFlutterContactsPlugin.swift')
+  if File.exist?(fc_swift)
+    real_fc = File.realpath(fc_swift)
+    src = File.read(real_fc)
+    old_block = <<~'SWIFT'
+      public class SwiftFlutterContactsPlugin: NSObject, FlutterPlugin, FlutterStreamHandler, CNContactViewControllerDelegate, CNContactPickerDelegate {
+          private let rootViewController: UIViewController
+          private var externalResult: FlutterResult?
+
+          public static func register(with registrar: FlutterPluginRegistrar) {
+              let channel = FlutterMethodChannel(
+                  name: "github.com/QuisApp/flutter_contacts",
+                  binaryMessenger: registrar.messenger()
+              )
+              let eventChannel = FlutterEventChannel(
+                  name: "github.com/QuisApp/flutter_contacts/events",
+                  binaryMessenger: registrar.messenger()
+              )
+              let rootViewController = UIApplication.shared.delegate!.window!!.rootViewController!
+              let instance = SwiftFlutterContactsPlugin(rootViewController)
+              registrar.addMethodCallDelegate(instance, channel: channel)
+              eventChannel.setStreamHandler(instance)
+          }
+
+          init(_ rootViewController: UIViewController) {
+              self.rootViewController = rootViewController
+          }
+    SWIFT
+    new_block = <<~'SWIFT'
+      public class SwiftFlutterContactsPlugin: NSObject, FlutterPlugin, FlutterStreamHandler, CNContactViewControllerDelegate, CNContactPickerDelegate {
+          private var rootViewController: UIViewController? {
+              if let root = UIApplication.shared.delegate?.window??.rootViewController {
+                  return root
+              }
+              return UIApplication.shared.connectedScenes
+                  .compactMap { $0 as? UIWindowScene }
+                  .flatMap { $0.windows }
+                  .first(where: { $0.isKeyWindow })?.rootViewController
+          }
+          private var externalResult: FlutterResult?
+
+          public static func register(with registrar: FlutterPluginRegistrar) {
+              let channel = FlutterMethodChannel(
+                  name: "github.com/QuisApp/flutter_contacts",
+                  binaryMessenger: registrar.messenger()
+              )
+              let eventChannel = FlutterEventChannel(
+                  name: "github.com/QuisApp/flutter_contacts/events",
+                  binaryMessenger: registrar.messenger()
+              )
+              let instance = SwiftFlutterContactsPlugin()
+              registrar.addMethodCallDelegate(instance, channel: channel)
+              eventChannel.setStreamHandler(instance)
+          }
+
+          override init() {
+              super.init()
+          }
+    SWIFT
+    if src.include?('UIApplication.shared.delegate!.window!!.rootViewController!')
+      patched = src.sub(old_block.rstrip, new_block.rstrip)
+      patched = patched.gsub('self.rootViewController.present(', 'self.rootViewController?.present(')
+      File.write(real_fc, patched) if patched != src
+    end
+  end
+end

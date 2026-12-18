@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lidy.lidytalk",
+      "sha256_cert_fingerprints": [
+        "4B:E8:4E:07:E4:99:DD:E0:6C:2D:5C:78:36:52:B6:42:D4:28:65:E0:C8:21:D8:27:7B:36:75:51:89:04:B6:72",
+        "A0:8D:67:B0:10:91:4B:9F:8B:B6:FC:A6:57:5B:7B:C3:E8:D7:0F:B8:97:33:38:C7:B1:34:E4:98:59:EA:20:86"
+      ]
+    }
+  }
+]

@@ -1,0 +1,426 @@
+{
+  "@@locale": "bn",
+  "appTitle": "LidyTalk",
+  "loginTitle": "লগইন",
+  "signupTitle": "সাইন আপ",
+  "emailHint": "ইমেইল",
+  "passwordHint": "পাসওয়ার্ড",
+  "nameHint": "পুরো নাম",
+  "confirmPasswordHint": "পাসওয়ার্ড নিশ্চিত করুন",
+  "loginButton": "লগইন",
+  "signupButton": "সাইন আপ",
+  "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+  "noAccount": "অ্যাকাউন্ট নেই?",
+  "hasAccount": "আগে থেকেই অ্যাকাউন্ট আছে?",
+  "verifyEmail": "আপনার ইমেইল চেক করুন",
+  "verifyPhone": "ফোন নম্বর যাচাই করুন",
+  "enterDetails": "আপনার বিবরণ দিন",
+  "registrationComplete": "নিবন্ধন সম্পূর্ণ হয়েছে",
+  "rememberEmail": "ইমেইল মনে রাখুন",
+  "enterEmailPrompt": "যাচাইকরণ লিঙ্ক পেতে অনুগ্রহ করে আপনার ইমেইল ঠিকানা লিখুন।",
+  "validEmailRequired": "অনুগ্রহ করে একটি বৈধ ইমেইল লিখুন",
+  "sendVerificationEmail": "যাচাইকরণ ইমেইল পাঠান",
+  "emailVerificationSent": "{email}-এ একটি যাচাইকরণ লিঙ্ক পাঠানো হয়েছে। অনুগ্রহ করে আপনার ইনবক্স (এবং স্প্যাম ফোল্ডার) চেক করে লিঙ্কে ক্লিক করুন।",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "লিঙ্কে ক্লিক করার পর নিচের বোতামে চাপ দিন।",
+  "emailVerified": "আমি আমার ইমেইল যাচাই করেছি",
+  "resendVerificationEmail": "যাচাইকরণ ইমেইল আবার পাঠান",
+  "enterPhonePrompt": "যাচাইকরণ কোড পেতে অনুগ্রহ করে আপনার ফোন নম্বর লিখুন।",
+  "phoneNumber": "ফোন নম্বর",
+  "sendVerificationCode": "যাচাইকরণ কোড পাঠান",
+  "enterCodeSentToPhone": "আপনার ফোনে পাঠানো কোডটি লিখুন:",
+  "verificationCode": "যাচাইকরণ কোড (OTP)",
+  "enter6DigitCode": "অনুগ্রহ করে ৬-অঙ্কের কোডটি লিখুন",
+  "enterYourDetails": "সবশেষে, অনুগ্রহ করে আপনার বিবরণ দিন।",
+  "nameOptional": "নাম (ঐচ্ছিক)",
+  "nickname": "ডাকনাম",
+  "nicknameRequired": "অনুগ্রহ করে একটি ডাকনাম লিখুন",
+  "passwordRequired": "অনুগ্রহ করে একটি পাসওয়ার্ড লিখুন",
+  "passwordRequirements": "পাসওয়ার্ডটি সব শর্ত পূরণ করে না",
+  "confirmPasswordRequired": "অনুগ্রহ করে আপনার পাসওয়ার্ড নিশ্চিত করুন",
+  "passwordsDoNotMatch": "পাসওয়ার্ড দুটি মিলছে না",
+  "register": "নিবন্ধন করুন",
+  "atLeast8Chars": "কমপক্ষে ৮টি অক্ষর",
+  "containsLowercase": "একটি ছোট হাতের অক্ষর থাকতে হবে",
+  "containsNumber": "একটি সংখ্যা থাকতে হবে",
+  "registrationSuccessful": "নিবন্ধন সফল হয়েছে!",
+  "goToLogin": "লগইনে যান",
+  "delete": "মুছুন",
+  "cancel": "বাতিল",
+  "deleteConfirmation": "আপনি কি নিশ্চিত যে আপনি এটি মুছতে চান?",
+  "settingsTitle": "সেটিংস",
+  "profileTitle": "প্রোফাইল",
+  "friendsTitle": "বন্ধুরা",
+  "chatsTitle": "চ্যাট",
+  "notificationsTitle": "বিজ্ঞপ্তি",
+  "themeTitle": "থিম",
+  "darkMode": "ডার্ক মোড",
+  "lightMode": "লাইট মোড",
+  "systemMode": "সিস্টেম মোড",
+  "language": "ভাষা",
+  "logout": "লগআউট",
+  "send": "পাঠান",
+  "typing": "লিখছেন...",
+  "online": "অনলাইন",
+  "offline": "অফলাইন",
+  "inviteFriends": "বন্ধুদের আমন্ত্রণ জানান",
+  "searchHint": "খুঁজুন...",
+  "noMessages": "এখনো কোনো বার্তা নেই",
+  "noFriends": "এখনো কোনো বন্ধু নেই",
+  "addFriend": "বন্ধু যোগ করুন",
+  "removeFriend": "বন্ধু সরান",
+  "confirm": "নিশ্চিত করুন",
+  "deleteAccount": "অ্যাকাউন্ট মুছুন",
+  "edit": "সম্পাদনা",
+  "save": "সংরক্ষণ",
+  "error": "ত্রুটি",
+  "success": "সফল",
+  "loading": "লোড হচ্ছে...",
+  "retry": "আবার চেষ্টা করুন",
+  "ok": "ঠিক আছে",
+  "logoutConfirmation": "আপনি কি নিশ্চিত যে আপনি লগআউট করতে চান?",
+  "deleteAccountConfirmation": "আপনি কি নিশ্চিত যে আপনি স্থায়ীভাবে আপনার অ্যাকাউন্ট মুছে ফেলতে চান? এই কাজটি আর ফিরিয়ে আনা যাবে না।",
+  "done": "সম্পন্ন",
+  "selectFriends": "বন্ধু নির্বাচন করুন",
+  "noFriendsToInvite": "আমন্ত্রণ জানানোর মতো কোনো বন্ধু নেই",
+  "noFriendsFoundForSearch": "আপনার অনুসন্ধানে কোনো বন্ধু পাওয়া যায়নি।",
+  "currentParticipants": "বর্তমান অংশগ্রহণকারীরা",
+  "favoritesHeader": "প্রিয়",
+  "friendsHeader": "বন্ধুরা",
+  "videoCall": "ভিডিও কল",
+  "startChat": "চ্যাট শুরু করুন",
+  "favorite": "প্রিয়",
+  "block": "ব্লক করুন",
+  "unblock": "আনব্লক করুন",
+  "deleteFriend": "বন্ধু মুছুন",
+  "deleteFriendConfirmation": "আপনি কি নিশ্চিত যে আপনি {name}-কে মুছতে চান?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "বন্ধু সফলভাবে মুছে ফেলা হয়েছে।",
+  "failedToDeleteFriend": "বন্ধু মুছতে ব্যর্থ হয়েছে।",
+  "failedToUpdateFavorite": "প্রিয় তালিকা আপডেট করতে ব্যর্থ হয়েছে।",
+  "failedToUpdateBlock": "ব্লক অবস্থা আপডেট করতে ব্যর্থ হয়েছে।",
+  "addFriendImplementation": "বন্ধু যোগ করার সুবিধা এখানে যুক্ত করা হবে",
+  "noFriendsYet": "এখনো কোনো বন্ধু নেই। যোগ করুন!",
+  "searchFriends": "বন্ধু খুঁজুন...",
+  "contactsPermissionDenied": "কন্ট্যাক্টসের অনুমতি প্রত্যাখ্যান করা হয়েছে।",
+  "failedToLoadFriends": "বন্ধুদের লোড করতে ব্যর্থ হয়েছে: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "নিবন্ধন ব্যর্থ হয়েছে। অনুগ্রহ করে তথ্য যাচাই করে আবার চেষ্টা করুন।",
+  "loginFailed": "লগইন ব্যর্থ হয়েছে। অনুগ্রহ করে আপনার ইমেইল ও পাসওয়ার্ড যাচাই করুন।",
+  "emailNotVerified": "ইমেইল যাচাই করা হয়নি। অনুগ্রহ করে আপনার ইনবক্স চেক করে ইমেইল যাচাই করুন।",
+  "invalidCredentials": "অবৈধ ইমেইল বা পাসওয়ার্ড।",
+  "weakPassword": "পাসওয়ার্ডটি খুবই দুর্বল। অনুগ্রহ করে আরও শক্তিশালী পাসওয়ার্ড ব্যবহার করুন।",
+  "emailAlreadyInUse": "এই ইমেইল ঠিকানাটি ইতিমধ্যে অন্য একটি অ্যাকাউন্টে ব্যবহৃত হচ্ছে।",
+  "userNotFound": "ব্যবহারকারী পাওয়া যায়নি। অনুগ্রহ করে আপনার ইমেইল যাচাই করুন বা সাইন আপ করুন।",
+  "networkError": "নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে আপনার সংযোগ যাচাই করে আবার চেষ্টা করুন।",
+  "authError": "প্রমাণীকরণের সময় একটি ত্রুটি ঘটেছে: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "বন্ধুদের সফলভাবে আমন্ত্রণ জানানো হয়েছে!",
+  "failedToInviteFriends": "বন্ধুদের আমন্ত্রণ জানাতে ব্যর্থ হয়েছে।",
+  "passwordResetEmailSent": "পাসওয়ার্ড রিসেট ইমেইল পাঠানো হয়েছে (যদি অ্যাকাউন্ট থাকে)।",
+  "passwordResetEmailFailed": "পাসওয়ার্ড রিসেট ইমেইল পাঠাতে ব্যর্থ হয়েছে।",
+  "accountDeletedLogoutFailed": "অ্যাকাউন্ট মুছে ফেলা হয়েছে, কিন্তু লগআউট ব্যর্থ হয়েছে: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "অ্যাকাউন্ট মুছতে ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
+  "errorDeletingAccount": "অ্যাকাউন্ট মুছতে ত্রুটি: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "অডিও বার্তা স্বয়ংক্রিয়ভাবে চালান",
+  "autoPlayAlways": "সর্বদা",
+  "autoPlayHeadphonesOnly": "শুধুমাত্র হেডফোন/ব্লুটুথে",
+  "autoPlayOff": "বন্ধ",
+  "termsOfService": "পরিষেবার শর্তাবলী",
+  "couldNotLaunchUrl": "{url} খোলা যায়নি",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ইউজার আইডি পাওয়া যায়নি। চ্যাট শুরু করা যাচ্ছে না।",
+  "failedToCreateChatroom": "চ্যাটরুম তৈরি বা পেতে ব্যর্থ হয়েছে।",
+  "errorStartingChat": "চ্যাট শুরু করতে ত্রুটি: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "কন্ট্যাক্টস থেকে যোগ করার পর্দা খুলতে ব্যর্থ হয়েছে: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "অজানা",
+  "yesterday": "গতকাল",
+  "noChatsYet": "এখনো কোনো চ্যাট নেই।",
+  "noMessagesYet": "এখনো কোনো বার্তা নেই",
+  "errorLoadingChats": "চ্যাট লোড করতে ত্রুটি: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "চ্যাট পরিষেবায় সংযোগ করতে ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।",
+  "couldNotEstablishConnection": "চ্যাট সংযোগ স্থাপন করা যায়নি।",
+  "emptyChat": "খালি চ্যাট",
+  "groupChat": "গ্রুপ চ্যাট",
+  "chatUser": "চ্যাট ব্যবহারকারী",
+  "addFriendsFromContacts": "কন্ট্যাক্টস থেকে বন্ধু যোগ করুন",
+  "selectAll": "সব নির্বাচন করুন",
+  "deselectAll": "সব নির্বাচন বাতিল করুন",
+  "contactHasNoPhoneNumber": "কন্ট্যাক্টে কোনো ফোন নম্বর নেই।",
+  "permissionDeniedCannotLoadContacts": "অনুমতি প্রত্যাখ্যান করা হয়েছে। কন্ট্যাক্টস লোড করা যাচ্ছে না।",
+  "failedToLoadContacts": "কন্ট্যাক্টস লোড করতে ব্যর্থ হয়েছে: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "আপনার ডিভাইসে কোনো কন্ট্যাক্ট পাওয়া যায়নি।",
+  "loadingContacts": "কন্ট্যাক্টস লোড হচ্ছে...",
+  "noPhoneNumber": "কোনো ফোন নম্বর নেই",
+  "pleaseSelectContactsToAdd": "যোগ করার জন্য অনুগ্রহ করে কন্ট্যাক্ট নির্বাচন করুন।",
+  "selectedContactsNoValidPhones": "নির্বাচিত কন্ট্যাক্টগুলোতে কোনো বৈধ ফোন নম্বর নেই।",
+  "authErrorPleaseLoginAgain": "প্রমাণীকরণ ত্রুটি। অনুগ্রহ করে আবার লগইন করুন।",
+  "failedToAddFriends": "বন্ধু যোগ করতে ব্যর্থ হয়েছে।",
+  "serverError": "সার্ভার ত্রুটি: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "যোগ করার জন্য কোনো কন্ট্যাক্ট লোড করা হয়নি।",
+  "addAll": "সব যোগ করুন",
+  "addSelected": "নির্বাচিতগুলো যোগ করুন ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "কন্ট্যাক্টস অ্যাক্সেস প্রয়োজন।",
+  "allowContactAccessMessage": "কন্ট্যাক্টস অ্যাক্সেসের অনুমতি দিলে আপনার LidyTalk বন্ধুদের খুঁজে পেতে ও যোগ করতে সুবিধা হয়।",
+  "allowAccess": "অনুমতি দিন",
+  "contactsPermissionPermanentlyDenied": "কন্ট্যাক্টসের অনুমতি স্থায়ীভাবে প্রত্যাখ্যান করা হয়েছে। অনুগ্রহ করে সেটিংস থেকে ম্যানুয়ালি অনুমতি দিন।",
+  "settings": "সেটিংস",
+  "friendsAddedSuccessfully": "{count} জন বন্ধু সফলভাবে যোগ করা হয়েছে।",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "চ্যাটরুম ত্যাগ করুন",
+  "leaveChatConfirmation": "আপনি কি নিশ্চিত যে আপনি এই চ্যাটরুমটি ছেড়ে যেতে চান?",
+  "leaveChatWarning": "পুনরায় আমন্ত্রণ না পেলে আপনি আর যোগ দিতে পারবেন না।",
+  "leaveButton": "ছেড়ে যান",
+  "leavingChatroom": "চ্যাটরুম ছাড়া হচ্ছে...",
+  "leftChatroomSuccess": "সফলভাবে চ্যাটরুম ছেড়ে গেছেন।",
+  "failedToLeaveChatroom": "চ্যাটরুম ছাড়তে ব্যর্থ হয়েছে।",
+  "errorLeavingChatroom": "চ্যাটরুম ছাড়তে ত্রুটি: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "চ্যাট ছাড়ুন",
+  "returningFromInviteScreen": "আমন্ত্রণ স্ক্রিন থেকে ফিরে আসা হচ্ছে।",
+  "myProfile": "আমার প্রোফাইল",
+  "profileImageUpdatedSuccess": "প্রোফাইল ছবি সফলভাবে আপডেট হয়েছে।",
+  "failedToUploadProfileImage": "প্রোফাইল ছবি আপলোড করতে ব্যর্থ হয়েছে।",
+  "errorUploadingImage": "ছবি আপলোড করতে ত্রুটি: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "ডাকনাম খালি রাখা যাবে না।",
+  "nicknameUpdatedSuccess": "ডাকনাম সফলভাবে আপডেট হয়েছে।",
+  "failedToUpdateNickname": "ডাকনাম আপডেট করতে ব্যর্থ হয়েছে।",
+  "errorUpdatingNickname": "ডাকনাম আপডেট করতে ত্রুটি: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "স্ট্যাটাস বার্তা",
+  "statusMessageUpdatedSuccess": "স্ট্যাটাস বার্তা সফলভাবে আপডেট হয়েছে।",
+  "failedToUpdateStatusMessage": "স্ট্যাটাস বার্তা আপডেট করতে ব্যর্থ হয়েছে।",
+  "errorUpdatingStatusMessage": "স্ট্যাটাস বার্তা আপডেট করতে ত্রুটি: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "কোনো ইমেইল নেই",
+  "noStatusMessage": "কোনো স্ট্যাটাস বার্তা নেই",
+  "addFriendByPhone": "ফোন নম্বর দিয়ে বন্ধু যোগ করুন",
+  "enterPhoneNumberPrompt": "অনুগ্রহ করে একটি ফোন নম্বর লিখুন।",
+  "phoneUserNotFound": "ব্যবহারকারী পাওয়া যায়নি।",
+  "errorSearchingUser": "ব্যবহারকারী খুঁজতে ত্রুটি: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} সফলভাবে যোগ হয়েছেন!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "বন্ধু যোগ করতে ব্যর্থ হয়েছে। তিনি হয়তো ইতিমধ্যেই আপনার বন্ধু।",
+  "errorAddingFriend": "বন্ধু যোগ করতে ত্রুটি: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "খুঁজুন",
+  "inviteWithCount": "আমন্ত্রণ ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "কোনো বিজ্ঞপ্তি নেই।",
+  "clearAllNotifications": "সব বিজ্ঞপ্তি মুছুন",
+  "clearAllNotificationsConfirmation": "আপনি কি নিশ্চিত যে আপনি সব বিজ্ঞপ্তি মুছে ফেলতে চান? এই কাজটি ফিরিয়ে আনা যাবে না।",
+  "allNotificationsDeleted": "সব বিজ্ঞপ্তি মুছে ফেলা হয়েছে।",
+  "errorDeletingNotifications": "বিজ্ঞপ্তি মুছতে ত্রুটি: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "চ্যাটরুম",
+  "findFriendsFromContacts": "আপনার কন্ট্যাক্টস থেকে বন্ধু খুঁজুন",
+  "syncContactsDescription": "ইতিমধ্যে LidyTalk ব্যবহার করছেন এমন বন্ধুদের খুঁজে পেতে আপনার কন্ট্যাক্টস সিঙ্ক করুন।",
+  "accessContacts": "কন্ট্যাক্টস অ্যাক্সেস করুন",
+  "userIdLabel": "ইউজার আইডি",
+  "phoneLabel": "ফোন",
+  "contactsLabel": "কন্ট্যাক্টস",
+  "searchByUserIdHint": "ইউজার আইডি দিয়ে খুঁজুন",
+  "searchUserIdMinChars": "খুঁজতে কমপক্ষে ২টি অক্ষর টাইপ করুন",
+  "noUsersFoundWithUserId": "এই ইউজার আইডি দিয়ে কোনো ব্যবহারকারী পাওয়া যায়নি",
+  "noUsersFoundGeneric": "কোনো ব্যবহারকারী পাওয়া যায়নি",
+  "contactNotOnLidytalk": "{name} LidyTalk-এ নেই অথবা যোগ করা যায়নি।",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "ইউজার আইডি দিয়ে বন্ধু খুঁজুন",
+  "searchForFriendsByPhone": "ফোন নম্বর দিয়ে বন্ধু খুঁজুন",
+  "videoCallDeclined": "অপর পক্ষ ভিডিও কল প্রত্যাখ্যান করেছেন।",
+  "continueGoogle": "Google দিয়ে চালিয়ে যান",
+  "continueApple": "Apple দিয়ে চালিয়ে যান",
+  "linkGoogle": "Google অ্যাকাউন্ট লিঙ্ক করুন",
+  "linkApple": "Apple অ্যাকাউন্ট লিঙ্ক করুন",
+  "socialLinked": "অ্যাকাউন্ট লিঙ্ক হয়েছে।",
+  "socialExisting": "প্রথমে আপনার বিদ্যমান অ্যাকাউন্টে সাইন ইন করুন, তারপর সেটিংস থেকে এই লগইন পদ্ধতিটি লিঙ্ক করুন।",
+  "socialTaken": "এই লগইন পদ্ধতিটি ইতিমধ্যে অন্য একটি অ্যাকাউন্টের সাথে লিঙ্ক করা আছে।",
+  "socialProfileTaken": "অন্য একটি ডাকনাম বা ইউজার আইডি বেছে নিন।",
+  "socialUnavailable": "এই লগইন পদ্ধতিটি বর্তমানে অনুপলব্ধ।",
+  "replyAction": "উত্তর দিন",
+  "copyOriginalAndTranslation": "মূল বার্তা ও অনুবাদ কপি করুন",
+  "exportTextOnly": "শুধুমাত্র টেক্সট (.txt)",
+  "exportWithMedia": "মিডিয়া ও ফাইলসহ (.html)",
+  "deleteForEveryone": "সবার জন্য মুছুন"
+}

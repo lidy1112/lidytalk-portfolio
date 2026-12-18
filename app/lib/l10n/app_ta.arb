@@ -1,0 +1,426 @@
+{
+  "@@locale": "ta",
+  "appTitle": "LidyTalk",
+  "loginTitle": "உள்நுழைக",
+  "signupTitle": "பதிவு செய்க",
+  "emailHint": "மின்னஞ்சல்",
+  "passwordHint": "கடவுச்சொல்",
+  "nameHint": "முழுப் பெயர்",
+  "confirmPasswordHint": "கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+  "loginButton": "உள்நுழைக",
+  "signupButton": "பதிவு செய்க",
+  "forgotPassword": "கடவுச்சொல்லை மறந்துவிட்டீர்களா?",
+  "noAccount": "கணக்கு இல்லையா?",
+  "hasAccount": "ஏற்கனவே கணக்கு உள்ளதா?",
+  "verifyEmail": "உங்கள் மின்னஞ்சலைச் சரிபார்க்கவும்",
+  "verifyPhone": "தொலைபேசி எண்ணைச் சரிபார்க்கவும்",
+  "enterDetails": "உங்கள் விவரங்களை உள்ளிடவும்",
+  "registrationComplete": "பதிவு முடிந்தது",
+  "rememberEmail": "மின்னஞ்சலை நினைவில் கொள்க",
+  "enterEmailPrompt": "சரிபார்ப்பு இணைப்பைப் பெற உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடவும்.",
+  "validEmailRequired": "சரியான மின்னஞ்சலை உள்ளிடவும்",
+  "sendVerificationEmail": "சரிபார்ப்பு மின்னஞ்சலை அனுப்பு",
+  "emailVerificationSent": "{email} க்கு சரிபார்ப்பு இணைப்பு அனுப்பப்பட்டுள்ளது. உங்கள் இன்பாக்ஸ் (மற்றும் ஸ்பேம் கோப்புறை) சரிபார்த்து இணைப்பைக் கிளிக் செய்யவும்.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "இணைப்பைக் கிளிக் செய்த பிறகு, கீழே உள்ள பொத்தானை அழுத்தவும்.",
+  "emailVerified": "என் மின்னஞ்சலைச் சரிபார்த்துவிட்டேன்",
+  "resendVerificationEmail": "சரிபார்ப்பு மின்னஞ்சலை மீண்டும் அனுப்பு",
+  "enterPhonePrompt": "சரிபார்ப்புக் குறியீட்டைப் பெற உங்கள் தொலைபேசி எண்ணை உள்ளிடவும்.",
+  "phoneNumber": "தொலைபேசி எண்",
+  "sendVerificationCode": "சரிபார்ப்புக் குறியீட்டை அனுப்பு",
+  "enterCodeSentToPhone": "உங்கள் தொலைபேசிக்கு அனுப்பப்பட்ட குறியீட்டை உள்ளிடவும்:",
+  "verificationCode": "சரிபார்ப்புக் குறியீடு (OTP)",
+  "enter6DigitCode": "6 இலக்கக் குறியீட்டை உள்ளிடவும்",
+  "enterYourDetails": "இறுதியாக, உங்கள் விவரங்களை உள்ளிடவும்.",
+  "nameOptional": "பெயர் (விருப்பத்தேர்வு)",
+  "nickname": "புனைப்பெயர்",
+  "nicknameRequired": "புனைப்பெயரை உள்ளிடவும்",
+  "passwordRequired": "கடவுச்சொல்லை உள்ளிடவும்",
+  "passwordRequirements": "கடவுச்சொல் அனைத்து நிபந்தனைகளையும் பூர்த்தி செய்யவில்லை",
+  "confirmPasswordRequired": "உங்கள் கடவுச்சொல்லை உறுதிப்படுத்தவும்",
+  "passwordsDoNotMatch": "கடவுச்சொற்கள் பொருந்தவில்லை",
+  "register": "பதிவு செய்",
+  "atLeast8Chars": "குறைந்தது 8 எழுத்துக்கள்",
+  "containsLowercase": "ஒரு சிறிய எழுத்து இருக்க வேண்டும்",
+  "containsNumber": "ஒரு எண் இருக்க வேண்டும்",
+  "registrationSuccessful": "பதிவு வெற்றிகரமாக முடிந்தது!",
+  "goToLogin": "உள்நுழைவுப் பக்கத்திற்குச் செல்லவும்",
+  "delete": "நீக்கு",
+  "cancel": "ரத்து செய்",
+  "deleteConfirmation": "இதை நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+  "settingsTitle": "அமைப்புகள்",
+  "profileTitle": "சுயவிவரம்",
+  "friendsTitle": "நண்பர்கள்",
+  "chatsTitle": "அரட்டைகள்",
+  "notificationsTitle": "அறிவிப்புகள்",
+  "themeTitle": "தீம்",
+  "darkMode": "இருண்ட பயன்முறை",
+  "lightMode": "ஒளி பயன்முறை",
+  "systemMode": "கணினி பயன்முறை",
+  "language": "மொழி",
+  "logout": "வெளியேறு",
+  "send": "அனுப்பு",
+  "typing": "தட்டச்சு செய்கிறார்...",
+  "online": "ஆன்லைன்",
+  "offline": "ஆஃப்லைன்",
+  "inviteFriends": "நண்பர்களை அழைக்கவும்",
+  "searchHint": "தேடு...",
+  "noMessages": "இதுவரை செய்திகள் இல்லை",
+  "noFriends": "இதுவரை நண்பர்கள் இல்லை",
+  "addFriend": "நண்பரைச் சேர்",
+  "removeFriend": "நண்பரை நீக்கு",
+  "confirm": "உறுதி செய்",
+  "deleteAccount": "கணக்கை நீக்கு",
+  "edit": "திருத்து",
+  "save": "சேமி",
+  "error": "பிழை",
+  "success": "வெற்றி",
+  "loading": "ஏற்றுகிறது...",
+  "retry": "மீண்டும் முயற்சிக்கவும்",
+  "ok": "சரி",
+  "logoutConfirmation": "நிச்சயமாக வெளியேற விரும்புகிறீர்களா?",
+  "deleteAccountConfirmation": "உங்கள் கணக்கை நிரந்தரமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலைத் திரும்பப் பெற முடியாது.",
+  "done": "முடிந்தது",
+  "selectFriends": "நண்பர்களைத் தேர்ந்தெடுக்கவும்",
+  "noFriendsToInvite": "அழைக்க நண்பர்கள் யாரும் இல்லை",
+  "noFriendsFoundForSearch": "உங்கள் தேடலுக்கு நண்பர்கள் யாரும் கிடைக்கவில்லை.",
+  "currentParticipants": "தற்போதைய பங்கேற்பாளர்கள்",
+  "favoritesHeader": "பிடித்தவை",
+  "friendsHeader": "நண்பர்கள்",
+  "videoCall": "வீடியோ அழைப்பு",
+  "startChat": "அரட்டையைத் தொடங்கு",
+  "favorite": "பிடித்தது",
+  "block": "தடு",
+  "unblock": "தடையை நீக்கு",
+  "deleteFriend": "நண்பரை நீக்கு",
+  "deleteFriendConfirmation": "{name}-ஐ நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "நண்பர் வெற்றிகரமாக நீக்கப்பட்டார்.",
+  "failedToDeleteFriend": "நண்பரை நீக்க முடியவில்லை.",
+  "failedToUpdateFavorite": "பிடித்த நிலையைப் புதுப்பிக்க முடியவில்லை.",
+  "failedToUpdateBlock": "தடுப்பு நிலையைப் புதுப்பிக்க முடியவில்லை.",
+  "addFriendImplementation": "நண்பரைச் சேர்க்கும் வசதி இங்கே செயல்படுத்தப்படும்",
+  "noFriendsYet": "இதுவரை நண்பர்கள் இல்லை. சிலரைச் சேர்க்கவும்!",
+  "searchFriends": "நண்பர்களைத் தேடு...",
+  "contactsPermissionDenied": "தொடர்புகளுக்கான அனுமதி மறுக்கப்பட்டது.",
+  "failedToLoadFriends": "நண்பர்களை ஏற்ற முடியவில்லை: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "பதிவு தோல்வியடைந்தது. விவரங்களைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+  "loginFailed": "உள்நுழைவு தோல்வியடைந்தது. உங்கள் மின்னஞ்சல் மற்றும் கடவுச்சொல்லைச் சரிபார்க்கவும்.",
+  "emailNotVerified": "மின்னஞ்சல் சரிபார்க்கப்படவில்லை. உங்கள் இன்பாக்ஸைச் சரிபார்த்து மின்னஞ்சலை உறுதிப்படுத்தவும்.",
+  "invalidCredentials": "தவறான மின்னஞ்சல் அல்லது கடவுச்சொல்.",
+  "weakPassword": "கடவுச்சொல் மிகவும் வலிமையற்றது. வலிமையான கடவுச்சொல்லைப் பயன்படுத்தவும்.",
+  "emailAlreadyInUse": "இந்த மின்னஞ்சல் முகவரி ஏற்கனவே மற்றொரு கணக்கில் பயன்படுத்தப்படுகிறது.",
+  "userNotFound": "பயனர் கிடைக்கவில்லை. உங்கள் மின்னஞ்சலைச் சரிபார்க்கவும் அல்லது பதிவு செய்யவும்.",
+  "networkError": "பிணையப் பிழை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+  "authError": "அங்கீகாரத்தின்போது பிழை ஏற்பட்டது: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "நண்பர்கள் வெற்றிகரமாக அழைக்கப்பட்டனர்!",
+  "failedToInviteFriends": "நண்பர்களை அழைக்க முடியவில்லை.",
+  "passwordResetEmailSent": "கடவுச்சொல் மீட்டமைப்பு மின்னஞ்சல் அனுப்பப்பட்டது (கணக்கு இருந்தால்).",
+  "passwordResetEmailFailed": "கடவுச்சொல் மீட்டமைப்பு மின்னஞ்சலை அனுப்ப முடியவில்லை.",
+  "accountDeletedLogoutFailed": "கணக்கு நீக்கப்பட்டது, ஆனால் வெளியேற முடியவில்லை: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "கணக்கை நீக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
+  "errorDeletingAccount": "கணக்கை நீக்குவதில் பிழை: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "ஆடியோ செய்திகளைத் தானாக இயக்கு",
+  "autoPlayAlways": "எப்போதும்",
+  "autoPlayHeadphonesOnly": "ஹெட்ஃபோன்கள்/புளூடூத் மட்டும்",
+  "autoPlayOff": "முடக்கு",
+  "termsOfService": "சேவை விதிமுறைகள்",
+  "couldNotLaunchUrl": "{url}-ஐத் திறக்க முடியவில்லை",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "பயனர் ஐடி கிடைக்கவில்லை. அரட்டையைத் தொடங்க முடியவில்லை.",
+  "failedToCreateChatroom": "அரட்டை அறையை உருவாக்கவோ பெறவோ முடியவில்லை.",
+  "errorStartingChat": "அரட்டையைத் தொடங்குவதில் பிழை: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "தொடர்புகளிலிருந்து சேர்க்கும் பக்கத்தைத் திறக்க முடியவில்லை: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "தெரியாதது",
+  "yesterday": "நேற்று",
+  "noChatsYet": "இதுவரை அரட்டைகள் இல்லை.",
+  "noMessagesYet": "இதுவரை செய்திகள் இல்லை",
+  "errorLoadingChats": "அரட்டைகளை ஏற்றுவதில் பிழை: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "அரட்டைச் சேவையுடன் இணைக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
+  "couldNotEstablishConnection": "அரட்டை இணைப்பை ஏற்படுத்த முடியவில்லை.",
+  "emptyChat": "காலியான அரட்டை",
+  "groupChat": "குழு அரட்டை",
+  "chatUser": "அரட்டைப் பயனர்",
+  "addFriendsFromContacts": "தொடர்புகளிலிருந்து நண்பர்களைச் சேர்",
+  "selectAll": "அனைத்தையும் தேர்ந்தெடு",
+  "deselectAll": "அனைத்தையும் நீக்கு",
+  "contactHasNoPhoneNumber": "தொடர்பில் தொலைபேசி எண் இல்லை.",
+  "permissionDeniedCannotLoadContacts": "அனுமதி மறுக்கப்பட்டது. தொடர்புகளை ஏற்ற முடியவில்லை.",
+  "failedToLoadContacts": "தொடர்புகளை ஏற்ற முடியவில்லை: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "உங்கள் சாதனத்தில் தொடர்புகள் எதுவும் கிடைக்கவில்லை.",
+  "loadingContacts": "தொடர்புகள் ஏற்றப்படுகின்றன...",
+  "noPhoneNumber": "தொலைபேசி எண் இல்லை",
+  "pleaseSelectContactsToAdd": "சேர்க்க வேண்டிய தொடர்புகளைத் தேர்ந்தெடுக்கவும்.",
+  "selectedContactsNoValidPhones": "தேர்ந்தெடுக்கப்பட்ட தொடர்புகளில் சரியான தொலைபேசி எண்கள் இல்லை.",
+  "authErrorPleaseLoginAgain": "அங்கீகாரப் பிழை. மீண்டும் உள்நுழையவும்.",
+  "failedToAddFriends": "நண்பர்களைச் சேர்க்க முடியவில்லை.",
+  "serverError": "சேவையகப் பிழை: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "சேர்ப்பதற்குத் தொடர்புகள் எதுவும் ஏற்றப்படவில்லை.",
+  "addAll": "அனைத்தையும் சேர்",
+  "addSelected": "தேர்ந்தெடுத்ததைச் சேர் ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "தொடர்பு அணுகல் தேவை.",
+  "allowContactAccessMessage": "தொடர்பு அணுகலை அனுமதிப்பது உங்கள் LidyTalk நண்பர்களைக் கண்டறிந்து சேர்ப்பதை எளிதாக்குகிறது.",
+  "allowAccess": "அணுகலை அனுமதி",
+  "contactsPermissionPermanentlyDenied": "தொடர்புகளுக்கான அனுமதி நிரந்தரமாக மறுக்கப்பட்டது. அமைப்புகளில் கைமுறையாக அனுமதி வழங்கவும்.",
+  "settings": "அமைப்புகள்",
+  "friendsAddedSuccessfully": "{count} நண்பர்கள் வெற்றிகரமாகச் சேர்க்கப்பட்டனர்.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "அரட்டை அறையை விட்டு வெளியேறு",
+  "leaveChatConfirmation": "இந்த அரட்டை அறையை விட்டு நிச்சயமாக வெளியேற விரும்புகிறீர்களா?",
+  "leaveChatWarning": "மீண்டும் அழைக்கப்பட்டால் தவிர உங்களால் மீண்டும் சேர முடியாது.",
+  "leaveButton": "வெளியேறு",
+  "leavingChatroom": "அரட்டை அறையை விட்டு வெளியேறுகிறது...",
+  "leftChatroomSuccess": "அரட்டை அறையை விட்டு வெற்றிகரமாக வெளியேறினீர்கள்.",
+  "failedToLeaveChatroom": "அரட்டை அறையை விட்டு வெளியேற முடியவில்லை.",
+  "errorLeavingChatroom": "அரட்டை அறையை விட்டு வெளியேறுவதில் பிழை: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "அரட்டையிலிருந்து வெளியேறு",
+  "returningFromInviteScreen": "அழைப்புத் திரையிலிருந்து திரும்புகிறது.",
+  "myProfile": "என் சுயவிவரம்",
+  "profileImageUpdatedSuccess": "சுயவிவரப் படம் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது.",
+  "failedToUploadProfileImage": "சுயவிவரப் படத்தைப் பதிவேற்ற முடியவில்லை.",
+  "errorUploadingImage": "படத்தைப் பதிவேற்றுவதில் பிழை: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "புனைப்பெயர் காலியாக இருக்கக் கூடாது.",
+  "nicknameUpdatedSuccess": "புனைப்பெயர் வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது.",
+  "failedToUpdateNickname": "புனைப்பெயரைப் புதுப்பிக்க முடியவில்லை.",
+  "errorUpdatingNickname": "புனைப்பெயரைப் புதுப்பிப்பதில் பிழை: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "நிலைச் செய்தி",
+  "statusMessageUpdatedSuccess": "நிலைச் செய்தி வெற்றிகரமாகப் புதுப்பிக்கப்பட்டது.",
+  "failedToUpdateStatusMessage": "நிலைச் செய்தியைப் புதுப்பிக்க முடியவில்லை.",
+  "errorUpdatingStatusMessage": "நிலைச் செய்தியைப் புதுப்பிப்பதில் பிழை: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "மின்னஞ்சல் இல்லை",
+  "noStatusMessage": "நிலைச் செய்தி இல்லை",
+  "addFriendByPhone": "தொலைபேசி மூலம் நண்பரைச் சேர்",
+  "enterPhoneNumberPrompt": "தொலைபேசி எண்ணை உள்ளிடவும்.",
+  "phoneUserNotFound": "பயனர் கிடைக்கவில்லை.",
+  "errorSearchingUser": "பயனரைத் தேடுவதில் பிழை: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname} வெற்றிகரமாகச் சேர்க்கப்பட்டார்!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "நண்பரைச் சேர்க்க முடியவில்லை. அவர் ஏற்கனவே உங்கள் நண்பராக இருக்கலாம்.",
+  "errorAddingFriend": "நண்பரைச் சேர்ப்பதில் பிழை: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "தேடு",
+  "inviteWithCount": "அழை ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "அறிவிப்புகள் இல்லை.",
+  "clearAllNotifications": "அனைத்து அறிவிப்புகளையும் அழி",
+  "clearAllNotificationsConfirmation": "அனைத்து அறிவிப்புகளையும் நிச்சயமாக நீக்க விரும்புகிறீர்களா? இந்தச் செயலைத் திரும்பப் பெற முடியாது.",
+  "allNotificationsDeleted": "அனைத்து அறிவிப்புகளும் நீக்கப்பட்டன.",
+  "errorDeletingNotifications": "அறிவிப்புகளை நீக்குவதில் பிழை: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "அரட்டை அறை",
+  "findFriendsFromContacts": "உங்கள் தொடர்புகளிலிருந்து நண்பர்களைக் கண்டறியவும்",
+  "syncContactsDescription": "ஏற்கனவே LidyTalk பயன்படுத்தும் நண்பர்களைக் கண்டறிய உங்கள் தொடர்புகளை ஒத்திசைக்கவும்.",
+  "accessContacts": "தொடர்புகளை அணுகு",
+  "userIdLabel": "பயனர் ஐடி",
+  "phoneLabel": "தொலைபேசி",
+  "contactsLabel": "தொடர்புகள்",
+  "searchByUserIdHint": "பயனர் ஐடி மூலம் தேடு",
+  "searchUserIdMinChars": "தேட குறைந்தது 2 எழுத்துக்களைத் தட்டச்சு செய்யவும்",
+  "noUsersFoundWithUserId": "இந்தப் பயனர் ஐடியுடன் பயனர்கள் யாரும் கிடைக்கவில்லை",
+  "noUsersFoundGeneric": "பயனர்கள் யாரும் கிடைக்கவில்லை",
+  "contactNotOnLidytalk": "{name} LidyTalk-இல் இல்லை அல்லது சேர்க்க முடியவில்லை.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "பயனர் ஐடி மூலம் நண்பர்களைத் தேடு",
+  "searchForFriendsByPhone": "தொலைபேசி எண் மூலம் நண்பர்களைத் தேடு",
+  "videoCallDeclined": "எதிர்தரப்பினர் வீடியோ அழைப்பை நிராகரித்தனர்.",
+  "continueGoogle": "Google உடன் தொடரவும்",
+  "continueApple": "Apple உடன் தொடரவும்",
+  "linkGoogle": "Google கணக்கை இணைக்கவும்",
+  "linkApple": "Apple கணக்கை இணைக்கவும்",
+  "socialLinked": "கணக்கு இணைக்கப்பட்டது.",
+  "socialExisting": "முதலில் உங்கள் தற்போதைய கணக்கில் உள்நுழைந்து, பின்னர் அமைப்புகளில் இந்த உள்நுழைவு முறையை இணைக்கவும்.",
+  "socialTaken": "இந்த உள்நுழைவு முறை ஏற்கனவே ஒரு கணக்குடன் இணைக்கப்பட்டுள்ளது.",
+  "socialProfileTaken": "வேறு புனைப்பெயர் அல்லது பயனர் ஐடியைத் தேர்ந்தெடுக்கவும்.",
+  "socialUnavailable": "இந்த உள்நுழைவு முறை தற்போது கிடைக்கவில்லை.",
+  "replyAction": "பதிலளி",
+  "copyOriginalAndTranslation": "மூலம் மற்றும் மொழிபெயர்ப்பை நகலெடு",
+  "exportTextOnly": "உரை மட்டும் (.txt)",
+  "exportWithMedia": "ஊடகம் மற்றும் கோப்புகளைச் சேர்க்கவும் (.html)",
+  "deleteForEveryone": "அனைவருக்கும் நீக்கு"
+}

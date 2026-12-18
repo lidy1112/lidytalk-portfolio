@@ -1,0 +1,426 @@
+{
+  "@@locale": "uk",
+  "appTitle": "LidyTalk",
+  "loginTitle": "Вхід",
+  "signupTitle": "Реєстрація",
+  "emailHint": "Ел. пошта",
+  "passwordHint": "Пароль",
+  "nameHint": "Повне ім'я",
+  "confirmPasswordHint": "Підтвердьте пароль",
+  "loginButton": "Увійти",
+  "signupButton": "Зареєструватися",
+  "forgotPassword": "Забули пароль?",
+  "noAccount": "Немає облікового запису?",
+  "hasAccount": "Вже маєте обліковий запис?",
+  "verifyEmail": "Перевірте пошту",
+  "verifyPhone": "Підтвердьте номер телефону",
+  "enterDetails": "Введіть свої дані",
+  "registrationComplete": "Реєстрацію завершено",
+  "rememberEmail": "Запам'ятати ел. пошту",
+  "enterEmailPrompt": "Введіть адресу електронної пошти, щоб отримати посилання для підтвердження.",
+  "validEmailRequired": "Введіть коректну адресу ел. пошти",
+  "sendVerificationEmail": "Надіслати лист для підтвердження",
+  "emailVerificationSent": "Посилання для підтвердження надіслано на {email}. Перевірте папку «Вхідні» (і «Спам») та перейдіть за посиланням.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "Після переходу за посиланням натисніть кнопку нижче.",
+  "emailVerified": "Я підтвердив(ла) ел. пошту",
+  "resendVerificationEmail": "Надіслати лист повторно",
+  "enterPhonePrompt": "Введіть номер телефону, щоб отримати код підтвердження.",
+  "phoneNumber": "Номер телефону",
+  "sendVerificationCode": "Надіслати код підтвердження",
+  "enterCodeSentToPhone": "Введіть код, надісланий на ваш телефон:",
+  "verificationCode": "Код підтвердження (OTP)",
+  "enter6DigitCode": "Введіть 6-значний код",
+  "enterYourDetails": "Нарешті введіть свої дані.",
+  "nameOptional": "Ім'я (необов'язково)",
+  "nickname": "Нікнейм",
+  "nicknameRequired": "Введіть нікнейм",
+  "passwordRequired": "Введіть пароль",
+  "passwordRequirements": "Пароль не відповідає всім вимогам",
+  "confirmPasswordRequired": "Підтвердьте пароль",
+  "passwordsDoNotMatch": "Паролі не збігаються",
+  "register": "Зареєструватися",
+  "atLeast8Chars": "Щонайменше 8 символів",
+  "containsLowercase": "Містить малу літеру",
+  "containsNumber": "Містить цифру",
+  "registrationSuccessful": "Реєстрація успішна!",
+  "goToLogin": "Перейти до входу",
+  "delete": "Видалити",
+  "cancel": "Скасувати",
+  "deleteConfirmation": "Ви впевнені, що хочете видалити цей елемент?",
+  "settingsTitle": "Налаштування",
+  "profileTitle": "Профіль",
+  "friendsTitle": "Друзі",
+  "chatsTitle": "Чати",
+  "notificationsTitle": "Сповіщення",
+  "themeTitle": "Тема",
+  "darkMode": "Темна тема",
+  "lightMode": "Світла тема",
+  "systemMode": "Системна тема",
+  "language": "Мова",
+  "logout": "Вийти",
+  "send": "Надіслати",
+  "typing": "друкує...",
+  "online": "У мережі",
+  "offline": "Не в мережі",
+  "inviteFriends": "Запросити друзів",
+  "searchHint": "Пошук...",
+  "noMessages": "Повідомлень ще немає",
+  "noFriends": "Друзів ще немає",
+  "addFriend": "Додати друга",
+  "removeFriend": "Видалити з друзів",
+  "confirm": "Підтвердити",
+  "deleteAccount": "Видалити акаунт",
+  "edit": "Редагувати",
+  "save": "Зберегти",
+  "error": "Помилка",
+  "success": "Успішно",
+  "loading": "Завантаження...",
+  "retry": "Повторити",
+  "ok": "ОК",
+  "logoutConfirmation": "Ви впевнені, що хочете вийти?",
+  "deleteAccountConfirmation": "Ви впевнені, що хочете назавжди видалити свій акаунт? Цю дію неможливо скасувати.",
+  "done": "Готово",
+  "selectFriends": "Вибрати друзів",
+  "noFriendsToInvite": "Немає доступних друзів для запрошення",
+  "noFriendsFoundForSearch": "За вашим запитом друзів не знайдено.",
+  "currentParticipants": "Поточні учасники",
+  "favoritesHeader": "Обрані",
+  "friendsHeader": "Друзі",
+  "videoCall": "Відеодзвінок",
+  "startChat": "Почати чат",
+  "favorite": "В обране",
+  "block": "Заблокувати",
+  "unblock": "Розблокувати",
+  "deleteFriend": "Видалити друга",
+  "deleteFriendConfirmation": "Ви впевнені, що хочете видалити {name}?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "friendDeletedSuccess": "Друга успішно видалено.",
+  "failedToDeleteFriend": "Не вдалося видалити друга.",
+  "failedToUpdateFavorite": "Не вдалося оновити статус обраного.",
+  "failedToUpdateBlock": "Не вдалося оновити статус блокування.",
+  "addFriendImplementation": "Функцію додавання друзів буде реалізовано тут",
+  "noFriendsYet": "Друзів ще немає. Додайте когось!",
+  "searchFriends": "Пошук друзів...",
+  "contactsPermissionDenied": "Доступ до контактів заборонено.",
+  "failedToLoadFriends": "Не вдалося завантажити друзів: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "registrationFailed": "Помилка реєстрації. Перевірте дані та спробуйте знову.",
+  "loginFailed": "Помилка входу. Перевірте ел. пошту та пароль.",
+  "emailNotVerified": "Ел. пошту не підтверджено. Перевірте вхідні та підтвердьте її.",
+  "invalidCredentials": "Неправильна ел. пошта або пароль.",
+  "weakPassword": "Пароль занадто слабкий. Використайте надійніший пароль.",
+  "emailAlreadyInUse": "Ця адреса ел. пошти вже використовується іншим акаунтом.",
+  "userNotFound": "Користувача не знайдено. Перевірте ел. пошту або зареєструйтеся.",
+  "networkError": "Помилка мережі. Перевірте з'єднання та спробуйте знову.",
+  "authError": "Сталася помилка під час автентифікації: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Invalid password"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "Друзів успішно запрошено!",
+  "failedToInviteFriends": "Не вдалося запросити друзів.",
+  "passwordResetEmailSent": "Лист для скидання пароля надіслано (якщо акаунт існує).",
+  "passwordResetEmailFailed": "Не вдалося надіслати лист для скидання пароля.",
+  "accountDeletedLogoutFailed": "Акаунт видалено, але не вдалося вийти з системи: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToDeleteAccount": "Не вдалося видалити акаунт. Спробуйте знову.",
+  "errorDeletingAccount": "Помилка під час видалення акаунта: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "Автовідтворення голосових повідомлень",
+  "autoPlayAlways": "Завжди",
+  "autoPlayHeadphonesOnly": "Лише навушники/Bluetooth",
+  "autoPlayOff": "Вимк.",
+  "termsOfService": "Умови використання",
+  "couldNotLaunchUrl": "Не вдалося відкрити {url}",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "ID користувача не знайдено. Неможливо почати чат.",
+  "failedToCreateChatroom": "Не вдалося створити або відкрити чат.",
+  "errorStartingChat": "Помилка запуску чату: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToOpenContacts": "Не вдалося відкрити додавання з контактів: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  "unknown": "Невідомо",
+  "yesterday": "Вчора",
+  "noChatsYet": "Чатів ще немає.",
+  "noMessagesYet": "Повідомлень ще немає",
+  "errorLoadingChats": "Помилка завантаження чатів: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "failedToConnectChat": "Не вдалося підключитися до сервісу чату. Спробуйте знову.",
+  "couldNotEstablishConnection": "Не вдалося встановити з'єднання з чатом.",
+  "emptyChat": "Порожній чат",
+  "groupChat": "Груповий чат",
+  "chatUser": "Співрозмовник",
+  "addFriendsFromContacts": "Додати друзів із контактів",
+  "selectAll": "Вибрати всіх",
+  "deselectAll": "Зняти вибір",
+  "contactHasNoPhoneNumber": "Контакт не має номера телефону.",
+  "permissionDeniedCannotLoadContacts": "Доступ заборонено. Неможливо завантажити контакти.",
+  "failedToLoadContacts": "Не вдалося завантажити контакти: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noContactsFound": "На вашому пристрої не знайдено контактів.",
+  "loadingContacts": "Завантаження контактів...",
+  "noPhoneNumber": "Немає номера телефону",
+  "pleaseSelectContactsToAdd": "Виберіть контакти для додавання.",
+  "selectedContactsNoValidPhones": "Вибрані контакти не мають дійсних номерів телефону.",
+  "authErrorPleaseLoginAgain": "Помилка автентифікації. Увійдіть знову.",
+  "failedToAddFriends": "Не вдалося додати друзів.",
+  "serverError": "Помилка сервера: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "Немає завантажених контактів для додавання.",
+  "addAll": "Додати всі",
+  "addSelected": "Додати вибрані ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "Потрібен доступ до контактів.",
+  "allowContactAccessMessage": "Надання доступу до контактів спрощує пошук і додавання ваших друзів у LidyTalk.",
+  "allowAccess": "Надати доступ",
+  "contactsPermissionPermanentlyDenied": "Доступ до контактів заборонено назавжди. Дозвольте доступ вручну в налаштуваннях.",
+  "settings": "Налаштування",
+  "friendsAddedSuccessfully": "Успішно додано друзів: {count}.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "leaveChatroom": "Вийти з чату",
+  "leaveChatConfirmation": "Ви впевнені, що хочете вийти з цього чату?",
+  "leaveChatWarning": "Ви не зможете повернутися без повторного запрошення.",
+  "leaveButton": "Вийти",
+  "leavingChatroom": "Вихід із чату...",
+  "leftChatroomSuccess": "Ви успішно вийшли з чату.",
+  "failedToLeaveChatroom": "Не вдалося вийти з чату.",
+  "errorLeavingChatroom": "Помилка під час виходу з чату: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "leaveChat": "Вийти з чату",
+  "returningFromInviteScreen": "Повернення з екрана запрошення.",
+  "myProfile": "Мій профіль",
+  "profileImageUpdatedSuccess": "Фото профілю успішно оновлено.",
+  "failedToUploadProfileImage": "Не вдалося завантажити фото профілю.",
+  "errorUploadingImage": "Помилка завантаження зображення: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "Нікнейм не може бути порожнім.",
+  "nicknameUpdatedSuccess": "Нікнейм успішно оновлено.",
+  "failedToUpdateNickname": "Не вдалося оновити нікнейм.",
+  "errorUpdatingNickname": "Помилка оновлення нікнейму: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "statusMessage": "Статус",
+  "statusMessageUpdatedSuccess": "Статус успішно оновлено.",
+  "failedToUpdateStatusMessage": "Не вдалося оновити статус.",
+  "errorUpdatingStatusMessage": "Помилка оновлення статусу: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "noEmail": "Немає ел. пошти",
+  "noStatusMessage": "Немає статусу",
+  "addFriendByPhone": "Додати друга за телефоном",
+  "enterPhoneNumberPrompt": "Введіть номер телефону.",
+  "phoneUserNotFound": "Користувача не знайдено.",
+  "errorSearchingUser": "Помилка пошуку користувача: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "Користувача {nickname} успішно додано!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "Не вдалося додати друга. Можливо, він уже є у ваших друзях.",
+  "errorAddingFriend": "Помилка додавання друга: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Network error"
+      }
+    }
+  },
+  "search": "Пошук",
+  "inviteWithCount": "Запросити ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+  "noNotifications": "Сповіщень немає.",
+  "clearAllNotifications": "Очистити всі сповіщення",
+  "clearAllNotificationsConfirmation": "Ви впевнені, що хочете видалити всі сповіщення? Цю дію неможливо скасувати.",
+  "allNotificationsDeleted": "Усі сповіщення видалено.",
+  "errorDeletingNotifications": "Помилка видалення сповіщень: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Unknown error"
+      }
+    }
+  },
+  "chatRoom": "Чат",
+  "findFriendsFromContacts": "Знайти друзів із контактів",
+  "syncContactsDescription": "Синхронізуйте контакти, щоб знайти друзів, які вже користуються LidyTalk.",
+  "accessContacts": "Доступ до контактів",
+  "userIdLabel": "ID користувача",
+  "phoneLabel": "Телефон",
+  "contactsLabel": "Контакти",
+  "searchByUserIdHint": "Пошук за ID користувача",
+  "searchUserIdMinChars": "Введіть щонайменше 2 символи для пошуку",
+  "noUsersFoundWithUserId": "Користувачів із таким ID не знайдено",
+  "noUsersFoundGeneric": "Користувачів не знайдено",
+  "contactNotOnLidytalk": "{name} не зареєстрований(а) у LidyTalk або не вдалося додати.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John Doe"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "Пошук друзів за ID користувача",
+  "searchForFriendsByPhone": "Пошук друзів за номером телефону",
+  "videoCallDeclined": "Співрозмовник відхилив відеодзвінок.",
+  "continueGoogle": "Продовжити з Google",
+  "continueApple": "Продовжити з Apple",
+  "linkGoogle": "Прив'язати акаунт Google",
+  "linkApple": "Прив'язати акаунт Apple",
+  "socialLinked": "Акаунт прив'язано.",
+  "socialExisting": "Спочатку увійдіть у наявний акаунт, а потім прив'яжіть цей спосіб входу в Налаштуваннях.",
+  "socialTaken": "Цей спосіб входу вже прив'язано до іншого акаунта.",
+  "socialProfileTaken": "Виберіть інший нікнейм або ID користувача.",
+  "socialUnavailable": "Цей спосіб входу зараз недоступний.",
+  "replyAction": "Відповісти",
+  "copyOriginalAndTranslation": "Копіювати оригінал і переклад",
+  "exportTextOnly": "Лише текст (.txt)",
+  "exportWithMedia": "Із медіа та файлами (.html)",
+  "deleteForEveryone": "Видалити для всіх"
+}

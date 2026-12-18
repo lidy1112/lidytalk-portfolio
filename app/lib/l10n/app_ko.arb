@@ -1,0 +1,443 @@
+{
+  "@@locale": "ko",
+  "appTitle": "리디톡",
+  "loginTitle": "로그인",
+  "signupTitle": "회원가입",
+  "emailHint": "이메일",
+  "passwordHint": "비밀번호",
+  "nameHint": "이름",
+  "confirmPasswordHint": "비밀번호 확인",
+  "loginButton": "로그인",
+  "signupButton": "회원가입",
+  "forgotPassword": "비밀번호를 잊으셨나요?",
+  "noAccount": "계정이 없으신가요?",
+  "hasAccount": "이미 계정이 있으신가요?",
+  "verifyEmail": "이메일 확인",
+  "verifyPhone": "전화번호 인증",
+  "enterDetails": "회원 정보 입력",
+  "registrationComplete": "가입 완료",
+  "rememberEmail": "이메일 기억하기",
+  "enterEmailPrompt": "인증 링크를 받을 이메일 주소를 입력해주세요.",
+  "validEmailRequired": "유효한 이메일을 입력해주세요",
+  "sendVerificationEmail": "인증 이메일 보내기",
+  "emailVerificationSent": "{email}로 인증 링크가 전송되었습니다. 받은 편지함(및 스팸함)을 확인하고 링크를 클릭해주세요.",
+  "@emailVerificationSent": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "user@example.com"
+      }
+    }
+  },
+  "clickLinkThenButton": "링크를 클릭한 후 아래 버튼을 눌러주세요.",
+  "emailVerified": "이메일 인증 완료",
+  "resendVerificationEmail": "인증 이메일 재발송",
+  "enterPhonePrompt": "인증 코드를 받을 전화번호를 입력해주세요.",
+  "phoneNumber": "전화번호",
+  "sendVerificationCode": "인증 코드 보내기",
+  "enterCodeSentToPhone": "휴대폰으로 전송된 코드를 입력하세요:",
+  "verificationCode": "인증 코드 (OTP)",
+  "enter6DigitCode": "6자리 코드를 입력해주세요",
+  "enterYourDetails": "마지막으로 회원 정보를 입력해주세요.",
+  "nameOptional": "이름 (선택사항)",
+  "nickname": "닉네임",
+  "nicknameRequired": "닉네임을 입력해주세요",
+  "passwordRequired": "비밀번호를 입력해주세요",
+  "passwordRequirements": "비밀번호가 요구사항을 충족하지 않습니다",
+  "confirmPasswordRequired": "비밀번호를 확인해주세요",
+  "passwordsDoNotMatch": "비밀번호가 일치하지 않습니다",
+  "register": "가입하기",
+  "atLeast8Chars": "8자 이상",
+  "containsLowercase": "소문자 포함",
+  "containsNumber": "숫자 포함",
+  "registrationSuccessful": "가입이 완료되었습니다!",
+  "goToLogin": "로그인하러 가기",
+  "delete": "삭제",
+  "cancel": "취소",
+  "deleteConfirmation": "이 항목을 삭제하시겠습니까?",
+  "settingsTitle": "설정",
+  "profileTitle": "프로필",
+  "friendsTitle": "친구",
+  "chatsTitle": "채팅",
+  "notificationsTitle": "알림",
+  "themeTitle": "테마",
+  "darkMode": "다크 모드",
+  "lightMode": "라이트 모드",
+  "systemMode": "시스템 모드",
+  "language": "언어",
+  "logout": "로그아웃",
+  "send": "보내기",
+  "typing": "입력 중...",
+  "online": "온라인",
+  "offline": "오프라인",
+  "inviteFriends": "친구 초대",
+  "searchHint": "검색...",
+  "noMessages": "메시지가 없습니다",
+  "noFriends": "친구가 없습니다",
+  "addFriend": "친구 추가",
+  "removeFriend": "친구 삭제",
+  "confirm": "확인",
+  "deleteAccount": "계정 삭제",
+  "edit": "편집",
+  "save": "저장",
+  "error": "오류",
+  "success": "성공",
+  "loading": "로딩 중...",
+  "retry": "다시 시도",
+  "ok": "확인",
+  "logoutConfirmation": "로그아웃 하시겠습니까?",
+  "deleteAccountConfirmation": "정말로 계정을 영구적으로 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
+
+  "registrationFailed": "회원가입에 실패했습니다. 정보를 확인하고 다시 시도해주세요.",
+  "loginFailed": "로그인에 실패했습니다. 이메일과 비밀번호를 확인해주세요.",
+  "emailNotVerified": "이메일이 인증되지 않았습니다. 받은편지함을 확인하고 이메일을 인증해주세요.",
+  "invalidCredentials": "잘못된 이메일 또는 비밀번호입니다.",
+  "weakPassword": "비밀번호가 너무 약합니다. 더 강력한 비밀번호를 사용해주세요.",
+  "emailAlreadyInUse": "이 이메일 주소는 이미 다른 계정에서 사용 중입니다.",
+  "userNotFound": "사용자를 찾을 수 없습니다. 이메일을 확인하거나 회원가입해주세요.",
+  "networkError": "네트워크 오류가 발생했습니다. 연결을 확인하고 다시 시도해주세요.",
+  "authError": "인증 중 오류가 발생했습니다: {error}",
+  "@authError": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "잘못된 비밀번호"
+      }
+    }
+  },
+
+  "passwordResetEmailSent": "비밀번호 재설정 이메일이 발송되었습니다. 받은편지함을 확인해주세요.",
+  "passwordResetEmailFailed": "비밀번호 재설정 이메일 발송에 실패했습니다. 이메일을 확인하고 다시 시도해주세요.",
+  "accountDeletedLogoutFailed": "계정이 삭제되었지만 로그아웃에 실패했습니다: {error}",
+  "@accountDeletedLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "failedToDeleteAccount": "계정 삭제에 실패했습니다. 다시 시도해주세요.",
+  "errorDeletingAccount": "계정 삭제 중 오류가 발생했습니다: {error}",
+  "@errorDeletingAccount": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "autoPlayAudioMessages": "오디오 메시지 자동 재생",
+  "autoPlayAlways": "항상",
+  "autoPlayHeadphonesOnly": "헤드폰/블루투스만",
+  "autoPlayOff": "끄기",
+  "termsOfService": "서비스 이용약관",
+  "couldNotLaunchUrl": "{url}을(를) 열 수 없습니다",
+  "@couldNotLaunchUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://example.com"
+      }
+    }
+  },
+  "englishLanguage": "English",
+  "koreanLanguage": "한국어",
+  "userIdNotFound": "사용자 ID를 찾을 수 없습니다. 채팅을 시작할 수 없습니다.",
+  "failedToCreateChatroom": "채팅방을 생성하거나 가져오는데 실패했습니다.",
+  "errorStartingChat": "채팅 시작 중 오류가 발생했습니다: {error}",
+  "@errorStartingChat": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "failedToOpenContacts": "연락처에서 친구 추가를 열지 못했습니다: {error}",
+  "@failedToOpenContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "권한 거부됨"
+      }
+    }
+  },
+  "microphoneAccessDenied": "마이크 접근이 거부되었습니다.",
+  "contactsAccessDenied": "연락처 접근이 거부되었습니다. 연락처에서 친구를 가져올 수 없습니다.",
+  "cameraAccessDenied": "카메라 접근이 거부되었습니다. 사진을 찍을 수 없습니다.",
+  "storageAccessDenied": "저장소 접근이 거부되었습니다. 파일을 업로드하거나 다운로드할 수 없습니다.",
+  "photoAndVideoAccessDenied": "사진 및 비디오 접근이 거부되었습니다. 미디어를 공유할 수 없습니다.",
+  "notificationsAccessDenied": "알림 접근이 거부되었습니다. 채팅 알림을 받을 수 없습니다.",
+  "permissionsNeededMessage": "이 앱이 제대로 작동하려면 특정 권한이 필요합니다. 설정에서 권한을 허용해주세요.",
+
+  "done": "완료",
+  "selectFriends": "친구 선택",
+  "noFriendsToInvite": "초대할 친구가 없습니다",
+  "currentParticipants": "현재 참여자",
+  "favoritesHeader": "즐겨찾기",
+  "friendsHeader": "친구",
+  "videoCall": "영상통화",
+  "startChat": "채팅 시작",
+  "favorite": "즐겨찾기",
+  "block": "차단",
+  "unblock": "차단 해제",
+  "deleteFriend": "친구 삭제",
+  "deleteFriendConfirmation": "{name}님을 친구 목록에서 삭제하시겠습니까?",
+  "@deleteFriendConfirmation": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "홍길동"
+      }
+    }
+  },
+  "friendDeletedSuccess": "친구가 성공적으로 삭제되었습니다.",
+  "failedToDeleteFriend": "친구 삭제에 실패했습니다.",
+  "failedToUpdateFavorite": "즐겨찾기 상태 업데이트에 실패했습니다.",
+  "failedToUpdateBlock": "차단 상태 업데이트에 실패했습니다.",
+  "addFriendImplementation": "친구 추가 기능이 여기에 구현될 예정입니다",
+  "noFriendsYet": "아직 친구가 없습니다. 친구를 추가해보세요!",
+  "noFriendsFoundForSearch": "검색에 맞는 친구를 찾을 수 없습니다.",
+  "searchFriends": "친구 검색...",
+  "contactsPermissionDenied": "연락처 접근이 거부되었습니다.",
+  "failedToLoadFriends": "친구 목록 로딩 실패: {error}",
+  "@failedToLoadFriends": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "inviteFriendsSuccess": "친구를 성공적으로 초대했습니다!",
+  "failedToInviteFriends": "친구 초대에 실패했습니다.",
+  "unknown": "알 수 없음",
+
+  "yesterday": "어제",
+  "noChatsYet": "아직 채팅이 없습니다.",
+  "noMessagesYet": "아직 메시지가 없습니다",
+  "errorLoadingChats": "채팅 목록 로딩 오류: {error}",
+  "@errorLoadingChats": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "failedToConnectChat": "채팅 서비스에 연결하지 못했습니다. 다시 시도해주세요.",
+  "couldNotEstablishConnection": "채팅 연결을 설정할 수 없습니다.",
+  "emptyChat": "빈 채팅방",
+  "groupChat": "그룹 채팅",
+  "chatUser": "채팅 사용자",
+
+  "addFriendsFromContacts": "연락처에서 친구 추가",
+  "selectAll": "전체 선택",
+  "deselectAll": "선택 해제",
+  "contactHasNoPhoneNumber": "연락처에 전화번호가 없습니다.",
+  "permissionDeniedCannotLoadContacts": "권한이 거부되었습니다. 연락처를 불러올 수 없습니다.",
+  "failedToLoadContacts": "연락처 로딩 실패: {error}",
+  "@failedToLoadContacts": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "noContactsFound": "기기에 연락처가 없습니다.",
+  "loadingContacts": "연락처 로딩 중...",
+  "noPhoneNumber": "전화번호 없음",
+  "pleaseSelectContactsToAdd": "추가할 연락처를 선택해주세요.",
+  "selectedContactsNoValidPhones": "선택한 연락처에 유효한 전화번호가 없습니다.",
+  "authErrorPleaseLoginAgain": "인증 오류. 다시 로그인해주세요.",
+  "failedToAddFriends": "친구 추가에 실패했습니다.",
+  "serverError": "서버 오류: {code}",
+  "@serverError": {
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "404"
+      }
+    }
+  },
+  "noContactsToAdd": "추가할 연락처가 없습니다.",
+  "addAll": "전체 추가",
+  "addSelected": "선택한 연락처 추가 ({count})",
+  "@addSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "contactAccessRequired": "연락처 접근 권한이 필요합니다.",
+  "allowContactAccessMessage": "연락처 접근을 허용하면 리디톡 친구를 쉽게 찾고 추가할 수 있습니다.",
+  "allowAccess": "접근 허용",
+  "contactsPermissionPermanentlyDenied": "연락처 접근 권한이 영구적으로 거부되었습니다. 설정에서 수동으로 허용해주세요.",
+  "settings": "설정",
+  "friendsAddedSuccessfully": "{count}명의 친구가 성공적으로 추가되었습니다.",
+  "@friendsAddedSuccessfully": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+
+  "leaveChatroom": "채팅방 나가기",
+  "leaveChatConfirmation": "이 채팅방을 나가시겠습니까?",
+  "leaveChatWarning": "다시 초대받지 않으면 재입장할 수 없습니다.",
+  "leaveButton": "나가기",
+  "leavingChatroom": "채팅방 나가는 중...",
+  "leftChatroomSuccess": "채팅방을 성공적으로 나갔습니다.",
+  "failedToLeaveChatroom": "채팅방 나가기에 실패했습니다.",
+  "errorLeavingChatroom": "채팅방 나가기 오류: {error}",
+  "@errorLeavingChatroom": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "leaveChat": "채팅방 나가기",
+  "returningFromInviteScreen": "초대 화면에서 돌아왔습니다.",
+
+  "myProfile": "내 프로필",
+  "profileImageUpdatedSuccess": "프로필 이미지가 성공적으로 업데이트되었습니다.",
+  "failedToUploadProfileImage": "프로필 이미지 업로드에 실패했습니다.",
+  "errorUploadingImage": "이미지 업로드 오류: {error}",
+  "@errorUploadingImage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "nicknameCannotBeEmpty": "닉네임은 비워둘 수 없습니다.",
+  "nicknameUpdatedSuccess": "닉네임이 성공적으로 업데이트되었습니다.",
+  "failedToUpdateNickname": "닉네임 업데이트에 실패했습니다.",
+  "errorUpdatingNickname": "닉네임 업데이트 오류: {error}",
+  "@errorUpdatingNickname": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "statusMessage": "상태 메시지",
+  "statusMessageUpdatedSuccess": "상태 메시지가 성공적으로 업데이트되었습니다.",
+  "failedToUpdateStatusMessage": "상태 메시지 업데이트에 실패했습니다.",
+  "errorUpdatingStatusMessage": "상태 메시지 업데이트 오류: {error}",
+  "@errorUpdatingStatusMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "noEmail": "이메일 없음",
+  "noStatusMessage": "상태 메시지 없음",
+
+  "addFriendByPhone": "전화번호로 친구 추가",
+  "enterPhoneNumberPrompt": "전화번호를 입력해주세요.",
+  "phoneUserNotFound": "사용자를 찾을 수 없습니다.",
+  "errorSearchingUser": "사용자 검색 오류: {error}",
+  "@errorSearchingUser": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "friendAddedSuccessfully": "{nickname}님이 성공적으로 추가되었습니다!",
+  "@friendAddedSuccessfully": {
+    "placeholders": {
+      "nickname": {
+        "type": "String",
+        "example": "홍길동"
+      }
+    }
+  },
+  "failedToAddFriendAlreadyFriend": "친구 추가에 실패했습니다. 이미 친구일 수 있습니다.",
+  "errorAddingFriend": "친구 추가 오류: {error}",
+  "@errorAddingFriend": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "네트워크 오류"
+      }
+    }
+  },
+  "search": "검색",
+
+  "inviteWithCount": "초대 ({count})",
+  "@inviteWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "unknownCharacter": "?",
+
+  "noNotifications": "알림이 없습니다.",
+  "clearAllNotifications": "모든 알림 삭제",
+  "clearAllNotificationsConfirmation": "모든 알림을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
+  "allNotificationsDeleted": "모든 알림이 삭제되었습니다.",
+  "errorDeletingNotifications": "알림 삭제 중 오류가 발생했습니다: {error}",
+  "@errorDeletingNotifications": {
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "알 수 없는 오류"
+      }
+    }
+  },
+  "chatRoom": "채팅방",
+  "findFriendsFromContacts": "연락처에서 친구 찾기",
+  "syncContactsDescription": "연락처를 동기화하여 이미 리디톡을 사용 중인 친구를 찾아보세요.",
+  "accessContacts": "연락처 접근",
+  "userIdLabel": "사용자 ID",
+  "phoneLabel": "전화번호",
+  "contactsLabel": "연락처",
+  "searchByUserIdHint": "사용자 ID로 검색",
+  "searchUserIdMinChars": "검색하려면 최소 2글자 이상 입력하세요",
+  "noUsersFoundWithUserId": "이 사용자 ID로 찾은 사용자가 없습니다",
+  "noUsersFoundGeneric": "사용자를 찾을 수 없습니다",
+  "contactNotOnLidytalk": "{name}님은 리디톡에 없거나 친구 추가를 할 수 없습니다.",
+  "@contactNotOnLidytalk": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "홍길동"
+      }
+    }
+  },
+  "searchForFriendsByUserId": "사용자 ID로 친구 검색",
+  "searchForFriendsByPhone": "전화번호로 친구 검색",
+  "videoCallDeclined": "상대방이 영상통화를 거절했습니다.",
+  "continueGoogle": "Google로 계속하기",
+  "continueApple": "Apple로 계속하기",
+  "linkGoogle": "Google 계정 연결",
+  "linkApple": "Apple 계정 연결",
+  "socialLinked": "계정을 연결했습니다.",
+  "socialExisting": "기존 계정으로 로그인한 뒤 설정에서 이 로그인 방법을 연결해 주세요.",
+  "socialTaken": "이미 연결된 로그인 방법입니다.",
+  "socialProfileTaken": "다른 대화명이나 사용자 ID를 선택해 주세요.",
+  "socialUnavailable": "현재 이 로그인 방법을 사용할 수 없습니다.",
+  "replyAction": "답장",
+  "copyOriginalAndTranslation": "원문·번역문 함께 복사",
+  "exportTextOnly": "텍스트만 (.txt)",
+  "exportWithMedia": "사진·동영상·첨부파일 포함 (.html)",
+  "deleteForEveryone": "모두에게서 삭제"
+}
