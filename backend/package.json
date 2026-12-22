@@ -55,7 +55,7 @@
     "livekit-server-sdk": "^2.15.0",
     "mongoose": "^9.13.6",
     "multer": "^2.5.0",
-    "mysql2": "^3.14.0",
+    "mysql2": "^3.27.0",
     "nestjs-i18n": "^10.5.1",
     "nodemailer": "^10.6.7",
     "passport": "^0.7.0",
